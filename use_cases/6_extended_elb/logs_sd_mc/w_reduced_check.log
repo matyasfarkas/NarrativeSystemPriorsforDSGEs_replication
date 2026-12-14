@@ -1,0 +1,65 @@
+Remove redundant variables in non-stochastic steady state problem:	0.685 seconds
+Set up non-stochastic steady state problem:				6.969 seconds
+Find non-stochastic steady state:					1.862 seconds
+Take symbolic derivatives up to first order:				2.767 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.341 seconds
+Set up non-stochastic steady state problem:				0.349 seconds
+Find non-stochastic steady state:					0.624 seconds
+Take symbolic derivatives up to first order:				0.128 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[wr] sd upd1 exact maxdiff 2.1e-15 | ref full 0.3605 reduced 0.3407 | crn err -0.0434 | mc err -0.0417 sd 0.0374 | 0.007s/eval
+[wr] aig upd1 exact maxdiff 8.9e-16 | ref full 0.2981 reduced 0.3016 | crn err -0.0310 | mc err -0.0042 sd 0.0135 | 0.005s/eval
+[wr] sd upd2 exact maxdiff 1.8e-15 | ref full 0.2213 reduced 0.2353 | crn err 0.0060 | mc err 0.0156 sd 0.0259 | 0.004s/eval
+[wr] aig upd2 exact maxdiff 1.2e-15 | ref full 0.2380 reduced 0.2450 | crn err -0.0306 | mc err 0.0048 sd 0.0165 | 0.004s/eval
+[wr] sd upd3 exact maxdiff 2.0e-15 | ref full -1.1374 reduced -1.1463 | crn err 0.0093 | mc err -0.0244 sd 0.0752 | 0.004s/eval
+[wr] aig upd3 exact maxdiff 1.8e-15 | ref full 0.4172 reduced 0.4228 | crn err -0.0241 | mc err -0.0013 sd 0.0121 | 0.004s/eval
+[wr] sd upd4 exact maxdiff 8.1e-15 | ref full 0.3733 reduced 0.4003 | crn err 0.0034 | mc err 0.0130 sd 0.0274 | 0.004s/eval
+[wr] aig upd4 exact maxdiff 2.4e-15 | ref full 0.2804 reduced 0.2812 | crn err -0.0308 | mc err -0.0009 sd 0.0180 | 0.004s/eval
+[wr] sd sdpost1 exact maxdiff 2.5e-15 | ref full 0.1309 reduced 0.1452 | crn err -0.0050 | mc err -0.0036 sd 0.0319 | 0.004s/eval
+[wr] aig sdpost1 exact maxdiff 1.6e-15 | ref full 0.3706 reduced 0.3659 | crn err -0.0261 | mc err 0.0010 sd 0.0143 | 0.004s/eval
+[wr] sd sdpost2 exact maxdiff 4.1e-15 | ref full -0.0504 reduced -0.0141 | crn err 0.0299 | mc err 0.0406 sd 0.0290 | 0.004s/eval
+[wr] aig sdpost2 exact maxdiff 1.7e-15 | ref full 0.2212 reduced 0.2312 | crn err -0.0325 | mc err -0.0043 sd 0.0143 | 0.004s/eval
+[wr] sd sdpost3 exact maxdiff 1.9e-15 | ref full 0.1568 reduced 0.1389 | crn err -0.0014 | mc err 0.0139 sd 0.0340 | 0.004s/eval
+[wr] aig sdpost3 exact maxdiff 8.3e-16 | ref full 0.3064 reduced 0.3157 | crn err -0.0260 | mc err 0.0044 sd 0.0155 | 0.004s/eval
+[wr] sd sdpost4 exact maxdiff 5.7e-15 | ref full 0.0260 reduced 0.0186 | crn err -0.0135 | mc err -0.0164 sd 0.0297 | 0.004s/eval
+[wr] aig sdpost4 exact maxdiff 1.7e-15 | ref full 0.3131 reduced 0.3187 | crn err -0.0338 | mc err -0.0083 sd 0.0180 | 0.004s/eval
+[wr-seq] sd step 25 est 0.2269 ref 0.3606 err -0.1337 ESS 10.3 of 200
+[wr-seq] sd step 50 est 0.4656 ref 0.1096 err 0.3560 ESS 12.8 of 200
+[wr-seq] sd step 75 est 0.3452 ref 0.4091 err -0.0639 ESS 13.5 of 200
+[wr-seq] sd step 100 est 0.5906 ref 0.3205 err 0.2701 ESS 18.8 of 200
+[wr-seq] sd step 125 est 0.2767 ref 0.3212 err -0.0445 ESS 12.8 of 200
+[wr-seq] sd step 150 est 0.0375 ref 0.3346 err -0.2971 ESS 12.3 of 200
+[wr-seq] sd step 175 est -0.2731 ref 0.2523 err -0.5254 ESS 11.6 of 200
+[wr-seq] sd step 200 est 0.5274 ref 0.4751 err 0.0523 ESS 15.8 of 200
+[wr-seq] aig step 25 est 0.3685 ref 0.4022 err -0.0336 ESS 147.9 of 200
+[wr-seq] aig step 50 est 0.2863 ref 0.3917 err -0.1054 ESS 139.3 of 200
+[wr-seq] aig step 75 est 0.3739 ref 0.3650 err 0.0089 ESS 149.6 of 200
+[wr-seq] aig step 100 est 0.2924 ref 0.4086 err -0.1162 ESS 140.1 of 200
+[wr-seq] aig step 125 est 0.4138 ref 0.4063 err 0.0075 ESS 145.0 of 200
+[wr-seq] aig step 150 est 0.3316 ref 0.3725 err -0.0409 ESS 149.1 of 200
+[wr-seq] aig step 175 est 0.2937 ref 0.2867 err 0.0070 ESS 150.0 of 200
+[wr-seq] aig step 200 est 0.2857 ref 0.3418 err -0.0561 ESS 139.7 of 200
+[33m[1m┌ [22m[39m[33m[1mWarning: [22m[39mParameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+[33m[1m└ [22m[39m[90m@ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483[39m
+[33m[1m┌ [22m[39m[33m[1mWarning: [22m[39mParameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+[33m[1m└ [22m[39m[90m@ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483[39m
+==W REDUCED DONE==

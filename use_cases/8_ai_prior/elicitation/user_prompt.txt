@@ -1,0 +1,33 @@
+Consider the Smets and Wouters (2007) model of the US economy. It has seven structural shocks:
+productivity, risk_premium, government_spending, investment_specific, monetary_policy, price_markup, wage_markup.
+It is estimated on seven quarterly US observables:
+output_growth, consumption_growth, investment_growth, hours, inflation, wage_growth, federal_funds_rate.
+The sample is 1966Q1 to 2025Q4.
+
+A narrative is a statement about which shocks drove one observable in a dated episode. It takes one of two forms.
+(a) share: over the quarters of the episode, the named shocks account for a given share of the change in the four-quarter
+    growth rate (for inflation, the four-quarter inflation rate; for hours and the federal funds rate, the four-quarter
+    change) of the observable relative to the quarter before the episode, measured as the sum of absolute contributions of
+    the named shocks divided by the sum of absolute contributions of all seven shocks. The share is between 0 and 1.
+(b) sign: in every quarter of the episode, the named shock was positive (+1) or negative (-1).
+
+Two narratives are already used and must not be returned:
+1. The monetary_policy shock was not expansionary (sign +1) in 2009Q1 to 2015Q4, when the policy rate was at its lower bound.
+2. Supply shocks (productivity, price_markup, wage_markup) accounted for half of the 2021Q1 to 2023Q4 inflation surge.
+
+Name the three most important narratives about the US economy over 1966Q1 to 2025Q4 that this model can express in form
+(a) or (b), ranked by importance. Return exactly this JSON object:
+{"narratives": [
+  {"rank": 1,
+   "episode": "<short name>",
+   "shocks": ["<one or more of the seven shock names>"],
+   "observable": "<one of the seven observable names>",
+   "start": "<YYYYQn>",
+   "end": "<YYYYQn>",
+   "form": "share" or "sign",
+   "value": <share between 0 and 1, or +1 or -1 for a sign>,
+   "range68": [<lower>, <upper>] (68 percent range for a share; null for a sign),
+   "rationale": "<one sentence>"},
+  {"rank": 2, ...},
+  {"rank": 3, ...}
+]}

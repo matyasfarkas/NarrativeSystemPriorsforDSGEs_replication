@@ -1,0 +1,285 @@
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+Starting Dynare (version 6.3).
+Calling Dynare with arguments: -DMC=0 -DCOVA=0 -DMH=0 -DNB=1 -DJS=0.2 noclearall nolog
+Starting preprocessing of the model file ...
+WARNING: in the 'steady_state_model' block, variable 'ewma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'epinfma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcapf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'cf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'invef' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'yf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'labf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'wf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rrf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'mc' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcap' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'k' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'c' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'inve' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'y' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'lab' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'w' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'r' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'a' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'b' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'g' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'qs' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'ms' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'spinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'sw' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kpf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kp' is not assigned a value
+Found 43 equation(s).
+Evaluating expressions...
+Computing static model derivatives (order 1).
+Normalizing the static model...
+Finding the optimal block decomposition of the static model...
+13 block(s) found:
+  11 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 13 feedback variable(s).
+Computing dynamic model derivatives (order 2).
+Normalizing the dynamic model...
+Finding the optimal block decomposition of the dynamic model...
+4 block(s) found:
+  2 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 11 feedback variable(s).
+Preprocessing completed.
+Preprocessing time: 0h00m01s.
+
+[RSTAR NSP] loaded external path (262 q), estimation sample 240 q (1966.00..2025.75)
+[RSTAR NSP] call=1 z_rstar=0.0500 covered=238 anchor logprior=-4587.481
+Initial value of the log posterior (or likelihood): -6284.6019
+Total computing time : 0h00m03s
+Note: 33 warning(s) encountered in the preprocessor
+[tw-rstar] 238 anchored quarters (1966.00..2025.25); kernel sd 0.059..0.139
+[RSTAR NSP] call=2 z_rstar=0.0646 covered=238 anchor logprior=-91.814
+[tw-rstar] brute force (2,000 data sets, 61s): worst variance z 3.74, rel. Frobenius error of C 0.091; MC - closed form on 1/2/4 quarters -0.0005 -0.0022 0.0002
+[tw-rstar] draw 1 (1/200): rstar diff 1.7e-14 | log K -91.814 (production -91.814) | log W burn-in -92.905 stationary -92.968 | sd rstar_hat 0.451 | 3.0s
+[RSTAR NSP] call=3 z_rstar=0.0668 covered=238 anchor logprior=-87.244
+[tw-rstar] draw 51 (2/200): rstar diff 1.3e-14 | log K -87.244 (production -87.244) | log W burn-in -90.270 stationary -90.306 | sd rstar_hat 0.465 | 4.3s
+[RSTAR NSP] call=4 z_rstar=0.0645 covered=238 anchor logprior=-88.876
+[tw-rstar] draw 101 (3/200): rstar diff 1.7e-14 | log K -88.876 (production -88.876) | log W burn-in -90.414 stationary -90.440 | sd rstar_hat 0.485 | 3.5s
+[RSTAR NSP] call=5 z_rstar=0.0670 covered=238 anchor logprior=-88.803
+[tw-rstar] draw 152 (4/200): rstar diff 6.2e-15 | log K -88.803 (production -88.803) | log W burn-in -90.127 stationary -90.150 | sd rstar_hat 0.476 | 3.3s
+[RSTAR NSP] call=6 z_rstar=0.0630 covered=238 anchor logprior=-99.518
+[tw-rstar] draw 202 (5/200): rstar diff 1.2e-14 | log K -99.518 (production -99.518) | log W burn-in -90.766 stationary -90.780 | sd rstar_hat 0.456 | 3.1s
+[RSTAR NSP] call=7 z_rstar=0.0642 covered=238 anchor logprior=-87.893
+[tw-rstar] draw 252 (6/200): rstar diff 2.2e-14 | log K -87.893 (production -87.893) | log W burn-in -91.056 stationary -91.070 | sd rstar_hat 0.484 | 2.9s
+[RSTAR NSP] call=8 z_rstar=0.0753 covered=238 anchor logprior=-81.889
+[tw-rstar] draw 302 (7/200): rstar diff 5.3e-15 | log K -81.889 (production -81.889) | log W burn-in -90.519 stationary -90.560 | sd rstar_hat 0.526 | 2.1s
+[RSTAR NSP] call=9 z_rstar=0.0660 covered=238 anchor logprior=-84.372
+[tw-rstar] draw 353 (8/200): rstar diff 3.3e-15 | log K -84.372 (production -84.372) | log W burn-in -90.190 stationary -90.250 | sd rstar_hat 0.463 | 1.9s
+[RSTAR NSP] call=10 z_rstar=0.0517 covered=238 anchor logprior=-93.859
+[tw-rstar] draw 403 (9/200): rstar diff 8.5e-15 | log K -93.859 (production -93.859) | log W burn-in -96.346 stationary -96.364 | sd rstar_hat 0.379 | 3.0s
+[RSTAR NSP] call=11 z_rstar=0.0630 covered=238 anchor logprior=-87.418
+[tw-rstar] draw 453 (10/200): rstar diff 9.7e-15 | log K -87.418 (production -87.418) | log W burn-in -90.301 stationary -90.321 | sd rstar_hat 0.445 | 3.1s
+[RSTAR NSP] call=12 z_rstar=0.0632 covered=238 anchor logprior=-90.592
+[tw-rstar] draw 503 (11/200): rstar diff 4.9e-14 | log K -90.592 (production -90.592) | log W burn-in -89.961 stationary -89.974 | sd rstar_hat 0.451 | 2.8s
+[RSTAR NSP] call=13 z_rstar=0.0622 covered=238 anchor logprior=-86.684
+[tw-rstar] draw 554 (12/200): rstar diff 1.1e-14 | log K -86.684 (production -86.684) | log W burn-in -90.985 stationary -91.001 | sd rstar_hat 0.443 | 3.3s
+[RSTAR NSP] call=14 z_rstar=0.0637 covered=238 anchor logprior=-85.999
+[tw-rstar] draw 604 (13/200): rstar diff 1.3e-14 | log K -85.999 (production -85.999) | log W burn-in -91.889 stationary -91.918 | sd rstar_hat 0.450 | 4.0s
+[RSTAR NSP] call=15 z_rstar=0.0617 covered=238 anchor logprior=-84.478
+[tw-rstar] draw 654 (14/200): rstar diff 9.1e-15 | log K -84.478 (production -84.478) | log W burn-in -90.899 stationary -90.912 | sd rstar_hat 0.443 | 3.6s
+[RSTAR NSP] call=16 z_rstar=0.0533 covered=238 anchor logprior=-89.993
+[tw-rstar] draw 704 (15/200): rstar diff 2.7e-14 | log K -89.993 (production -89.993) | log W burn-in -94.482 stationary -94.482 | sd rstar_hat 0.386 | 3.9s
+[RSTAR NSP] call=17 z_rstar=0.0600 covered=238 anchor logprior=-87.848
+[tw-rstar] draw 755 (16/200): rstar diff 1.2e-14 | log K -87.848 (production -87.848) | log W burn-in -92.345 stationary -92.358 | sd rstar_hat 0.432 | 3.3s
+[RSTAR NSP] call=18 z_rstar=0.0678 covered=238 anchor logprior=-86.010
+[tw-rstar] draw 805 (17/200): rstar diff 1.7e-14 | log K -86.010 (production -86.010) | log W burn-in -90.425 stationary -90.446 | sd rstar_hat 0.507 | 3.6s
+[RSTAR NSP] call=19 z_rstar=0.0650 covered=238 anchor logprior=-81.609
+[tw-rstar] draw 855 (18/200): rstar diff 1.5e-14 | log K -81.609 (production -81.609) | log W burn-in -90.098 stationary -90.122 | sd rstar_hat 0.458 | 3.5s
+[RSTAR NSP] call=20 z_rstar=0.0791 covered=238 anchor logprior=-83.711
+[tw-rstar] draw 905 (19/200): rstar diff 1.4e-14 | log K -83.711 (production -83.711) | log W burn-in -90.588 stationary -90.621 | sd rstar_hat 0.551 | 3.3s
+[tw-rstar] draw 956 (20/200): rstar diff 3.6e-15 | log K -89.550 (production -89.550) | log W burn-in -92.169 stationary -92.179 | sd rstar_hat 0.399 | 3.4s
+[tw-rstar] draw 1006 (21/200): rstar diff 1.2e-14 | log K -88.513 (production -88.513) | log W burn-in -91.976 stationary -92.029 | sd rstar_hat 0.445 | 2.1s
+[tw-rstar] draw 1056 (22/200): rstar diff 7.8e-15 | log K -90.111 (production -90.111) | log W burn-in -91.333 stationary -91.342 | sd rstar_hat 0.434 | 2.7s
+[tw-rstar] draw 1106 (23/200): rstar diff 1.8e-14 | log K -94.710 (production -94.710) | log W burn-in -90.853 stationary -90.871 | sd rstar_hat 0.458 | 2.5s
+[tw-rstar] draw 1157 (24/200): rstar diff 1.5e-14 | log K -89.465 (production -89.465) | log W burn-in -92.862 stationary -92.891 | sd rstar_hat 0.397 | 2.3s
+[tw-rstar] draw 1207 (25/200): rstar diff 1.4e-14 | log K -87.968 (production -87.968) | log W burn-in -91.704 stationary -91.719 | sd rstar_hat 0.452 | 2.5s
+[tw-rstar] draw 1257 (26/200): rstar diff 1.3e-14 | log K -84.451 (production -84.451) | log W burn-in -94.266 stationary -94.277 | sd rstar_hat 0.391 | 4.4s
+[tw-rstar] draw 1307 (27/200): rstar diff 4.1e-15 | log K -91.095 (production -91.095) | log W burn-in -90.750 stationary -90.774 | sd rstar_hat 0.456 | 3.0s
+[tw-rstar] draw 1358 (28/200): rstar diff 3.0e-14 | log K -88.931 (production -88.931) | log W burn-in -89.948 stationary -89.985 | sd rstar_hat 0.514 | 2.8s
+[tw-rstar] draw 1408 (29/200): rstar diff 2.0e-14 | log K -84.146 (production -84.146) | log W burn-in -90.370 stationary -90.391 | sd rstar_hat 0.442 | 2.6s
+[tw-rstar] draw 1458 (30/200): rstar diff 9.8e-15 | log K -84.223 (production -84.223) | log W burn-in -90.182 stationary -90.206 | sd rstar_hat 0.456 | 3.0s
+[tw-rstar] draw 1508 (31/200): rstar diff 4.4e-14 | log K -95.675 (production -95.675) | log W burn-in -91.135 stationary -91.149 | sd rstar_hat 0.455 | 2.7s
+[tw-rstar] draw 1559 (32/200): rstar diff 1.4e-14 | log K -86.221 (production -86.221) | log W burn-in -91.384 stationary -91.410 | sd rstar_hat 0.457 | 3.3s
+[tw-rstar] draw 1609 (33/200): rstar diff 3.1e-15 | log K -88.156 (production -88.156) | log W burn-in -93.331 stationary -93.346 | sd rstar_hat 0.441 | 2.8s
+[tw-rstar] draw 1659 (34/200): rstar diff 5.0e-15 | log K -91.043 (production -91.043) | log W burn-in -91.711 stationary -91.724 | sd rstar_hat 0.434 | 3.0s
+[tw-rstar] draw 1709 (35/200): rstar diff 1.1e-14 | log K -86.871 (production -86.871) | log W burn-in -90.222 stationary -90.257 | sd rstar_hat 0.446 | 3.2s
+[tw-rstar] draw 1760 (36/200): rstar diff 2.2e-14 | log K -90.020 (production -90.020) | log W burn-in -93.358 stationary -93.390 | sd rstar_hat 0.386 | 2.8s
+[tw-rstar] draw 1810 (37/200): rstar diff 2.1e-15 | log K -91.371 (production -91.371) | log W burn-in -90.152 stationary -90.192 | sd rstar_hat 0.465 | 2.1s
+[tw-rstar] draw 1860 (38/200): rstar diff 1.0e-14 | log K -86.230 (production -86.230) | log W burn-in -90.444 stationary -90.482 | sd rstar_hat 0.475 | 2.9s
+[tw-rstar] draw 1910 (39/200): rstar diff 1.5e-14 | log K -84.056 (production -84.056) | log W burn-in -91.350 stationary -91.390 | sd rstar_hat 0.582 | 2.9s
+[tw-rstar] draw 1961 (40/200): rstar diff 6.7e-15 | log K -79.878 (production -79.878) | log W burn-in -90.695 stationary -90.723 | sd rstar_hat 0.460 | 2.5s
+[tw-rstar] draw 2011 (41/200): rstar diff 2.9e-15 | log K -91.734 (production -91.734) | log W burn-in -92.074 stationary -92.096 | sd rstar_hat 0.416 | 2.3s
+[tw-rstar] draw 2061 (42/200): rstar diff 4.0e-15 | log K -87.649 (production -87.649) | log W burn-in -90.203 stationary -90.235 | sd rstar_hat 0.503 | 2.4s
+[tw-rstar] draw 2111 (43/200): rstar diff 1.2e-14 | log K -86.037 (production -86.037) | log W burn-in -92.045 stationary -92.073 | sd rstar_hat 0.423 | 3.1s
+[tw-rstar] draw 2162 (44/200): rstar diff 3.8e-15 | log K -83.866 (production -83.866) | log W burn-in -90.568 stationary -90.626 | sd rstar_hat 0.431 | 2.5s
+[tw-rstar] draw 2212 (45/200): rstar diff 1.1e-14 | log K -82.649 (production -82.649) | log W burn-in -89.963 stationary -89.996 | sd rstar_hat 0.483 | 2.6s
+[tw-rstar] draw 2262 (46/200): rstar diff 2.9e-14 | log K -89.502 (production -89.502) | log W burn-in -89.914 stationary -89.945 | sd rstar_hat 0.495 | 2.5s
+[tw-rstar] draw 2312 (47/200): rstar diff 3.6e-14 | log K -81.437 (production -81.437) | log W burn-in -89.828 stationary -89.872 | sd rstar_hat 0.494 | 2.6s
+[tw-rstar] draw 2363 (48/200): rstar diff 1.2e-14 | log K -89.920 (production -89.920) | log W burn-in -89.934 stationary -89.963 | sd rstar_hat 0.480 | 2.3s
+[tw-rstar] draw 2413 (49/200): rstar diff 1.4e-14 | log K -92.108 (production -92.108) | log W burn-in -91.437 stationary -91.451 | sd rstar_hat 0.441 | 2.4s
+[tw-rstar] draw 2463 (50/200): rstar diff 1.8e-14 | log K -90.033 (production -90.033) | log W burn-in -91.716 stationary -91.740 | sd rstar_hat 0.442 | 2.5s
+[tw-rstar] draw 2513 (51/200): rstar diff 1.4e-14 | log K -88.871 (production -88.871) | log W burn-in -91.661 stationary -91.672 | sd rstar_hat 0.428 | 2.1s
+[tw-rstar] draw 2564 (52/200): rstar diff 7.4e-15 | log K -85.666 (production -85.666) | log W burn-in -89.712 stationary -89.748 | sd rstar_hat 0.471 | 2.2s
+[tw-rstar] draw 2614 (53/200): rstar diff 1.8e-14 | log K -84.210 (production -84.210) | log W burn-in -90.766 stationary -90.799 | sd rstar_hat 0.530 | 2.3s
+[tw-rstar] draw 2664 (54/200): rstar diff 2.0e-14 | log K -83.982 (production -83.982) | log W burn-in -90.113 stationary -90.164 | sd rstar_hat 0.501 | 2.6s
+[tw-rstar] draw 2714 (55/200): rstar diff 1.1e-14 | log K -87.334 (production -87.334) | log W burn-in -89.912 stationary -89.942 | sd rstar_hat 0.468 | 2.3s
+[tw-rstar] draw 2765 (56/200): rstar diff 5.9e-15 | log K -85.841 (production -85.841) | log W burn-in -90.358 stationary -90.400 | sd rstar_hat 0.490 | 1.9s
+[tw-rstar] draw 2815 (57/200): rstar diff 1.7e-14 | log K -84.581 (production -84.581) | log W burn-in -90.475 stationary -90.508 | sd rstar_hat 0.473 | 1.9s
+[tw-rstar] draw 2865 (58/200): rstar diff 1.2e-14 | log K -87.154 (production -87.154) | log W burn-in -90.778 stationary -90.834 | sd rstar_hat 0.456 | 2.2s
+[tw-rstar] draw 2915 (59/200): rstar diff 4.2e-15 | log K -85.944 (production -85.944) | log W burn-in -90.267 stationary -90.295 | sd rstar_hat 0.477 | 1.8s
+[tw-rstar] draw 2966 (60/200): rstar diff 1.2e-14 | log K -90.856 (production -90.856) | log W burn-in -90.646 stationary -90.684 | sd rstar_hat 0.505 | 1.8s
+[tw-rstar] draw 3016 (61/200): rstar diff 3.6e-14 | log K -84.557 (production -84.557) | log W burn-in -93.435 stationary -93.457 | sd rstar_hat 0.399 | 2.1s
+[tw-rstar] draw 3066 (62/200): rstar diff 1.2e-14 | log K -90.479 (production -90.479) | log W burn-in -92.127 stationary -92.153 | sd rstar_hat 0.445 | 2.2s
+[tw-rstar] draw 3116 (63/200): rstar diff 6.1e-15 | log K -88.263 (production -88.263) | log W burn-in -90.368 stationary -90.396 | sd rstar_hat 0.493 | 2.0s
+[tw-rstar] draw 3167 (64/200): rstar diff 4.3e-15 | log K -84.682 (production -84.682) | log W burn-in -90.562 stationary -90.584 | sd rstar_hat 0.449 | 2.0s
+[tw-rstar] draw 3217 (65/200): rstar diff 1.7e-14 | log K -89.416 (production -89.416) | log W burn-in -92.343 stationary -92.372 | sd rstar_hat 0.422 | 2.3s
+[tw-rstar] draw 3267 (66/200): rstar diff 5.0e-15 | log K -86.903 (production -86.903) | log W burn-in -92.221 stationary -92.241 | sd rstar_hat 0.419 | 2.0s
+[tw-rstar] draw 3317 (67/200): rstar diff 1.2e-14 | log K -87.080 (production -87.080) | log W burn-in -90.086 stationary -90.127 | sd rstar_hat 0.524 | 2.1s
+[tw-rstar] draw 3367 (68/200): rstar diff 1.6e-14 | log K -93.084 (production -93.084) | log W burn-in -90.515 stationary -90.531 | sd rstar_hat 0.469 | 2.3s
+[tw-rstar] draw 3418 (69/200): rstar diff 2.0e-14 | log K -91.918 (production -91.918) | log W burn-in -90.659 stationary -90.708 | sd rstar_hat 0.443 | 1.6s
+[tw-rstar] draw 3468 (70/200): rstar diff 1.9e-14 | log K -90.525 (production -90.525) | log W burn-in -92.441 stationary -92.464 | sd rstar_hat 0.394 | 2.5s
+[tw-rstar] draw 3518 (71/200): rstar diff 1.0e-14 | log K -85.853 (production -85.853) | log W burn-in -90.505 stationary -90.542 | sd rstar_hat 0.424 | 1.8s
+[tw-rstar] draw 3568 (72/200): rstar diff 1.0e-14 | log K -85.744 (production -85.744) | log W burn-in -93.434 stationary -93.459 | sd rstar_hat 0.404 | 2.6s
+[tw-rstar] draw 3619 (73/200): rstar diff 1.1e-14 | log K -88.095 (production -88.095) | log W burn-in -91.006 stationary -91.018 | sd rstar_hat 0.417 | 2.7s
+[tw-rstar] draw 3669 (74/200): rstar diff 1.2e-14 | log K -85.927 (production -85.927) | log W burn-in -90.117 stationary -90.131 | sd rstar_hat 0.454 | 2.5s
+[tw-rstar] draw 3719 (75/200): rstar diff 3.3e-14 | log K -85.135 (production -85.135) | log W burn-in -89.952 stationary -89.988 | sd rstar_hat 0.505 | 2.4s
+[tw-rstar] draw 3769 (76/200): rstar diff 1.5e-14 | log K -90.011 (production -90.011) | log W burn-in -90.933 stationary -90.963 | sd rstar_hat 0.458 | 2.2s
+[tw-rstar] draw 3820 (77/200): rstar diff 1.9e-14 | log K -89.042 (production -89.042) | log W burn-in -90.035 stationary -90.064 | sd rstar_hat 0.478 | 2.3s
+[tw-rstar] draw 3870 (78/200): rstar diff 1.3e-14 | log K -84.766 (production -84.766) | log W burn-in -90.845 stationary -90.859 | sd rstar_hat 0.434 | 2.3s
+[tw-rstar] draw 3920 (79/200): rstar diff 1.7e-14 | log K -89.319 (production -89.319) | log W burn-in -93.549 stationary -93.562 | sd rstar_hat 0.398 | 2.3s
+[tw-rstar] draw 3970 (80/200): rstar diff 7.3e-15 | log K -85.619 (production -85.619) | log W burn-in -93.162 stationary -93.171 | sd rstar_hat 0.420 | 2.1s
+[tw-rstar] draw 4021 (81/200): rstar diff 6.7e-15 | log K -85.711 (production -85.711) | log W burn-in -89.976 stationary -90.014 | sd rstar_hat 0.491 | 2.5s
+[tw-rstar] draw 4071 (82/200): rstar diff 6.8e-15 | log K -89.592 (production -89.592) | log W burn-in -90.325 stationary -90.365 | sd rstar_hat 0.455 | 2.4s
+[tw-rstar] draw 4121 (83/200): rstar diff 1.6e-14 | log K -94.357 (production -94.357) | log W burn-in -89.809 stationary -89.852 | sd rstar_hat 0.487 | 2.1s
+[tw-rstar] draw 4171 (84/200): rstar diff 7.8e-15 | log K -88.106 (production -88.106) | log W burn-in -90.203 stationary -90.240 | sd rstar_hat 0.470 | 1.9s
+[tw-rstar] draw 4222 (85/200): rstar diff 8.7e-15 | log K -85.193 (production -85.193) | log W burn-in -91.256 stationary -91.306 | sd rstar_hat 0.443 | 1.8s
+[tw-rstar] draw 4272 (86/200): rstar diff 5.9e-15 | log K -88.191 (production -88.191) | log W burn-in -93.675 stationary -93.691 | sd rstar_hat 0.416 | 1.6s
+[tw-rstar] draw 4322 (87/200): rstar diff 9.0e-15 | log K -92.970 (production -92.970) | log W burn-in -89.955 stationary -89.996 | sd rstar_hat 0.489 | 1.7s
+[tw-rstar] draw 4372 (88/200): rstar diff 5.2e-15 | log K -90.385 (production -90.385) | log W burn-in -91.072 stationary -91.094 | sd rstar_hat 0.430 | 1.9s
+[tw-rstar] draw 4423 (89/200): rstar diff 7.8e-15 | log K -83.701 (production -83.701) | log W burn-in -90.664 stationary -90.679 | sd rstar_hat 0.450 | 2.0s
+[tw-rstar] draw 4473 (90/200): rstar diff 1.5e-14 | log K -90.578 (production -90.578) | log W burn-in -89.958 stationary -89.977 | sd rstar_hat 0.492 | 1.8s
+[tw-rstar] draw 4523 (91/200): rstar diff 6.7e-15 | log K -84.801 (production -84.801) | log W burn-in -90.240 stationary -90.266 | sd rstar_hat 0.471 | 1.8s
+[tw-rstar] draw 4573 (92/200): rstar diff 1.8e-14 | log K -90.609 (production -90.609) | log W burn-in -90.284 stationary -90.314 | sd rstar_hat 0.535 | 1.8s
+[tw-rstar] draw 4624 (93/200): rstar diff 5.0e-15 | log K -90.112 (production -90.112) | log W burn-in -90.244 stationary -90.276 | sd rstar_hat 0.509 | 1.6s
+[tw-rstar] draw 4674 (94/200): rstar diff 1.1e-14 | log K -79.825 (production -79.825) | log W burn-in -90.442 stationary -90.474 | sd rstar_hat 0.448 | 1.1s
+[tw-rstar] draw 4724 (95/200): rstar diff 1.6e-14 | log K -89.264 (production -89.264) | log W burn-in -92.014 stationary -92.056 | sd rstar_hat 0.438 | 1.2s
+[tw-rstar] draw 4774 (96/200): rstar diff 1.7e-14 | log K -93.567 (production -93.567) | log W burn-in -91.087 stationary -91.157 | sd rstar_hat 0.442 | 1.1s
+[tw-rstar] draw 4825 (97/200): rstar diff 1.2e-14 | log K -89.654 (production -89.654) | log W burn-in -90.455 stationary -90.491 | sd rstar_hat 0.474 | 1.1s
+[tw-rstar] draw 4875 (98/200): rstar diff 1.6e-14 | log K -88.508 (production -88.508) | log W burn-in -95.288 stationary -95.286 | sd rstar_hat 0.390 | 1.2s
+[tw-rstar] draw 4925 (99/200): rstar diff 5.3e-15 | log K -85.852 (production -85.852) | log W burn-in -90.022 stationary -90.052 | sd rstar_hat 0.507 | 1.2s
+[tw-rstar] draw 4975 (100/200): rstar diff 6.7e-15 | log K -83.192 (production -83.192) | log W burn-in -90.210 stationary -90.240 | sd rstar_hat 0.486 | 1.5s
+[tw-rstar] draw 5026 (101/200): rstar diff 1.0e-14 | log K -87.515 (production -87.515) | log W burn-in -90.996 stationary -91.012 | sd rstar_hat 0.428 | 1.7s
+[tw-rstar] draw 5076 (102/200): rstar diff 7.2e-15 | log K -95.223 (production -95.223) | log W burn-in -90.707 stationary -90.740 | sd rstar_hat 0.447 | 1.3s
+[tw-rstar] draw 5126 (103/200): rstar diff 1.8e-14 | log K -89.050 (production -89.050) | log W burn-in -90.650 stationary -90.688 | sd rstar_hat 0.460 | 1.2s
+[tw-rstar] draw 5176 (104/200): rstar diff 1.8e-14 | log K -87.425 (production -87.425) | log W burn-in -90.142 stationary -90.175 | sd rstar_hat 0.493 | 1.3s
+[tw-rstar] draw 5227 (105/200): rstar diff 1.6e-14 | log K -97.772 (production -97.772) | log W burn-in -93.047 stationary -93.064 | sd rstar_hat 0.419 | 1.0s
+[tw-rstar] draw 5277 (106/200): rstar diff 1.1e-14 | log K -90.108 (production -90.108) | log W burn-in -90.079 stationary -90.124 | sd rstar_hat 0.472 | 0.9s
+[tw-rstar] draw 5327 (107/200): rstar diff 7.6e-15 | log K -92.788 (production -92.788) | log W burn-in -91.121 stationary -91.144 | sd rstar_hat 0.455 | 1.2s
+[tw-rstar] draw 5377 (108/200): rstar diff 1.2e-14 | log K -88.763 (production -88.763) | log W burn-in -90.037 stationary -90.062 | sd rstar_hat 0.465 | 1.3s
+[tw-rstar] draw 5428 (109/200): rstar diff 3.7e-14 | log K -92.980 (production -92.980) | log W burn-in -92.182 stationary -92.190 | sd rstar_hat 0.448 | 1.1s
+[tw-rstar] draw 5478 (110/200): rstar diff 4.5e-15 | log K -88.218 (production -88.218) | log W burn-in -91.040 stationary -91.064 | sd rstar_hat 0.469 | 1.3s
+[tw-rstar] draw 5528 (111/200): rstar diff 1.9e-14 | log K -90.054 (production -90.054) | log W burn-in -90.150 stationary -90.197 | sd rstar_hat 0.497 | 1.3s
+[tw-rstar] draw 5578 (112/200): rstar diff 5.6e-15 | log K -88.400 (production -88.400) | log W burn-in -90.930 stationary -90.973 | sd rstar_hat 0.423 | 1.1s
+[tw-rstar] draw 5629 (113/200): rstar diff 3.8e-15 | log K -85.613 (production -85.613) | log W burn-in -91.479 stationary -91.500 | sd rstar_hat 0.429 | 1.2s
+[tw-rstar] draw 5679 (114/200): rstar diff 1.7e-14 | log K -90.989 (production -90.989) | log W burn-in -89.864 stationary -89.883 | sd rstar_hat 0.442 | 1.0s
+[tw-rstar] draw 5729 (115/200): rstar diff 2.5e-14 | log K -87.402 (production -87.402) | log W burn-in -90.236 stationary -90.265 | sd rstar_hat 0.527 | 1.1s
+[tw-rstar] draw 5779 (116/200): rstar diff 3.5e-15 | log K -82.463 (production -82.463) | log W burn-in -90.294 stationary -90.322 | sd rstar_hat 0.478 | 1.2s
+[tw-rstar] draw 5830 (117/200): rstar diff 1.0e-14 | log K -87.261 (production -87.261) | log W burn-in -90.369 stationary -90.397 | sd rstar_hat 0.453 | 1.2s
+[tw-rstar] draw 5880 (118/200): rstar diff 1.1e-14 | log K -97.101 (production -97.101) | log W burn-in -90.782 stationary -90.818 | sd rstar_hat 0.448 | 1.3s
+[tw-rstar] draw 5930 (119/200): rstar diff 2.6e-14 | log K -90.030 (production -90.030) | log W burn-in -89.961 stationary -89.994 | sd rstar_hat 0.479 | 1.4s
+[tw-rstar] draw 5980 (120/200): rstar diff 4.4e-15 | log K -90.586 (production -90.586) | log W burn-in -91.289 stationary -91.306 | sd rstar_hat 0.450 | 1.4s
+[tw-rstar] draw 6031 (121/200): rstar diff 1.9e-14 | log K -90.365 (production -90.365) | log W burn-in -91.850 stationary -91.864 | sd rstar_hat 0.428 | 1.1s
+[tw-rstar] draw 6081 (122/200): rstar diff 1.7e-14 | log K -91.144 (production -91.144) | log W burn-in -90.216 stationary -90.243 | sd rstar_hat 0.492 | 1.1s
+[tw-rstar] draw 6131 (123/200): rstar diff 1.1e-14 | log K -80.230 (production -80.230) | log W burn-in -91.141 stationary -91.164 | sd rstar_hat 0.447 | 1.0s
+[tw-rstar] draw 6181 (124/200): rstar diff 3.1e-14 | log K -91.344 (production -91.344) | log W burn-in -89.991 stationary -90.020 | sd rstar_hat 0.486 | 1.2s
+[tw-rstar] draw 6232 (125/200): rstar diff 4.4e-15 | log K -91.622 (production -91.622) | log W burn-in -90.239 stationary -90.275 | sd rstar_hat 0.490 | 1.4s
+[tw-rstar] draw 6282 (126/200): rstar diff 1.8e-15 | log K -89.039 (production -89.039) | log W burn-in -90.175 stationary -90.228 | sd rstar_hat 0.463 | 1.6s
+[tw-rstar] draw 6332 (127/200): rstar diff 2.7e-15 | log K -82.749 (production -82.749) | log W burn-in -90.734 stationary -90.788 | sd rstar_hat 0.460 | 1.5s
+[tw-rstar] draw 6382 (128/200): rstar diff 5.1e-14 | log K -89.891 (production -89.891) | log W burn-in -92.040 stationary -92.074 | sd rstar_hat 0.424 | 1.7s
+[tw-rstar] draw 6433 (129/200): rstar diff 1.7e-14 | log K -87.648 (production -87.648) | log W burn-in -90.811 stationary -90.834 | sd rstar_hat 0.480 | 1.0s
+[tw-rstar] draw 6483 (130/200): rstar diff 1.7e-14 | log K -87.612 (production -87.612) | log W burn-in -91.386 stationary -91.402 | sd rstar_hat 0.435 | 1.6s
+[tw-rstar] draw 6533 (131/200): rstar diff 2.3e-15 | log K -91.056 (production -91.056) | log W burn-in -90.775 stationary -90.799 | sd rstar_hat 0.466 | 1.9s
+[tw-rstar] draw 6583 (132/200): rstar diff 1.4e-14 | log K -91.321 (production -91.321) | log W burn-in -90.925 stationary -90.945 | sd rstar_hat 0.439 | 1.7s
+[tw-rstar] draw 6634 (133/200): rstar diff 8.4e-15 | log K -84.201 (production -84.201) | log W burn-in -90.339 stationary -90.363 | sd rstar_hat 0.487 | 1.3s
+[tw-rstar] draw 6684 (134/200): rstar diff 1.8e-14 | log K -87.922 (production -87.922) | log W burn-in -91.596 stationary -91.612 | sd rstar_hat 0.450 | 1.4s
+[tw-rstar] draw 6734 (135/200): rstar diff 4.2e-15 | log K -95.360 (production -95.360) | log W burn-in -92.873 stationary -92.896 | sd rstar_hat 0.429 | 2.0s
+[tw-rstar] draw 6784 (136/200): rstar diff 7.8e-15 | log K -83.869 (production -83.869) | log W burn-in -91.218 stationary -91.253 | sd rstar_hat 0.431 | 1.8s
+[tw-rstar] draw 6834 (137/200): rstar diff 1.2e-14 | log K -86.497 (production -86.497) | log W burn-in -89.943 stationary -89.993 | sd rstar_hat 0.485 | 1.5s
+[tw-rstar] draw 6885 (138/200): rstar diff 1.4e-14 | log K -92.881 (production -92.881) | log W burn-in -90.220 stationary -90.251 | sd rstar_hat 0.486 | 1.4s
+[tw-rstar] draw 6935 (139/200): rstar diff 1.4e-14 | log K -84.693 (production -84.693) | log W burn-in -90.172 stationary -90.202 | sd rstar_hat 0.492 | 1.4s
+[tw-rstar] draw 6985 (140/200): rstar diff 3.1e-14 | log K -88.630 (production -88.630) | log W burn-in -90.439 stationary -90.469 | sd rstar_hat 0.476 | 2.0s
+[tw-rstar] draw 7035 (141/200): rstar diff 1.8e-14 | log K -86.056 (production -86.056) | log W burn-in -91.833 stationary -91.849 | sd rstar_hat 0.422 | 2.2s
+[tw-rstar] draw 7086 (142/200): rstar diff 8.1e-15 | log K -84.498 (production -84.498) | log W burn-in -91.400 stationary -91.419 | sd rstar_hat 0.416 | 1.6s
+[tw-rstar] draw 7136 (143/200): rstar diff 4.0e-15 | log K -92.338 (production -92.338) | log W burn-in -90.268 stationary -90.304 | sd rstar_hat 0.541 | 1.0s
+[tw-rstar] draw 7186 (144/200): rstar diff 1.8e-15 | log K -87.645 (production -87.645) | log W burn-in -90.300 stationary -90.323 | sd rstar_hat 0.468 | 1.4s
+[tw-rstar] draw 7236 (145/200): rstar diff 1.4e-14 | log K -88.685 (production -88.685) | log W burn-in -90.061 stationary -90.086 | sd rstar_hat 0.486 | 1.6s
+[tw-rstar] draw 7287 (146/200): rstar diff 4.1e-15 | log K -90.368 (production -90.368) | log W burn-in -90.572 stationary -90.597 | sd rstar_hat 0.493 | 2.2s
+[tw-rstar] draw 7337 (147/200): rstar diff 6.4e-15 | log K -88.848 (production -88.848) | log W burn-in -91.781 stationary -91.803 | sd rstar_hat 0.410 | 2.4s
+[tw-rstar] draw 7387 (148/200): rstar diff 7.5e-15 | log K -86.560 (production -86.560) | log W burn-in -90.160 stationary -90.194 | sd rstar_hat 0.474 | 2.2s
+[tw-rstar] draw 7437 (149/200): rstar diff 1.9e-14 | log K -93.324 (production -93.324) | log W burn-in -89.989 stationary -90.001 | sd rstar_hat 0.457 | 1.7s
+[tw-rstar] draw 7488 (150/200): rstar diff 2.1e-14 | log K -82.634 (production -82.634) | log W burn-in -91.368 stationary -91.378 | sd rstar_hat 0.437 | 1.5s
+[tw-rstar] draw 7538 (151/200): rstar diff 1.1e-14 | log K -94.493 (production -94.493) | log W burn-in -93.782 stationary -93.848 | sd rstar_hat 0.399 | 1.8s
+[tw-rstar] draw 7588 (152/200): rstar diff 1.1e-14 | log K -87.960 (production -87.960) | log W burn-in -90.949 stationary -91.017 | sd rstar_hat 0.463 | 1.6s
+[tw-rstar] draw 7638 (153/200): rstar diff 4.2e-15 | log K -88.493 (production -88.493) | log W burn-in -90.541 stationary -90.581 | sd rstar_hat 0.453 | 1.4s
+[tw-rstar] draw 7689 (154/200): rstar diff 2.0e-14 | log K -86.639 (production -86.639) | log W burn-in -90.300 stationary -90.340 | sd rstar_hat 0.463 | 1.2s
+[tw-rstar] draw 7739 (155/200): rstar diff 9.5e-15 | log K -88.324 (production -88.324) | log W burn-in -90.818 stationary -90.838 | sd rstar_hat 0.455 | 1.6s
+[tw-rstar] draw 7789 (156/200): rstar diff 9.1e-15 | log K -80.879 (production -80.879) | log W burn-in -91.157 stationary -91.196 | sd rstar_hat 0.499 | 1.8s
+[tw-rstar] draw 7839 (157/200): rstar diff 7.2e-15 | log K -90.009 (production -90.009) | log W burn-in -89.782 stationary -89.807 | sd rstar_hat 0.486 | 2.4s
+[tw-rstar] draw 7890 (158/200): rstar diff 1.4e-14 | log K -93.357 (production -93.357) | log W burn-in -90.955 stationary -90.984 | sd rstar_hat 0.472 | 1.9s
+[tw-rstar] draw 7940 (159/200): rstar diff 4.0e-14 | log K -84.771 (production -84.771) | log W burn-in -90.874 stationary -90.891 | sd rstar_hat 0.452 | 1.5s
+[tw-rstar] draw 7990 (160/200): rstar diff 5.1e-15 | log K -84.611 (production -84.611) | log W burn-in -90.376 stationary -90.398 | sd rstar_hat 0.455 | 1.4s
+[tw-rstar] draw 8040 (161/200): rstar diff 1.1e-14 | log K -85.913 (production -85.913) | log W burn-in -90.575 stationary -90.597 | sd rstar_hat 0.496 | 1.4s
+[tw-rstar] draw 8091 (162/200): rstar diff 2.5e-14 | log K -88.318 (production -88.318) | log W burn-in -91.059 stationary -91.081 | sd rstar_hat 0.430 | 1.3s
+[tw-rstar] draw 8141 (163/200): rstar diff 1.2e-14 | log K -89.797 (production -89.797) | log W burn-in -90.383 stationary -90.438 | sd rstar_hat 0.458 | 1.7s
+[tw-rstar] draw 8191 (164/200): rstar diff 1.8e-14 | log K -95.703 (production -95.703) | log W burn-in -90.477 stationary -90.506 | sd rstar_hat 0.461 | 1.8s
+[tw-rstar] draw 8241 (165/200): rstar diff 2.9e-14 | log K -84.026 (production -84.026) | log W burn-in -91.221 stationary -91.238 | sd rstar_hat 0.427 | 1.3s
+[tw-rstar] draw 8292 (166/200): rstar diff 8.3e-15 | log K -89.044 (production -89.044) | log W burn-in -92.302 stationary -92.329 | sd rstar_hat 0.458 | 1.8s
+[tw-rstar] draw 8342 (167/200): rstar diff 2.7e-14 | log K -80.944 (production -80.944) | log W burn-in -90.166 stationary -90.206 | sd rstar_hat 0.465 | 1.5s
+[tw-rstar] draw 8392 (168/200): rstar diff 1.7e-14 | log K -84.056 (production -84.056) | log W burn-in -92.340 stationary -92.352 | sd rstar_hat 0.434 | 1.0s
+[tw-rstar] draw 8442 (169/200): rstar diff 2.9e-14 | log K -91.111 (production -91.111) | log W burn-in -90.501 stationary -90.538 | sd rstar_hat 0.458 | 1.0s
+[tw-rstar] draw 8493 (170/200): rstar diff 3.0e-15 | log K -94.661 (production -94.661) | log W burn-in -90.112 stationary -90.150 | sd rstar_hat 0.549 | 1.0s
+[tw-rstar] draw 8543 (171/200): rstar diff 2.7e-15 | log K -90.916 (production -90.916) | log W burn-in -91.989 stationary -92.015 | sd rstar_hat 0.455 | 0.9s
+[tw-rstar] draw 8593 (172/200): rstar diff 3.2e-15 | log K -89.081 (production -89.081) | log W burn-in -90.045 stationary -90.071 | sd rstar_hat 0.473 | 1.2s
+[tw-rstar] draw 8643 (173/200): rstar diff 1.3e-14 | log K -86.979 (production -86.979) | log W burn-in -90.129 stationary -90.156 | sd rstar_hat 0.531 | 0.9s
+[tw-rstar] draw 8694 (174/200): rstar diff 2.3e-14 | log K -88.255 (production -88.255) | log W burn-in -93.885 stationary -93.895 | sd rstar_hat 0.413 | 1.3s
+[tw-rstar] draw 8744 (175/200): rstar diff 6.8e-15 | log K -88.887 (production -88.887) | log W burn-in -90.479 stationary -90.495 | sd rstar_hat 0.427 | 0.9s
+[tw-rstar] draw 8794 (176/200): rstar diff 2.1e-14 | log K -92.899 (production -92.899) | log W burn-in -90.422 stationary -90.444 | sd rstar_hat 0.452 | 1.3s
+[tw-rstar] draw 8844 (177/200): rstar diff 2.2e-15 | log K -83.001 (production -83.001) | log W burn-in -90.497 stationary -90.529 | sd rstar_hat 0.448 | 1.0s
+[tw-rstar] draw 8895 (178/200): rstar diff 1.9e-14 | log K -85.660 (production -85.660) | log W burn-in -90.499 stationary -90.507 | sd rstar_hat 0.449 | 1.2s
+[tw-rstar] draw 8945 (179/200): rstar diff 8.8e-15 | log K -88.455 (production -88.455) | log W burn-in -91.531 stationary -91.553 | sd rstar_hat 0.448 | 0.9s
+[tw-rstar] draw 8995 (180/200): rstar diff 1.3e-14 | log K -90.265 (production -90.265) | log W burn-in -90.895 stationary -90.918 | sd rstar_hat 0.418 | 0.8s
+[tw-rstar] draw 9045 (181/200): rstar diff 5.5e-15 | log K -83.985 (production -83.985) | log W burn-in -91.352 stationary -91.374 | sd rstar_hat 0.468 | 1.3s
+[tw-rstar] draw 9096 (182/200): rstar diff 2.1e-14 | log K -86.264 (production -86.264) | log W burn-in -90.339 stationary -90.370 | sd rstar_hat 0.507 | 1.0s
+[tw-rstar] draw 9146 (183/200): rstar diff 1.8e-14 | log K -80.106 (production -80.106) | log W burn-in -90.264 stationary -90.290 | sd rstar_hat 0.471 | 1.0s
+[tw-rstar] draw 9196 (184/200): rstar diff 1.2e-14 | log K -97.346 (production -97.346) | log W burn-in -90.082 stationary -90.114 | sd rstar_hat 0.499 | 0.9s
+[tw-rstar] draw 9246 (185/200): rstar diff 3.2e-15 | log K -88.987 (production -88.987) | log W burn-in -90.073 stationary -90.107 | sd rstar_hat 0.480 | 1.0s
+[tw-rstar] draw 9297 (186/200): rstar diff 2.8e-14 | log K -84.186 (production -84.186) | log W burn-in -92.725 stationary -92.769 | sd rstar_hat 0.406 | 1.2s
+[tw-rstar] draw 9347 (187/200): rstar diff 7.0e-15 | log K -88.924 (production -88.924) | log W burn-in -92.522 stationary -92.556 | sd rstar_hat 0.416 | 1.1s
+[tw-rstar] draw 9397 (188/200): rstar diff 3.8e-14 | log K -87.821 (production -87.821) | log W burn-in -91.424 stationary -91.470 | sd rstar_hat 0.461 | 1.3s
+[tw-rstar] draw 9447 (189/200): rstar diff 1.4e-14 | log K -89.368 (production -89.368) | log W burn-in -90.208 stationary -90.226 | sd rstar_hat 0.460 | 1.2s
+[tw-rstar] draw 9498 (190/200): rstar diff 2.3e-14 | log K -85.462 (production -85.462) | log W burn-in -90.655 stationary -90.678 | sd rstar_hat 0.465 | 1.0s
+[tw-rstar] draw 9548 (191/200): rstar diff 2.9e-15 | log K -92.489 (production -92.489) | log W burn-in -90.420 stationary -90.455 | sd rstar_hat 0.459 | 1.3s
+[tw-rstar] draw 9598 (192/200): rstar diff 6.4e-15 | log K -85.873 (production -85.873) | log W burn-in -93.010 stationary -93.027 | sd rstar_hat 0.395 | 0.9s
+[tw-rstar] draw 9648 (193/200): rstar diff 8.9e-15 | log K -86.854 (production -86.854) | log W burn-in -90.473 stationary -90.501 | sd rstar_hat 0.490 | 1.1s
+[tw-rstar] draw 9699 (194/200): rstar diff 7.7e-15 | log K -89.559 (production -89.559) | log W burn-in -93.184 stationary -93.201 | sd rstar_hat 0.397 | 1.1s
+[tw-rstar] draw 9749 (195/200): rstar diff 1.6e-14 | log K -95.095 (production -95.095) | log W burn-in -90.374 stationary -90.407 | sd rstar_hat 0.499 | 1.4s
+[tw-rstar] draw 9799 (196/200): rstar diff 8.9e-15 | log K -81.534 (production -81.534) | log W burn-in -90.972 stationary -90.995 | sd rstar_hat 0.436 | 1.1s
+[tw-rstar] draw 9849 (197/200): rstar diff 1.6e-14 | log K -92.805 (production -92.805) | log W burn-in -93.119 stationary -93.129 | sd rstar_hat 0.401 | 1.1s
+[tw-rstar] draw 9900 (198/200): rstar diff 2.5e-14 | log K -94.339 (production -94.339) | log W burn-in -90.204 stationary -90.233 | sd rstar_hat 0.477 | 1.7s
+[tw-rstar] draw 9950 (199/200): rstar diff 2.2e-15 | log K -83.828 (production -83.828) | log W burn-in -90.579 stationary -90.609 | sd rstar_hat 0.450 | 1.8s
+[tw-rstar] draw 10000 (200/200): rstar diff 1.2e-14 | log K -80.940 (production -80.940) | log W burn-in -90.066 stationary -90.093 | sd rstar_hat 0.508 | 1.3s
+==TW RSTAR DONE==
+==EXIT 0==

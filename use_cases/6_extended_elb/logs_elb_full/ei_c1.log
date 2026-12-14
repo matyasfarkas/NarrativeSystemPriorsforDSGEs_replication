@@ -1,0 +1,256 @@
+Remove redundant variables in non-stochastic steady state problem:	0.926 seconds
+Set up non-stochastic steady state problem:				11.708 seconds
+Find non-stochastic steady state:					2.131 seconds
+Take symbolic derivatives up to first order:				3.151 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.385 seconds
+Set up non-stochastic steady state problem:				0.694 seconds
+Find non-stochastic steady state:					0.891 seconds
+Take symbolic derivatives up to first order:				0.158 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[ef-rwmh ei] seed=20261121 start = last draw of 2019 chain c1 lp=-1346.904 ll=-1297.517 nsp=-2.161 irf=-20.901 nexp=1
+[ef-rwmh ei] it 1000 (adapt) acc 0.260 scale 0.336 lp -1327.67 ll -1267.31 nsp -1.68 irf -24.02 nexp 1 9s
+[ef-rwmh ei] it 2000 (adapt) acc 0.206 scale 0.257 lp -1341.27 ll -1287.86 nsp -1.73 irf -22.16 nexp 1 16s
+[ef-rwmh ei] it 3000 (adapt) acc 0.221 scale 0.226 lp -1334.53 ll -1270.02 nsp -1.62 irf -20.07 nexp 1 23s
+[ef-rwmh ei] it 4000 (adapt) acc 0.303 scale 0.277 lp -1329.52 ll -1268.30 nsp -3.24 irf -18.53 nexp 2 32s
+[ef-rwmh ei] it 5000 (adapt) acc 0.254 scale 0.280 lp -1333.91 ll -1271.39 nsp -1.40 irf -22.94 nexp 1 41s
+[ef-rwmh ei] it 6000 (adapt) acc 0.266 scale 0.293 lp -1335.58 ll -1269.18 nsp -2.20 irf -25.99 nexp 1 48s
+[ef-rwmh ei] it 7000 (adapt) acc 0.254 scale 0.297 lp -1335.45 ll -1288.66 nsp -2.29 irf -12.44 nexp 2 56s
+[ef-rwmh ei] it 8000 (adapt) acc 0.196 scale 0.261 lp -1334.87 ll -1278.82 nsp -3.31 irf -22.42 nexp 3 66s
+[ef-rwmh ei] it 9000 (adapt) acc 0.252 scale 0.262 lp -1332.63 ll -1274.44 nsp -5.04 irf -23.48 nexp 3 77s
+[ef-rwmh ei] it 10000 (adapt) acc 0.232 scale 0.253 lp -1336.42 ll -1263.04 nsp -4.56 irf -29.39 nexp 1 85s
+[ef-rwmh ei] it 11000 (adapt) acc 0.286 scale 0.271 lp -1330.88 ll -1269.34 nsp -3.69 irf -21.81 nexp 2 93s
+[ef-rwmh ei] it 12000 (adapt) acc 0.275 scale 0.284 lp -1326.85 ll -1263.96 nsp -3.08 irf -23.30 nexp 2 102s
+[ef-rwmh ei] it 13000 (adapt) acc 0.225 scale 0.271 lp -1332.63 ll -1259.23 nsp -3.34 irf -27.88 nexp 1 110s
+[ef-rwmh ei] it 14000 (adapt) acc 0.244 scale 0.269 lp -1336.06 ll -1268.29 nsp -10.72 irf -20.98 nexp 3 119s
+[ef-rwmh ei] it 15000 (adapt) acc 0.278 scale 0.281 lp -1330.86 ll -1271.66 nsp -2.69 irf -19.71 nexp 0 129s
+[ef-rwmh ei] it 16000 (adapt) acc 0.225 scale 0.270 lp -1332.51 ll -1269.90 nsp -3.12 irf -20.15 nexp 2 137s
+[ef-rwmh ei] it 17000 (adapt) acc 0.260 scale 0.275 lp -1333.80 ll -1275.74 nsp -4.53 irf -15.58 nexp 3 146s
+[ef-rwmh ei] it 18000 (adapt) acc 0.259 scale 0.278 lp -1334.52 ll -1270.60 nsp -3.34 irf -24.35 nexp 1 156s
+[ef-rwmh ei] it 19000 (adapt) acc 0.237 scale 0.273 lp -1325.98 ll -1265.03 nsp -7.03 irf -20.15 nexp 3 165s
+[ef-rwmh ei] it 20000 (adapt) acc 0.260 scale 0.277 lp -1329.61 ll -1268.93 nsp -3.89 irf -21.19 nexp 2 174s
+[ef-rwmh ei] it 21000 (keep) acc 0.265 scale 0.277 lp -1338.59 ll -1266.31 nsp -5.66 irf -30.54 nexp 2 183s
+[ef-rwmh ei] it 22000 (keep) acc 0.188 scale 0.277 lp -1331.56 ll -1269.06 nsp -8.84 irf -14.71 nexp 5 191s
+[ef-rwmh ei] it 23000 (keep) acc 0.182 scale 0.277 lp -1342.19 ll -1283.07 nsp -4.63 irf -14.50 nexp 2 200s
+[ef-rwmh ei] it 24000 (keep) acc 0.194 scale 0.277 lp -1331.30 ll -1260.20 nsp -6.78 irf -22.73 nexp 2 208s
+[ef-rwmh ei] it 25000 (keep) acc 0.156 scale 0.277 lp -1341.45 ll -1274.09 nsp -3.24 irf -22.55 nexp 2 216s
+[ef-rwmh ei] it 26000 (keep) acc 0.203 scale 0.277 lp -1333.69 ll -1270.57 nsp -1.91 irf -25.52 nexp 1 223s
+[ef-rwmh ei] it 27000 (keep) acc 0.293 scale 0.277 lp -1337.83 ll -1262.42 nsp -4.30 irf -24.12 nexp 2 233s
+[ef-rwmh ei] it 28000 (keep) acc 0.230 scale 0.277 lp -1337.85 ll -1280.59 nsp -2.54 irf -18.16 nexp 1 241s
+[ef-rwmh ei] it 29000 (keep) acc 0.245 scale 0.277 lp -1338.55 ll -1281.11 nsp -3.48 irf -22.14 nexp 2 249s
+[ef-rwmh ei] it 30000 (keep) acc 0.295 scale 0.277 lp -1327.54 ll -1270.35 nsp -0.57 irf -21.22 nexp 0 258s
+[ef-rwmh ei] it 31000 (keep) acc 0.213 scale 0.277 lp -1327.43 ll -1260.93 nsp -5.76 irf -20.60 nexp 1 266s
+[ef-rwmh ei] it 32000 (keep) acc 0.213 scale 0.277 lp -1330.56 ll -1276.63 nsp -3.94 irf -17.62 nexp 2 274s
+[ef-rwmh ei] it 33000 (keep) acc 0.297 scale 0.277 lp -1334.43 ll -1278.61 nsp -3.69 irf -16.77 nexp 2 282s
+[ef-rwmh ei] it 34000 (keep) acc 0.262 scale 0.277 lp -1337.23 ll -1278.65 nsp -3.79 irf -26.07 nexp 3 289s
+[ef-rwmh ei] it 35000 (keep) acc 0.237 scale 0.277 lp -1330.43 ll -1268.97 nsp -1.40 irf -26.09 nexp 1 297s
+[ef-rwmh ei] it 36000 (keep) acc 0.210 scale 0.277 lp -1334.93 ll -1270.27 nsp -2.43 irf -21.61 nexp 1 305s
+[ef-rwmh ei] it 37000 (keep) acc 0.286 scale 0.277 lp -1330.76 ll -1272.12 nsp -4.31 irf -22.23 nexp 2 313s
+[ef-rwmh ei] it 38000 (keep) acc 0.211 scale 0.277 lp -1324.68 ll -1260.98 nsp -3.12 irf -27.05 nexp 1 320s
+[ef-rwmh ei] it 39000 (keep) acc 0.226 scale 0.277 lp -1330.53 ll -1273.84 nsp -2.79 irf -19.21 nexp 1 328s
+[ef-rwmh ei] it 40000 (keep) acc 0.285 scale 0.277 lp -1327.04 ll -1267.89 nsp -3.91 irf -14.80 nexp 1 336s
+[ef-rwmh ei] it 41000 (keep) acc 0.235 scale 0.277 lp -1344.34 ll -1283.03 nsp -3.78 irf -19.14 nexp 1 344s
+[ef-rwmh ei] it 42000 (keep) acc 0.232 scale 0.277 lp -1338.08 ll -1278.81 nsp -3.89 irf -29.05 nexp 2 352s
+[ef-rwmh ei] it 43000 (keep) acc 0.288 scale 0.277 lp -1330.57 ll -1273.20 nsp -3.95 irf -11.98 nexp 3 360s
+[ef-rwmh ei] it 44000 (keep) acc 0.200 scale 0.277 lp -1332.61 ll -1271.86 nsp -7.60 irf -23.71 nexp 3 375s
+[ef-rwmh ei] it 45000 (keep) acc 0.254 scale 0.277 lp -1328.92 ll -1267.57 nsp -4.76 irf -16.92 nexp 2 387s
+[ef-rwmh ei] it 46000 (keep) acc 0.231 scale 0.277 lp -1329.96 ll -1271.12 nsp -5.20 irf -19.62 nexp 3 397s
+[ef-rwmh ei] it 47000 (keep) acc 0.178 scale 0.277 lp -1330.14 ll -1268.99 nsp -6.32 irf -20.83 nexp 2 406s
+[ef-rwmh ei] it 48000 (keep) acc 0.310 scale 0.277 lp -1342.26 ll -1269.27 nsp -5.51 irf -21.82 nexp 3 414s
+[ef-rwmh ei] it 49000 (keep) acc 0.283 scale 0.277 lp -1334.24 ll -1277.42 nsp -6.29 irf -16.46 nexp 3 423s
+[ef-rwmh ei] it 50000 (keep) acc 0.222 scale 0.277 lp -1330.54 ll -1275.30 nsp -5.81 irf -16.21 nexp 3 431s
+[ef-rwmh ei] it 51000 (keep) acc 0.250 scale 0.277 lp -1337.55 ll -1278.63 nsp -1.25 irf -24.22 nexp 1 440s
+[ef-rwmh ei] it 52000 (keep) acc 0.253 scale 0.277 lp -1325.27 ll -1258.04 nsp -5.92 irf -20.82 nexp 2 451s
+[ef-rwmh ei] it 53000 (keep) acc 0.213 scale 0.277 lp -1332.69 ll -1278.50 nsp -1.17 irf -13.74 nexp 0 459s
+[ef-rwmh ei] it 54000 (keep) acc 0.268 scale 0.277 lp -1330.28 ll -1269.61 nsp -2.93 irf -23.80 nexp 2 468s
+[ef-rwmh ei] it 55000 (keep) acc 0.241 scale 0.277 lp -1341.01 ll -1284.25 nsp -2.09 irf -15.28 nexp 0 476s
+[ef-rwmh ei] it 56000 (keep) acc 0.195 scale 0.277 lp -1331.87 ll -1271.91 nsp -4.13 irf -24.12 nexp 2 487s
+[ef-rwmh ei] it 57000 (keep) acc 0.250 scale 0.277 lp -1339.73 ll -1276.26 nsp -4.55 irf -18.61 nexp 3 499s
+[ef-rwmh ei] it 58000 (keep) acc 0.284 scale 0.277 lp -1326.78 ll -1272.50 nsp -4.16 irf -17.85 nexp 4 507s
+[ef-rwmh ei] it 59000 (keep) acc 0.252 scale 0.277 lp -1330.50 ll -1279.59 nsp -1.39 irf -11.59 nexp 1 516s
+[ef-rwmh ei] it 60000 (keep) acc 0.283 scale 0.277 lp -1332.60 ll -1269.37 nsp -3.62 irf -20.36 nexp 2 528s
+[ef-rwmh ei] it 61000 (keep) acc 0.213 scale 0.277 lp -1331.68 ll -1279.84 nsp -3.79 irf -18.49 nexp 3 535s
+[ef-rwmh ei] it 62000 (keep) acc 0.209 scale 0.277 lp -1331.69 ll -1271.35 nsp -2.32 irf -23.14 nexp 1 544s
+[ef-rwmh ei] it 63000 (keep) acc 0.224 scale 0.277 lp -1331.54 ll -1264.10 nsp -2.94 irf -26.65 nexp 1 553s
+[ef-rwmh ei] it 64000 (keep) acc 0.273 scale 0.277 lp -1336.77 ll -1270.86 nsp -1.14 irf -24.99 nexp 0 566s
+[ef-rwmh ei] it 65000 (keep) acc 0.198 scale 0.277 lp -1327.91 ll -1258.64 nsp -6.55 irf -27.88 nexp 2 575s
+[ef-rwmh ei] it 66000 (keep) acc 0.278 scale 0.277 lp -1340.31 ll -1281.62 nsp -3.99 irf -18.09 nexp 3 586s
+[ef-rwmh ei] it 67000 (keep) acc 0.297 scale 0.277 lp -1332.07 ll -1267.08 nsp -2.24 irf -21.77 nexp 1 597s
+[ef-rwmh ei] it 68000 (keep) acc 0.262 scale 0.277 lp -1335.98 ll -1281.27 nsp -2.11 irf -15.56 nexp 1 607s
+[ef-rwmh ei] it 69000 (keep) acc 0.251 scale 0.277 lp -1332.52 ll -1277.25 nsp -3.11 irf -15.90 nexp 3 617s
+[ef-rwmh ei] it 70000 (keep) acc 0.187 scale 0.277 lp -1334.32 ll -1260.68 nsp -9.36 irf -22.82 nexp 4 626s
+[ef-rwmh ei] it 71000 (keep) acc 0.230 scale 0.277 lp -1336.70 ll -1262.31 nsp -6.79 irf -25.01 nexp 2 636s
+[ef-rwmh ei] it 72000 (keep) acc 0.256 scale 0.277 lp -1330.66 ll -1276.61 nsp -6.03 irf -13.73 nexp 4 646s
+[ef-rwmh ei] it 73000 (keep) acc 0.234 scale 0.277 lp -1331.81 ll -1261.74 nsp -2.19 irf -25.56 nexp 1 655s
+[ef-rwmh ei] it 74000 (keep) acc 0.273 scale 0.277 lp -1327.03 ll -1269.21 nsp -2.73 irf -18.08 nexp 2 667s
+[ef-rwmh ei] it 75000 (keep) acc 0.266 scale 0.277 lp -1346.41 ll -1285.62 nsp -1.37 irf -27.31 nexp 1 676s
+[ef-rwmh ei] it 76000 (keep) acc 0.258 scale 0.277 lp -1341.51 ll -1279.76 nsp -4.94 irf -23.10 nexp 3 684s
+[ef-rwmh ei] it 77000 (keep) acc 0.263 scale 0.277 lp -1335.17 ll -1282.30 nsp -3.18 irf -17.03 nexp 1 693s
+[ef-rwmh ei] it 78000 (keep) acc 0.188 scale 0.277 lp -1331.16 ll -1260.57 nsp -2.72 irf -28.06 nexp 2 701s
+[ef-rwmh ei] it 79000 (keep) acc 0.216 scale 0.277 lp -1337.10 ll -1266.34 nsp -3.33 irf -29.80 nexp 2 709s
+[ef-rwmh ei] it 80000 (keep) acc 0.227 scale 0.277 lp -1334.19 ll -1256.28 nsp -1.84 irf -27.22 nexp 2 717s
+[ef-rwmh ei] it 81000 (keep) acc 0.243 scale 0.277 lp -1332.39 ll -1269.80 nsp -4.73 irf -25.03 nexp 3 727s
+[ef-rwmh ei] it 82000 (keep) acc 0.237 scale 0.277 lp -1340.89 ll -1272.43 nsp -3.95 irf -21.89 nexp 2 735s
+[ef-rwmh ei] it 83000 (keep) acc 0.265 scale 0.277 lp -1336.73 ll -1273.88 nsp -6.31 irf -23.63 nexp 4 745s
+[ef-rwmh ei] it 84000 (keep) acc 0.283 scale 0.277 lp -1329.24 ll -1272.95 nsp -6.39 irf -13.70 nexp 2 753s
+[ef-rwmh ei] it 85000 (keep) acc 0.200 scale 0.277 lp -1335.52 ll -1271.72 nsp -6.48 irf -18.57 nexp 4 762s
+[ef-rwmh ei] it 86000 (keep) acc 0.277 scale 0.277 lp -1340.38 ll -1272.69 nsp -1.57 irf -27.22 nexp 1 770s
+[ef-rwmh ei] it 87000 (keep) acc 0.222 scale 0.277 lp -1340.90 ll -1287.30 nsp -4.15 irf -13.09 nexp 1 778s
+[ef-rwmh ei] it 88000 (keep) acc 0.245 scale 0.277 lp -1327.20 ll -1276.75 nsp -2.29 irf -14.04 nexp 1 787s
+[ef-rwmh ei] it 89000 (keep) acc 0.271 scale 0.277 lp -1329.95 ll -1268.35 nsp -6.64 irf -17.33 nexp 3 795s
+[ef-rwmh ei] it 90000 (keep) acc 0.274 scale 0.277 lp -1336.71 ll -1277.62 nsp -3.64 irf -19.68 nexp 2 804s
+[ef-rwmh ei] it 91000 (keep) acc 0.192 scale 0.277 lp -1338.26 ll -1271.67 nsp -8.71 irf -21.87 nexp 4 812s
+[ef-rwmh ei] it 92000 (keep) acc 0.204 scale 0.277 lp -1341.24 ll -1294.19 nsp -0.76 irf -19.22 nexp 0 820s
+[ef-rwmh ei] it 93000 (keep) acc 0.252 scale 0.277 lp -1334.04 ll -1274.84 nsp -4.15 irf -16.10 nexp 2 828s
+[ef-rwmh ei] it 94000 (keep) acc 0.258 scale 0.277 lp -1328.75 ll -1268.79 nsp -0.86 irf -20.57 nexp 1 836s
+[ef-rwmh ei] it 95000 (keep) acc 0.201 scale 0.277 lp -1336.95 ll -1266.22 nsp -2.36 irf -27.69 nexp 1 844s
+[ef-rwmh ei] it 96000 (keep) acc 0.263 scale 0.277 lp -1332.64 ll -1277.82 nsp -5.62 irf -16.85 nexp 2 852s
+[ef-rwmh ei] it 97000 (keep) acc 0.250 scale 0.277 lp -1333.97 ll -1275.27 nsp -6.55 irf -18.19 nexp 4 860s
+[ef-rwmh ei] it 98000 (keep) acc 0.232 scale 0.277 lp -1338.78 ll -1278.91 nsp -6.47 irf -20.75 nexp 2 868s
+[ef-rwmh ei] it 99000 (keep) acc 0.233 scale 0.277 lp -1332.03 ll -1264.51 nsp -1.89 irf -30.61 nexp 1 876s
+[ef-rwmh ei] it 100000 (keep) acc 0.261 scale 0.277 lp -1329.32 ll -1268.93 nsp -0.81 irf -25.10 nexp 0 884s
+[ef-rwmh ei] it 101000 (keep) acc 0.208 scale 0.277 lp -1330.78 ll -1269.50 nsp -5.66 irf -19.18 nexp 1 892s
+[ef-rwmh ei] it 102000 (keep) acc 0.178 scale 0.277 lp -1334.89 ll -1278.37 nsp -2.10 irf -14.07 nexp 1 899s
+[ef-rwmh ei] it 103000 (keep) acc 0.205 scale 0.277 lp -1331.41 ll -1272.80 nsp -1.52 irf -18.36 nexp 1 906s
+[ef-rwmh ei] it 104000 (keep) acc 0.226 scale 0.277 lp -1334.88 ll -1271.11 nsp -1.70 irf -21.63 nexp 1 914s
+[ef-rwmh ei] it 105000 (keep) acc 0.205 scale 0.277 lp -1337.73 ll -1283.62 nsp -5.04 irf -13.54 nexp 2 921s
+[ef-rwmh ei] it 106000 (keep) acc 0.268 scale 0.277 lp -1322.34 ll -1262.81 nsp -3.41 irf -20.84 nexp 2 930s
+[ef-rwmh ei] it 107000 (keep) acc 0.239 scale 0.277 lp -1325.65 ll -1263.77 nsp -2.53 irf -15.43 nexp 1 938s
+[ef-rwmh ei] it 108000 (keep) acc 0.253 scale 0.277 lp -1329.38 ll -1265.52 nsp -4.26 irf -23.66 nexp 1 946s
+[ef-rwmh ei] it 109000 (keep) acc 0.265 scale 0.277 lp -1337.98 ll -1275.77 nsp -8.17 irf -18.53 nexp 4 954s
+[ef-rwmh ei] it 110000 (keep) acc 0.268 scale 0.277 lp -1335.08 ll -1271.13 nsp -1.40 irf -19.35 nexp 1 962s
+[ef-rwmh ei] it 111000 (keep) acc 0.224 scale 0.277 lp -1338.77 ll -1281.95 nsp -1.89 irf -19.83 nexp 2 969s
+[ef-rwmh ei] it 112000 (keep) acc 0.254 scale 0.277 lp -1334.46 ll -1275.44 nsp -1.04 irf -23.04 nexp 0 977s
+[ef-rwmh ei] it 113000 (keep) acc 0.240 scale 0.277 lp -1332.56 ll -1275.42 nsp -0.57 irf -20.74 nexp 0 985s
+[ef-rwmh ei] it 114000 (keep) acc 0.261 scale 0.277 lp -1336.83 ll -1272.41 nsp -2.11 irf -26.22 nexp 1 993s
+[ef-rwmh ei] it 115000 (keep) acc 0.248 scale 0.277 lp -1326.51 ll -1264.55 nsp -4.59 irf -24.83 nexp 3 1001s
+[ef-rwmh ei] it 116000 (keep) acc 0.215 scale 0.277 lp -1336.87 ll -1269.56 nsp -2.14 irf -24.25 nexp 1 1009s
+[ef-rwmh ei] it 117000 (keep) acc 0.228 scale 0.277 lp -1334.57 ll -1267.65 nsp -4.73 irf -20.93 nexp 3 1017s
+[ef-rwmh ei] it 118000 (keep) acc 0.238 scale 0.277 lp -1333.02 ll -1269.80 nsp -1.98 irf -23.02 nexp 1 1024s
+[ef-rwmh ei] it 119000 (keep) acc 0.251 scale 0.277 lp -1337.09 ll -1279.56 nsp -2.24 irf -19.84 nexp 1 1032s
+[ef-rwmh ei] it 120000 (keep) acc 0.250 scale 0.277 lp -1340.55 ll -1266.75 nsp -0.24 irf -33.87 nexp 0 1040s
+[ef-rwmh ei] it 121000 (keep) acc 0.172 scale 0.277 lp -1332.08 ll -1263.97 nsp -4.98 irf -24.81 nexp 2 1047s
+[ef-rwmh ei] it 122000 (keep) acc 0.200 scale 0.277 lp -1336.06 ll -1265.70 nsp -5.98 irf -25.29 nexp 2 1055s
+[ef-rwmh ei] it 123000 (keep) acc 0.199 scale 0.277 lp -1327.53 ll -1270.94 nsp -3.86 irf -14.75 nexp 2 1062s
+[ef-rwmh ei] it 124000 (keep) acc 0.218 scale 0.277 lp -1327.15 ll -1265.03 nsp -2.80 irf -23.19 nexp 1 1070s
+[ef-rwmh ei] it 125000 (keep) acc 0.221 scale 0.277 lp -1338.01 ll -1263.25 nsp -3.69 irf -24.36 nexp 1 1078s
+[ef-rwmh ei] it 126000 (keep) acc 0.249 scale 0.277 lp -1337.55 ll -1267.81 nsp -8.08 irf -25.97 nexp 4 1086s
+[ef-rwmh ei] it 127000 (keep) acc 0.243 scale 0.277 lp -1331.10 ll -1268.79 nsp -1.99 irf -24.23 nexp 1 1095s
+[ef-rwmh ei] it 128000 (keep) acc 0.269 scale 0.277 lp -1340.28 ll -1284.58 nsp -2.48 irf -21.46 nexp 1 1105s
+[ef-rwmh ei] it 129000 (keep) acc 0.213 scale 0.277 lp -1330.71 ll -1271.18 nsp -8.17 irf -14.86 nexp 2 1115s
+[ef-rwmh ei] it 130000 (keep) acc 0.214 scale 0.277 lp -1334.64 ll -1273.81 nsp -3.50 irf -23.98 nexp 2 1123s
+[ef-rwmh ei] it 131000 (keep) acc 0.267 scale 0.277 lp -1332.41 ll -1271.38 nsp -1.28 irf -21.13 nexp 1 1131s
+[ef-rwmh ei] it 132000 (keep) acc 0.250 scale 0.277 lp -1329.94 ll -1272.07 nsp -5.20 irf -17.61 nexp 2 1139s
+[ef-rwmh ei] it 133000 (keep) acc 0.241 scale 0.277 lp -1337.40 ll -1281.52 nsp -7.37 irf -11.98 nexp 3 1148s
+[ef-rwmh ei] it 134000 (keep) acc 0.237 scale 0.277 lp -1332.57 ll -1263.92 nsp -7.12 irf -25.15 nexp 4 1157s
+[ef-rwmh ei] it 135000 (keep) acc 0.165 scale 0.277 lp -1333.64 ll -1267.81 nsp -4.23 irf -26.49 nexp 2 1166s
+[ef-rwmh ei] it 136000 (keep) acc 0.230 scale 0.277 lp -1331.78 ll -1274.52 nsp -4.49 irf -18.39 nexp 2 1175s
+[ef-rwmh ei] it 137000 (keep) acc 0.186 scale 0.277 lp -1329.08 ll -1272.19 nsp -1.71 irf -15.85 nexp 1 1183s
+[ef-rwmh ei] it 138000 (keep) acc 0.175 scale 0.277 lp -1332.04 ll -1269.75 nsp -7.02 irf -16.03 nexp 3 1190s
+[ef-rwmh ei] it 139000 (keep) acc 0.185 scale 0.277 lp -1327.67 ll -1268.94 nsp -2.53 irf -18.72 nexp 2 1198s
+[ef-rwmh ei] it 140000 (keep) acc 0.235 scale 0.277 lp -1330.50 ll -1272.39 nsp -2.95 irf -18.12 nexp 2 1206s
+[ef-rwmh ei] it 141000 (keep) acc 0.221 scale 0.277 lp -1333.23 ll -1266.64 nsp -3.09 irf -23.73 nexp 1 1214s
+[ef-rwmh ei] it 142000 (keep) acc 0.254 scale 0.277 lp -1333.64 ll -1265.50 nsp -3.63 irf -22.73 nexp 1 1222s
+[ef-rwmh ei] it 143000 (keep) acc 0.227 scale 0.277 lp -1336.82 ll -1281.52 nsp -1.53 irf -16.48 nexp 1 1230s
+[ef-rwmh ei] it 144000 (keep) acc 0.233 scale 0.277 lp -1329.17 ll -1270.59 nsp -1.96 irf -23.57 nexp 1 1238s
+[ef-rwmh ei] it 145000 (keep) acc 0.272 scale 0.277 lp -1336.04 ll -1269.40 nsp -4.34 irf -27.91 nexp 4 1246s
+[ef-rwmh ei] it 146000 (keep) acc 0.264 scale 0.277 lp -1335.48 ll -1271.73 nsp -3.84 irf -27.86 nexp 3 1254s
+[ef-rwmh ei] it 147000 (keep) acc 0.200 scale 0.277 lp -1331.09 ll -1257.72 nsp -7.95 irf -18.17 nexp 3 1261s
+[ef-rwmh ei] it 148000 (keep) acc 0.232 scale 0.277 lp -1330.44 ll -1273.53 nsp -1.24 irf -19.82 nexp 0 1269s
+[ef-rwmh ei] it 149000 (keep) acc 0.245 scale 0.277 lp -1336.02 ll -1266.44 nsp -6.63 irf -23.26 nexp 2 1278s
+[ef-rwmh ei] it 150000 (keep) acc 0.267 scale 0.277 lp -1335.09 ll -1287.04 nsp -3.04 irf -13.32 nexp 1 1286s
+[ef-rwmh ei] it 151000 (keep) acc 0.277 scale 0.277 lp -1335.94 ll -1281.20 nsp -3.35 irf -19.99 nexp 2 1294s
+[ef-rwmh ei] it 152000 (keep) acc 0.232 scale 0.277 lp -1328.59 ll -1271.72 nsp -5.20 irf -16.17 nexp 2 1302s
+[ef-rwmh ei] it 153000 (keep) acc 0.208 scale 0.277 lp -1334.28 ll -1263.44 nsp -5.52 irf -16.99 nexp 1 1310s
+[ef-rwmh ei] it 154000 (keep) acc 0.240 scale 0.277 lp -1328.28 ll -1268.62 nsp -3.95 irf -17.12 nexp 1 1317s
+[ef-rwmh ei] it 155000 (keep) acc 0.301 scale 0.277 lp -1335.34 ll -1274.01 nsp -2.48 irf -20.92 nexp 1 1325s
+[ef-rwmh ei] it 156000 (keep) acc 0.222 scale 0.277 lp -1334.40 ll -1272.62 nsp -2.25 irf -17.42 nexp 2 1333s
+[ef-rwmh ei] it 157000 (keep) acc 0.248 scale 0.277 lp -1332.26 ll -1268.72 nsp -6.45 irf -16.06 nexp 2 1341s
+[ef-rwmh ei] it 158000 (keep) acc 0.311 scale 0.277 lp -1324.94 ll -1263.19 nsp -3.94 irf -17.09 nexp 2 1349s
+[ef-rwmh ei] it 159000 (keep) acc 0.263 scale 0.277 lp -1331.09 ll -1263.86 nsp -2.63 irf -27.81 nexp 1 1357s
+[ef-rwmh ei] it 160000 (keep) acc 0.231 scale 0.277 lp -1332.89 ll -1269.59 nsp -1.51 irf -15.58 nexp 0 1365s
+[ef-rwmh ei] it 161000 (keep) acc 0.244 scale 0.277 lp -1334.67 ll -1264.81 nsp -4.73 irf -25.12 nexp 1 1373s
+[ef-rwmh ei] it 162000 (keep) acc 0.237 scale 0.277 lp -1335.57 ll -1274.15 nsp -4.89 irf -18.73 nexp 2 1381s
+[ef-rwmh ei] it 163000 (keep) acc 0.221 scale 0.277 lp -1334.72 ll -1269.77 nsp -2.98 irf -30.58 nexp 2 1389s
+[ef-rwmh ei] it 164000 (keep) acc 0.170 scale 0.277 lp -1343.89 ll -1265.11 nsp -1.84 irf -31.23 nexp 1 1396s
+[ef-rwmh ei] it 165000 (keep) acc 0.223 scale 0.277 lp -1333.87 ll -1275.67 nsp -1.22 irf -17.70 nexp 0 1403s
+[ef-rwmh ei] it 166000 (keep) acc 0.249 scale 0.277 lp -1331.52 ll -1268.77 nsp -3.52 irf -25.15 nexp 2 1411s
+[ef-rwmh ei] it 167000 (keep) acc 0.240 scale 0.277 lp -1334.56 ll -1268.88 nsp -4.70 irf -18.35 nexp 2 1419s
+[ef-rwmh ei] it 168000 (keep) acc 0.243 scale 0.277 lp -1331.38 ll -1271.84 nsp -4.83 irf -20.29 nexp 2 1427s
+[ef-rwmh ei] it 169000 (keep) acc 0.253 scale 0.277 lp -1334.03 ll -1268.81 nsp -2.82 irf -24.38 nexp 1 1435s
+[ef-rwmh ei] it 170000 (keep) acc 0.225 scale 0.277 lp -1334.06 ll -1282.11 nsp -2.92 irf -17.20 nexp 2 1443s
+[ef-rwmh ei] it 171000 (keep) acc 0.234 scale 0.277 lp -1334.14 ll -1274.65 nsp -5.27 irf -21.32 nexp 2 1451s
+[ef-rwmh ei] it 172000 (keep) acc 0.253 scale 0.277 lp -1338.68 ll -1260.57 nsp -5.31 irf -25.71 nexp 2 1459s
+[ef-rwmh ei] it 173000 (keep) acc 0.248 scale 0.277 lp -1336.52 ll -1272.23 nsp -2.46 irf -20.79 nexp 1 1467s
+[ef-rwmh ei] it 174000 (keep) acc 0.229 scale 0.277 lp -1333.92 ll -1266.10 nsp -4.96 irf -20.91 nexp 2 1474s
+[ef-rwmh ei] it 175000 (keep) acc 0.248 scale 0.277 lp -1334.48 ll -1274.85 nsp -2.07 irf -18.97 nexp 1 1482s
+[ef-rwmh ei] it 176000 (keep) acc 0.153 scale 0.277 lp -1338.66 ll -1275.55 nsp -1.32 irf -19.39 nexp 1 1490s
+[ef-rwmh ei] it 177000 (keep) acc 0.221 scale 0.277 lp -1332.09 ll -1281.98 nsp -2.58 irf -16.32 nexp 1 1497s
+[ef-rwmh ei] it 178000 (keep) acc 0.257 scale 0.277 lp -1348.47 ll -1281.93 nsp -11.44 irf -22.83 nexp 4 1505s
+[ef-rwmh ei] it 179000 (keep) acc 0.270 scale 0.277 lp -1329.86 ll -1262.68 nsp -5.36 irf -26.50 nexp 3 1513s
+[ef-rwmh ei] it 180000 (keep) acc 0.238 scale 0.277 lp -1339.53 ll -1266.82 nsp -2.77 irf -19.41 nexp 1 1521s
+[ef-rwmh ei] it 181000 (keep) acc 0.210 scale 0.277 lp -1327.87 ll -1268.47 nsp -4.99 irf -21.28 nexp 4 1528s
+[ef-rwmh ei] it 182000 (keep) acc 0.232 scale 0.277 lp -1331.09 ll -1271.05 nsp -0.52 irf -25.67 nexp 0 1536s
+[ef-rwmh ei] it 183000 (keep) acc 0.299 scale 0.277 lp -1341.37 ll -1270.45 nsp -5.72 irf -18.26 nexp 1 1544s
+[ef-rwmh ei] it 184000 (keep) acc 0.253 scale 0.277 lp -1334.83 ll -1266.13 nsp -1.82 irf -29.14 nexp 1 1552s
+[ef-rwmh ei] it 185000 (keep) acc 0.263 scale 0.277 lp -1339.17 ll -1264.15 nsp -2.38 irf -30.28 nexp 1 1560s
+[ef-rwmh ei] it 186000 (keep) acc 0.215 scale 0.277 lp -1329.92 ll -1272.67 nsp -0.89 irf -16.47 nexp 0 1568s
+[ef-rwmh ei] it 187000 (keep) acc 0.282 scale 0.277 lp -1338.23 ll -1271.53 nsp -5.39 irf -27.80 nexp 3 1575s
+[ef-rwmh ei] it 188000 (keep) acc 0.269 scale 0.277 lp -1333.75 ll -1271.22 nsp -7.20 irf -16.05 nexp 3 1583s
+[ef-rwmh ei] it 189000 (keep) acc 0.244 scale 0.277 lp -1330.85 ll -1265.49 nsp -2.06 irf -19.36 nexp 1 1591s
+[ef-rwmh ei] it 190000 (keep) acc 0.259 scale 0.277 lp -1342.86 ll -1275.72 nsp -4.07 irf -27.74 nexp 3 1599s
+[ef-rwmh ei] it 191000 (keep) acc 0.152 scale 0.277 lp -1342.55 ll -1282.16 nsp -2.96 irf -21.58 nexp 1 1606s
+[ef-rwmh ei] it 192000 (keep) acc 0.213 scale 0.277 lp -1337.87 ll -1266.36 nsp -5.32 irf -25.04 nexp 1 1613s
+[ef-rwmh ei] it 193000 (keep) acc 0.194 scale 0.277 lp -1335.00 ll -1278.31 nsp -9.23 irf -15.65 nexp 4 1621s
+[ef-rwmh ei] it 194000 (keep) acc 0.234 scale 0.277 lp -1329.29 ll -1264.21 nsp -2.14 irf -21.08 nexp 1 1629s
+[ef-rwmh ei] it 195000 (keep) acc 0.205 scale 0.277 lp -1333.31 ll -1257.67 nsp -2.24 irf -29.17 nexp 1 1636s
+[ef-rwmh ei] it 196000 (keep) acc 0.232 scale 0.277 lp -1331.89 ll -1271.13 nsp -4.67 irf -20.69 nexp 2 1644s
+[ef-rwmh ei] it 197000 (keep) acc 0.218 scale 0.277 lp -1332.01 ll -1272.02 nsp -1.59 irf -23.38 nexp 1 1652s
+[ef-rwmh ei] it 198000 (keep) acc 0.253 scale 0.277 lp -1330.95 ll -1270.09 nsp -7.06 irf -17.94 nexp 5 1660s
+[ef-rwmh ei] it 199000 (keep) acc 0.184 scale 0.277 lp -1334.06 ll -1273.24 nsp -2.43 irf -18.19 nexp 1 1667s
+[ef-rwmh ei] it 200000 (keep) acc 0.194 scale 0.277 lp -1335.76 ll -1265.99 nsp -2.02 irf -27.19 nexp 1 1675s
+[ef-rwmh ei] it 201000 (keep) acc 0.261 scale 0.277 lp -1340.13 ll -1261.65 nsp -2.50 irf -31.83 nexp 1 1683s
+[ef-rwmh ei] it 202000 (keep) acc 0.249 scale 0.277 lp -1332.79 ll -1272.07 nsp -1.64 irf -19.89 nexp 1 1691s
+[ef-rwmh ei] it 203000 (keep) acc 0.296 scale 0.277 lp -1332.25 ll -1272.93 nsp -5.89 irf -15.27 nexp 3 1698s
+[ef-rwmh ei] it 204000 (keep) acc 0.174 scale 0.277 lp -1331.43 ll -1270.72 nsp -7.92 irf -18.54 nexp 2 1706s
+[ef-rwmh ei] it 205000 (keep) acc 0.213 scale 0.277 lp -1340.37 ll -1269.63 nsp -3.58 irf -18.74 nexp 2 1714s
+[ef-rwmh ei] it 206000 (keep) acc 0.237 scale 0.277 lp -1329.22 ll -1270.05 nsp -3.14 irf -19.77 nexp 1 1722s
+[ef-rwmh ei] it 207000 (keep) acc 0.201 scale 0.277 lp -1330.60 ll -1267.69 nsp -5.40 irf -19.70 nexp 2 1730s
+[ef-rwmh ei] it 208000 (keep) acc 0.225 scale 0.277 lp -1329.30 ll -1266.63 nsp -2.59 irf -19.61 nexp 2 1738s
+[ef-rwmh ei] it 209000 (keep) acc 0.195 scale 0.277 lp -1335.83 ll -1273.98 nsp -2.10 irf -22.92 nexp 1 1745s
+[ef-rwmh ei] it 210000 (keep) acc 0.228 scale 0.277 lp -1329.18 ll -1262.93 nsp -2.92 irf -22.97 nexp 2 1753s
+[ef-rwmh ei] it 211000 (keep) acc 0.246 scale 0.277 lp -1328.31 ll -1275.84 nsp -1.18 irf -18.05 nexp 0 1761s
+[ef-rwmh ei] it 212000 (keep) acc 0.250 scale 0.277 lp -1328.45 ll -1258.69 nsp -3.48 irf -24.47 nexp 2 1769s
+[ef-rwmh ei] it 213000 (keep) acc 0.276 scale 0.277 lp -1330.56 ll -1270.58 nsp -4.60 irf -23.72 nexp 3 1777s
+[ef-rwmh ei] it 214000 (keep) acc 0.229 scale 0.277 lp -1330.46 ll -1265.70 nsp -3.32 irf -23.47 nexp 1 1785s
+[ef-rwmh ei] it 215000 (keep) acc 0.232 scale 0.277 lp -1327.22 ll -1268.17 nsp -2.74 irf -15.99 nexp 1 1793s
+[ef-rwmh ei] it 216000 (keep) acc 0.194 scale 0.277 lp -1341.06 ll -1271.03 nsp -5.69 irf -30.45 nexp 2 1801s
+[ef-rwmh ei] it 217000 (keep) acc 0.164 scale 0.277 lp -1330.13 ll -1273.50 nsp -6.80 irf -15.78 nexp 3 1808s
+[ef-rwmh ei] it 218000 (keep) acc 0.247 scale 0.277 lp -1337.64 ll -1273.72 nsp -2.43 irf -25.68 nexp 1 1816s
+[ef-rwmh ei] it 219000 (keep) acc 0.260 scale 0.277 lp -1326.71 ll -1277.55 nsp -1.40 irf -14.22 nexp 1 1824s
+[ef-rwmh ei] it 220000 (keep) acc 0.227 scale 0.277 lp -1332.27 ll -1274.41 nsp -6.36 irf -19.14 nexp 4 1832s
+┌ Info: CondaPkg: Waiting for lock to be freed. You may delete this file if no other process is resolving.
+└   lock_file = "<NSP_ROOT>/use_cases/6_extended_elb/julia_hmc/ELBNSPHMC/.CondaPkg/lock"
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+[ef-rwmh ei] done: kept 4000, acceptance 0.236, 1832s ==EF RWMH DONE==

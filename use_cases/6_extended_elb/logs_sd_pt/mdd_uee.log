@@ -1,0 +1,65 @@
+Remove redundant variables in non-stochastic steady state problem:	0.734 seconds
+Set up non-stochastic steady state problem:				7.516 seconds
+Find non-stochastic steady state:					1.958 seconds
+Take symbolic derivatives up to first order:				2.982 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.384 seconds
+Set up non-stochastic steady state problem:				0.492 seconds
+Find non-stochastic steady state:					0.676 seconds
+Take symbolic derivatives up to first order:				0.169 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[Z_irf] 0 of 5000 prior draws solve; log Z -11.043; ESS of K 4.2
+[mdd upd] 250/2000 4s
+[mdd upd] 500/2000 6s
+[mdd upd] 750/2000 8s
+[mdd upd] 1000/2000 11s
+[mdd upd] 1250/2000 13s
+[mdd upd] 1500/2000 15s
+[mdd upd] 1750/2000 17s
+[mdd upd] 2000/2000 19s
+[MDD upd] log MDD at p=0.5: -1356.19 | range over p=0.1..0.9: -1356.52 to -1356.11 | draws 2000 (0 non-finite dropped) | 20s
+[mdd elb] 250/2000 2s
+[mdd elb] 500/2000 4s
+[mdd elb] 750/2000 6s
+[mdd elb] 1000/2000 8s
+[mdd elb] 1250/2000 11s
+[mdd elb] 1500/2000 13s
+[mdd elb] 1750/2000 15s
+[mdd elb] 2000/2000 17s
+[MDD elb] log MDD at p=0.5: -1354.84 | range over p=0.1..0.9: -1355.36 to -1354.84 | draws 2000 (0 non-finite dropped) | 17s
+[mdd ei] 250/2000 3s
+[mdd ei] 500/2000 5s
+[mdd ei] 750/2000 7s
+[mdd ei] 1000/2000 9s
+[mdd ei] 1250/2000 12s
+[mdd ei] 1500/2000 14s
+[mdd ei] 1750/2000 16s
+[mdd ei] 2000/2000 18s
+[MDD ei] log MDD at p=0.5: -1376.66 | range over p=0.1..0.9: -1376.89 to -1376.53 | draws 2000 (0 non-finite dropped) | 18s
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Assignment to `nsol` in soft scope is ambiguous because a global variable by the same name exists: `nsol` will be treated as a new local. Disambiguate by using `local nsol` to suppress this warning or `global nsol` to assign to the existing global variable.
+└ @ ~/Documents/GitHub/system prior/NSP/use_cases/6_extended_elb/compute_mdd.jl:104
+┌ Warning: Assignment to `lk` in soft scope is ambiguous because a global variable by the same name exists: `lk` will be treated as a new local. Disambiguate by using `local lk` to suppress this warning or `global lk` to assign to the existing global variable.
+└ @ ~/Documents/GitHub/system prior/NSP/use_cases/6_extended_elb/compute_mdd.jl:115
+==MDD DONE==

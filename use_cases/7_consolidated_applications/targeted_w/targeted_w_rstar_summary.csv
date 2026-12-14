@@ -1,0 +1,3 @@
+version,n,logW_mean,logW_sd,logW_min,logW_max,ess_frac,max_abs_mean_shift_sd,param,shift_cprobp_sd,shift_z_rstar_sd,log_E_inv_W,logK_minus_logW_mean,kernel_check_maxdiff
+burnin,200,-91.0193,1.1315,-96.3456,-89.7116,0.0446,1.5791,z_rstar,0.4768,-1.5791,92.2372,2.8528,1.14e-13
+stationary,200,-91.0475,1.1275,-96.3642,-89.7483,0.0448,1.5727,z_rstar,0.4729,-1.5727,92.2561,2.8810,1.14e-13

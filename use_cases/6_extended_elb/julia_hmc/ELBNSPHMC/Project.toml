@@ -1,0 +1,48 @@
+name = "ELBNSPHMC"
+uuid = "b7c9f1d2-3a4e-5f60-91b2-c3d4e5f6a7b8"
+version = "0.1.0"
+
+[deps]
+ADTypes = "47edcb42-4c32-4615-8424-f2b9edc5f35b"
+AxisKeys = "94b1ba4f-4ee9-5380-92f1-94cde586c3c5"
+CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
+DelimitedFiles = "8bb1440f-4735-579b-a4ab-409b98df4dab"
+Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
+ForwardDiff = "f6369f11-7733-5829-9624-2563aa707210"
+LineSearches = "d3d80556-e9d4-5f37-9878-2ab0fcc64255"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+MAT = "23992714-dd62-5051-b70f-ba57cb901cac"
+MCMCChains = "c7f686f2-ff18-58e9-bc7b-31028e88f75d"
+MacroModelling = "687ffad2-3618-405e-ac50-e0f7b9c75e44"
+Optim = "429524aa-4258-5aef-a3af-852621145aeb"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+ReverseDiff = "37e2e3b7-166d-5795-8a7a-e32c996b4267"
+Serialization = "9e88b42a-f829-5b0c-bbe9-9e923198166b"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"
+Turing = "fce5fe82-541a-59a6-adf8-730c64b5f9a0"
+
+[compat]
+ADTypes = "1"
+AxisKeys = "0.2"
+CSV = "0.10"
+DataFrames = "1"
+Distributions = "0.25"
+ForwardDiff = "0.10, 1"
+LineSearches = "7.5.1"
+MAT = "0.10"
+MCMCChains = "6, 7"
+MacroModelling = "0.1.43"
+Optim = "1"
+ReverseDiff = "1.16.2"
+StatsBase = "0.34"
+Turing = "0.34, 0.35, 0.36, 0.37, 0.38"
+julia = "1.12"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

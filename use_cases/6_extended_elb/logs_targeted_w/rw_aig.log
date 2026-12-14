@@ -1,0 +1,53 @@
+Remove redundant variables in non-stochastic steady state problem:	0.776 seconds
+Set up non-stochastic steady state problem:				7.823 seconds
+Find non-stochastic steady state:					1.757 seconds
+Take symbolic derivatives up to first order:				2.999 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.364 seconds
+Set up non-stochastic steady state problem:				0.471 seconds
+Find non-stochastic steady state:					0.655 seconds
+Take symbolic derivatives up to first order:				0.139 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[rw] aig: logW_pairs 0.405409328708, logW_pairs_stream 0.405409328708, diff 5.3e-15
+[rw] aig 1000 of 16000, 55s
+[rw] aig 2000 of 16000, 102s
+[rw] aig 3000 of 16000, 148s
+[rw] aig 4000 of 16000, 193s
+[rw] aig 5000 of 16000, 238s
+[rw] aig 6000 of 16000, 283s
+[rw] aig 7000 of 16000, 328s
+[rw] aig 8000 of 16000, 374s
+[rw] aig 9000 of 16000, 420s
+[rw] aig 10000 of 16000, 466s
+[rw] aig 11000 of 16000, 512s
+[rw] aig 12000 of 16000, 557s
+[rw] aig 13000 of 16000, 602s
+[rw] aig 14000 of 16000, 647s
+[rw] aig 15000 of 16000, 696s
+[rw] aig 16000 of 16000, 740s
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+[rw] aig red1000: d = logW_prod - logW_red mean -0.0350 sd 0.0064 (within chain 0.0064) | ESS/N 1.000 | max |mean shift| 0.002 sd (cry) | share mean 0.7594 -> 0.7594, 90% [0.7230, 0.8033] -> [0.7230, 0.8033] | failed 0
+[rw] aig red4000: d = logW_prod - logW_red mean -0.0522 sd 0.0065 (within chain 0.0065) | ESS/N 1.000 | max |mean shift| 0.002 sd (cry) | share mean 0.7594 -> 0.7594, 90% [0.7230, 0.8033] -> [0.7230, 0.8033] | failed 0
+==TW REWEIGHT DONE==
+==EXIT 0==

@@ -1,0 +1,157 @@
+Remove redundant variables in non-stochastic steady state problem:	0.983 seconds
+Set up non-stochastic steady state problem:				8.755 seconds
+Find non-stochastic steady state:					1.929 seconds
+Take symbolic derivatives up to first order:				3.174 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.385 seconds
+Set up non-stochastic steady state problem:				0.471 seconds
+Find non-stochastic steady state:					0.759 seconds
+Take symbolic derivatives up to first order:				0.146 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[sd-pt] seed=2 M=50 tau=0.020 start=end of output_sd_pm seed 2: lp=-1280.147 logS=1.227 logW=0.176 share=0.5800
+[sd-pt] it 100 (adapt) acc 0.230 scale 0.212 lp -1287.15 share 0.5523 logW seq 0.170 mc 0.164 (ok) nW 1000 ESS 1000.0 lambda 0.30 14s
+[sd-pt] it 200 (adapt) acc 0.320 scale 0.254 lp -1289.73 share 0.5387 logW seq 0.358 mc 0.588 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 24s
+[sd-pt] it 300 (adapt) acc 0.320 scale 0.288 lp -1286.69 share 0.5055 logW seq 0.277 mc 0.222 (ok) nW 1000 ESS 1000.0 lambda 0.30 33s
+[sd-pt] it 400 (adapt) acc 0.310 scale 0.315 lp -1283.12 share 0.4912 logW seq 0.264 mc 0.153 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 41s
+[sd-pt] it 500 (adapt) acc 0.230 scale 0.306 lp -1285.07 share 0.5101 logW seq 0.303 mc 0.263 (ok) nW 1000 ESS 1000.0 lambda 0.30 49s
+[sd-pt] it 600 (adapt) acc 0.170 scale 0.279 lp -1285.14 share 0.5350 logW seq 0.358 mc 0.354 (ok) nW 1000 ESS 1000.0 lambda 0.30 58s
+[sd-pt] it 700 (adapt) acc 0.210 scale 0.269 lp -1287.44 share 0.4592 logW seq 0.428 mc 0.516 (ok) nW 1000 ESS 1000.0 lambda 0.30 65s
+[sd-pt] it 800 (adapt) acc 0.210 scale 0.258 lp -1288.98 share 0.5276 logW seq 0.196 mc 0.199 (ok) nW 1000 ESS 1000.0 lambda 0.30 73s
+[sd-pt] it 900 (adapt) acc 0.290 scale 0.267 lp -1290.05 share 0.5464 logW seq -0.059 mc 0.091 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 81s
+[sd-pt] it 1000 (adapt) acc 0.300 scale 0.278 lp -1295.94 share 0.4993 logW seq 0.283 mc 0.124 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 95s
+[sd-pt] it 1100 (adapt) acc 0.220 scale 0.272 lp -1286.49 share 0.4238 logW seq 0.422 mc 0.351 (ok) nW 1000 ESS 1000.0 lambda 0.30 106s
+[sd-pt] it 1200 (adapt) acc 0.300 scale 0.282 lp -1278.98 share 0.5216 logW seq 0.177 mc 0.104 (ok) nW 1000 ESS 1000.0 lambda 0.30 115s
+[sd-pt] it 1300 (adapt) acc 0.210 scale 0.275 lp -1278.75 share 0.5644 logW seq 0.053 mc 0.003 (ok) nW 1000 ESS 1000.0 lambda 0.30 136s
+[sd-pt] it 1400 (adapt) acc 0.240 scale 0.273 lp -1285.65 share 0.4713 logW seq 0.283 mc 0.423 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 156s
+[sd-pt] it 1500 (adapt) acc 0.250 scale 0.273 lp -1278.29 share 0.4856 logW seq 0.320 mc 0.371 (ok) nW 1000 ESS 1000.0 lambda 0.30 184s
+[sd-pt] it 1600 (adapt) acc 0.240 scale 0.271 lp -1280.11 share 0.5249 logW seq -0.052 mc -0.147 (ok) nW 1000 ESS 1000.0 lambda 0.30 204s
+[sd-pt] it 1700 (adapt) acc 0.370 scale 0.291 lp -1285.76 share 0.4701 logW seq 0.310 mc 0.340 (ok) nW 1000 ESS 1000.0 lambda 0.30 224s
+[sd-pt] it 1800 (adapt) acc 0.260 scale 0.292 lp -1284.07 share 0.5684 logW seq 0.195 mc 0.297 (ok) nW 1000 ESS 1000.0 lambda 0.30 253s
+[sd-pt] it 1900 (adapt) acc 0.110 scale 0.271 lp -1279.07 share 0.5593 logW seq 0.124 mc 0.066 (ok) nW 1000 ESS 1000.0 lambda 0.30 262s
+[sd-pt] it 2000 (adapt) acc 0.170 scale 0.260 lp -1279.74 share 0.5213 logW seq 0.309 mc 0.382 (ok) nW 1000 ESS 1000.0 lambda 0.30 270s
+[sd-pt] it 2100 (keep) acc 0.250 scale 0.260 lp -1286.51 share 0.4615 logW seq 0.309 mc 0.388 (ok) nW 1000 ESS 1000.0 lambda 0.30 282s
+[sd-pt] it 2200 (keep) acc 0.290 scale 0.260 lp -1288.24 share 0.5392 logW seq 0.093 mc 0.194 (ok) nW 1000 ESS 1000.0 lambda 0.30 295s
+[sd-pt] it 2300 (keep) acc 0.270 scale 0.260 lp -1284.64 share 0.4826 logW seq 0.234 mc 0.060 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 310s
+[sd-pt] it 2400 (keep) acc 0.310 scale 0.260 lp -1284.39 share 0.5260 logW seq 0.351 mc 0.217 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 332s
+[sd-pt] it 2500 (keep) acc 0.200 scale 0.260 lp -1287.00 share 0.5330 logW seq 0.256 mc 0.130 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 347s
+[sd-pt] it 2600 (keep) acc 0.160 scale 0.260 lp -1283.89 share 0.4487 logW seq 0.439 mc 0.485 (ok) nW 1000 ESS 1000.0 lambda 0.30 364s
+[sd-pt] it 2700 (keep) acc 0.280 scale 0.260 lp -1289.99 share 0.5418 logW seq -0.062 mc -0.216 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 384s
+[sd-pt] it 2800 (keep) acc 0.290 scale 0.260 lp -1286.17 share 0.5680 logW seq 0.186 mc 0.300 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 398s
+[sd-pt] it 2900 (keep) acc 0.240 scale 0.260 lp -1290.07 share 0.4713 logW seq 0.327 mc 0.413 (ok) nW 1000 ESS 1000.0 lambda 0.30 417s
+[sd-pt] it 3000 (keep) acc 0.210 scale 0.260 lp -1281.35 share 0.4777 logW seq 0.335 mc 0.242 (ok) nW 1000 ESS 1000.0 lambda 0.30 424s
+[sd-pt] it 3100 (keep) acc 0.250 scale 0.260 lp -1287.19 share 0.4932 logW seq 0.297 mc 0.311 (ok) nW 1000 ESS 1000.0 lambda 0.30 431s
+[sd-pt] it 3200 (keep) acc 0.220 scale 0.260 lp -1282.43 share 0.4254 logW seq 0.510 mc 0.521 (ok) nW 1000 ESS 1000.0 lambda 0.30 444s
+[sd-pt] it 3300 (keep) acc 0.310 scale 0.260 lp -1282.81 share 0.4608 logW seq 0.302 mc 0.088 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 456s
+[sd-pt] it 3400 (keep) acc 0.310 scale 0.260 lp -1284.24 share 0.5027 logW seq 0.287 mc 0.289 (ok) nW 1000 ESS 1000.0 lambda 0.30 473s
+[sd-pt] it 3500 (keep) acc 0.260 scale 0.260 lp -1284.00 share 0.4810 logW seq 0.317 mc 0.384 (ok) nW 1000 ESS 1000.0 lambda 0.30 487s
+[sd-pt] it 3600 (keep) acc 0.310 scale 0.260 lp -1282.12 share 0.4566 logW seq 0.306 mc 0.207 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 502s
+[sd-pt] it 3700 (keep) acc 0.370 scale 0.260 lp -1280.32 share 0.5179 logW seq 0.316 mc 0.291 (ok) nW 1000 ESS 1000.0 lambda 0.30 517s
+[sd-pt] it 3800 (keep) acc 0.330 scale 0.260 lp -1298.60 share 0.5772 logW seq 0.034 mc -0.046 (ok) nW 1000 ESS 1000.0 lambda 0.30 540s
+[sd-pt] it 3900 (keep) acc 0.390 scale 0.260 lp -1294.47 share 0.4440 logW seq 0.178 mc 0.005 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 560s
+[sd-pt] it 4000 (keep) acc 0.330 scale 0.260 lp -1287.86 share 0.5343 logW seq -0.006 mc 0.009 (ok) nW 1000 ESS 1000.0 lambda 0.30 594s
+[sd-pt] it 4100 (keep) acc 0.330 scale 0.260 lp -1282.83 share 0.5358 logW seq -0.001 mc -0.098 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 626s
+[sd-pt] it 4200 (keep) acc 0.350 scale 0.260 lp -1285.67 share 0.5045 logW seq 0.160 mc 0.139 (ok) nW 1000 ESS 1000.0 lambda 0.30 669s
+[sd-pt] it 4300 (keep) acc 0.280 scale 0.260 lp -1289.73 share 0.5040 logW seq 0.348 mc 0.239 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 698s
+[sd-pt] it 4400 (keep) acc 0.300 scale 0.260 lp -1283.67 share 0.4978 logW seq 0.214 mc 0.454 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 726s
+[sd-pt] it 4500 (keep) acc 0.330 scale 0.260 lp -1283.07 share 0.4766 logW seq 0.097 mc 0.134 (ok) nW 1000 ESS 1000.0 lambda 0.30 760s
+[sd-pt] it 4600 (keep) acc 0.290 scale 0.260 lp -1286.16 share 0.4892 logW seq 0.240 mc 0.149 (ok) nW 1000 ESS 1000.0 lambda 0.30 781s
+[sd-pt] it 4700 (keep) acc 0.320 scale 0.260 lp -1292.04 share 0.5425 logW seq 0.167 mc 0.060 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 814s
+[sd-pt] it 4800 (keep) acc 0.430 scale 0.260 lp -1292.96 share 0.4921 logW seq 0.302 mc 0.273 (ok) nW 1000 ESS 1000.0 lambda 0.30 853s
+[sd-pt] it 4900 (keep) acc 0.360 scale 0.260 lp -1288.79 share 0.5353 logW seq 0.350 mc 0.277 (ok) nW 1000 ESS 1000.0 lambda 0.30 887s
+[sd-pt] it 5000 (keep) acc 0.220 scale 0.260 lp -1280.62 share 0.5141 logW seq 0.239 mc 0.307 (ok) nW 1000 ESS 1000.0 lambda 0.30 914s
+[sd-pt] it 5100 (keep) acc 0.230 scale 0.260 lp -1285.78 share 0.5221 logW seq 0.182 mc 0.136 (ok) nW 1000 ESS 1000.0 lambda 0.30 936s
+[sd-pt] it 5200 (keep) acc 0.330 scale 0.260 lp -1285.58 share 0.4359 logW seq 0.506 mc 0.539 (ok) nW 1000 ESS 1000.0 lambda 0.30 994s
+[sd-pt] it 5300 (keep) acc 0.320 scale 0.260 lp -1286.17 share 0.4293 logW seq 0.305 mc 0.136 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 1020s
+[sd-pt] it 5400 (keep) acc 0.340 scale 0.260 lp -1278.01 share 0.5386 logW seq 0.052 mc 0.125 (ok) nW 1000 ESS 1000.0 lambda 0.30 1054s
+[sd-pt] it 5500 (keep) acc 0.340 scale 0.260 lp -1285.09 share 0.5540 logW seq 0.070 mc 0.076 (ok) nW 1000 ESS 1000.0 lambda 0.30 1108s
+[sd-pt] it 5600 (keep) acc 0.340 scale 0.260 lp -1281.94 share 0.4877 logW seq 0.121 mc 0.134 (ok) nW 1000 ESS 1000.0 lambda 0.30 1121s
+[sd-pt] it 5700 (keep) acc 0.290 scale 0.260 lp -1277.89 share 0.5157 logW seq -0.049 mc -0.123 (ok) nW 1000 ESS 1000.0 lambda 0.30 1132s
+[sd-pt] it 5800 (keep) acc 0.290 scale 0.260 lp -1280.65 share 0.5326 logW seq -0.055 mc 0.076 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 1173s
+[sd-pt] it 5900 (keep) acc 0.340 scale 0.260 lp -1286.36 share 0.4554 logW seq 0.281 mc 0.346 (ok) nW 1000 ESS 1000.0 lambda 0.30 1196s
+[sd-pt] it 6000 (keep) acc 0.370 scale 0.260 lp -1285.37 share 0.4781 logW seq 0.347 mc 0.354 (ok) nW 1000 ESS 1000.0 lambda 0.30 1227s
+[sd-pt] it 6100 (keep) acc 0.270 scale 0.260 lp -1293.56 share 0.4616 logW seq 0.396 mc 0.261 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 1310s
+[sd-pt] it 6200 (keep) acc 0.310 scale 0.260 lp -1283.23 share 0.4836 logW seq 0.358 mc 0.322 (ok) nW 1000 ESS 1000.0 lambda 0.30 1365s
+[sd-pt] it 6300 (keep) acc 0.180 scale 0.260 lp -1280.50 share 0.5141 logW seq 0.369 mc 0.421 (ok) nW 1000 ESS 1000.0 lambda 0.30 1396s
+[sd-pt] it 6400 (keep) acc 0.210 scale 0.260 lp -1285.75 share 0.4687 logW seq 0.424 mc 0.261 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 1457s
+[sd-pt] it 6500 (keep) acc 0.240 scale 0.260 lp -1283.70 share 0.4657 logW seq 0.458 mc 0.426 (ok) nW 1000 ESS 1000.0 lambda 0.30 1509s
+[sd-pt] it 6600 (keep) acc 0.260 scale 0.260 lp -1274.76 share 0.4907 logW seq 0.301 mc 0.384 (ok) nW 1000 ESS 1000.0 lambda 0.30 1583s
+[sd-pt] it 6700 (keep) acc 0.310 scale 0.260 lp -1281.84 share 0.5080 logW seq 0.307 mc 0.224 (ok) nW 1000 ESS 1000.0 lambda 0.30 1686s
+[sd-pt] it 6800 (keep) acc 0.230 scale 0.260 lp -1280.56 share 0.4986 logW seq 0.262 mc 0.099 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 1754s
+[sd-pt] it 6900 (keep) acc 0.210 scale 0.260 lp -1281.40 share 0.5609 logW seq 0.114 mc 0.114 (ok) nW 1000 ESS 1000.0 lambda 0.30 1832s
+[sd-pt] it 7000 (keep) acc 0.250 scale 0.260 lp -1278.31 share 0.5208 logW seq 0.251 mc 0.187 (ok) nW 1000 ESS 1000.0 lambda 0.30 1913s
+[sd-pt] it 7100 (keep) acc 0.280 scale 0.260 lp -1276.69 share 0.4702 logW seq 0.433 mc 0.440 (ok) nW 1000 ESS 1000.0 lambda 0.30 1979s
+[sd-pt] it 7200 (keep) acc 0.200 scale 0.260 lp -1277.56 share 0.5348 logW seq 0.278 mc 0.292 (ok) nW 1000 ESS 1000.0 lambda 0.30 2031s
+[sd-pt] it 7300 (keep) acc 0.250 scale 0.260 lp -1282.67 share 0.5625 logW seq 0.209 mc 0.217 (ok) nW 1000 ESS 1000.0 lambda 0.30 2060s
+[sd-pt] it 7400 (keep) acc 0.370 scale 0.260 lp -1287.45 share 0.5404 logW seq -0.045 mc 0.064 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 2091s
+[sd-pt] it 7500 (keep) acc 0.270 scale 0.260 lp -1287.28 share 0.4587 logW seq 0.232 mc 0.150 (ok) nW 1000 ESS 1000.0 lambda 0.30 2140s
+[sd-pt] it 7600 (keep) acc 0.240 scale 0.260 lp -1287.04 share 0.4937 logW seq 0.290 mc 0.269 (ok) nW 1000 ESS 1000.0 lambda 0.30 2180s
+[sd-pt] it 7700 (keep) acc 0.320 scale 0.260 lp -1292.83 share 0.5949 logW seq -0.072 mc 0.091 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 2234s
+[sd-pt] it 7800 (keep) acc 0.360 scale 0.260 lp -1279.93 share 0.4892 logW seq 0.309 mc 0.285 (ok) nW 1000 ESS 1000.0 lambda 0.30 2278s
+[sd-pt] it 7900 (keep) acc 0.110 scale 0.260 lp -1286.98 share 0.6199 logW seq 0.255 mc 0.241 (ok) nW 1000 ESS 1000.0 lambda 0.30 2347s
+[sd-pt] it 8000 (keep) acc 0.230 scale 0.260 lp -1285.85 share 0.4861 logW seq 0.383 mc 0.490 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 2406s
+[sd-pt] it 8100 (keep) acc 0.320 scale 0.260 lp -1281.89 share 0.4687 logW seq 0.185 mc 0.145 (ok) nW 1000 ESS 1000.0 lambda 0.30 2475s
+[sd-pt] it 8200 (keep) acc 0.240 scale 0.260 lp -1283.61 share 0.4369 logW seq 0.290 mc 0.307 (ok) nW 1000 ESS 1000.0 lambda 0.30 2554s
+[sd-pt] it 8300 (keep) acc 0.330 scale 0.260 lp -1288.85 share 0.5033 logW seq 0.244 mc 0.415 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 2622s
+[sd-pt] it 8400 (keep) acc 0.340 scale 0.260 lp -1288.05 share 0.5788 logW seq 0.261 mc 0.230 (ok) nW 1000 ESS 1000.0 lambda 0.30 2687s
+[sd-pt] it 8500 (keep) acc 0.250 scale 0.260 lp -1282.60 share 0.6048 logW seq -0.237 mc -0.186 (ok) nW 1000 ESS 1000.0 lambda 0.30 2712s
+[sd-pt] it 8600 (keep) acc 0.270 scale 0.260 lp -1280.17 share 0.5328 logW seq 0.149 mc 0.118 (ok) nW 1000 ESS 1000.0 lambda 0.30 2748s
+[sd-pt] it 8700 (keep) acc 0.230 scale 0.260 lp -1279.95 share 0.4906 logW seq 0.333 mc 0.353 (ok) nW 1000 ESS 1000.0 lambda 0.30 2791s
+[sd-pt] it 8800 (keep) acc 0.310 scale 0.260 lp -1282.45 share 0.5236 logW seq 0.312 mc 0.356 (ok) nW 1000 ESS 1000.0 lambda 0.30 2844s
+[sd-pt] it 8900 (keep) acc 0.280 scale 0.260 lp -1286.70 share 0.5671 logW seq -0.035 mc 0.071 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 2864s
+[sd-pt] it 9000 (keep) acc 0.240 scale 0.260 lp -1287.36 share 0.5410 logW seq 0.204 mc 0.171 (ok) nW 1000 ESS 1000.0 lambda 0.30 2891s
+[sd-pt] it 9100 (keep) acc 0.220 scale 0.260 lp -1287.20 share 0.4964 logW seq 0.421 mc 0.465 (ok) nW 1000 ESS 1000.0 lambda 0.30 2919s
+[sd-pt] it 9200 (keep) acc 0.340 scale 0.260 lp -1298.65 share 0.5431 logW seq 0.414 mc 0.482 (ok) nW 1000 ESS 1000.0 lambda 0.30 2963s
+[sd-pt] it 9300 (keep) acc 0.210 scale 0.260 lp -1287.14 share 0.5372 logW seq 0.243 mc 0.205 (ok) nW 1000 ESS 1000.0 lambda 0.30 3032s
+[sd-pt] it 9400 (keep) acc 0.250 scale 0.260 lp -1289.07 share 0.4298 logW seq 0.434 mc 0.458 (ok) nW 1000 ESS 1000.0 lambda 0.30 3074s
+[sd-pt] it 9500 (keep) acc 0.170 scale 0.260 lp -1284.45 share 0.5075 logW seq 0.216 mc 0.150 (ok) nW 1000 ESS 1000.0 lambda 0.30 3105s
+[sd-pt] it 9600 (keep) acc 0.300 scale 0.260 lp -1289.38 share 0.4796 logW seq 0.310 mc 0.198 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 3141s
+[sd-pt] it 9700 (keep) acc 0.260 scale 0.260 lp -1289.07 share 0.6552 logW seq -0.257 mc -0.321 (ok) nW 1000 ESS 1000.0 lambda 0.30 3221s
+[sd-pt] it 9800 (keep) acc 0.280 scale 0.260 lp -1285.71 share 0.5253 logW seq 0.176 mc 0.038 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 3255s
+[sd-pt] it 9900 (keep) acc 0.300 scale 0.260 lp -1281.93 share 0.5368 logW seq 0.160 mc 0.302 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 3313s
+[sd-pt] it 10000 (keep) acc 0.290 scale 0.260 lp -1282.47 share 0.5412 logW seq 0.137 mc 0.180 (ok) nW 1000 ESS 1000.0 lambda 0.30 3365s
+[sd-pt] it 10100 (keep) acc 0.360 scale 0.260 lp -1279.24 share 0.5082 logW seq 0.141 mc 0.161 (ok) nW 1000 ESS 1000.0 lambda 0.30 3388s
+[sd-pt] it 10200 (keep) acc 0.320 scale 0.260 lp -1280.48 share 0.4829 logW seq 0.067 mc -0.015 (ok) nW 1000 ESS 1000.0 lambda 0.30 3435s
+[sd-pt] it 10300 (keep) acc 0.290 scale 0.260 lp -1282.60 share 0.4511 logW seq 0.481 mc 0.574 (ok) nW 1000 ESS 1000.0 lambda 0.30 3454s
+[sd-pt] it 10400 (keep) acc 0.210 scale 0.260 lp -1277.15 share 0.4826 logW seq 0.451 mc 0.425 (ok) nW 1000 ESS 1000.0 lambda 0.30 3465s
+[sd-pt] it 10500 (keep) acc 0.360 scale 0.260 lp -1283.82 share 0.4735 logW seq 0.415 mc 0.362 (ok) nW 1000 ESS 1000.0 lambda 0.30 3474s
+[sd-pt] it 10600 (keep) acc 0.390 scale 0.260 lp -1281.54 share 0.5702 logW seq -0.017 mc 0.047 (ok) nW 1000 ESS 1000.0 lambda 0.30 3488s
+[sd-pt] it 10700 (keep) acc 0.320 scale 0.260 lp -1279.78 share 0.4958 logW seq 0.188 mc 0.027 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 3500s
+[sd-pt] it 10800 (keep) acc 0.340 scale 0.260 lp -1281.50 share 0.5503 logW seq 0.156 mc 0.132 (ok) nW 1000 ESS 1000.0 lambda 0.30 3510s
+[sd-pt] it 10900 (keep) acc 0.280 scale 0.260 lp -1289.45 share 0.5648 logW seq 0.311 mc 0.186 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 3517s
+[sd-pt] it 11000 (keep) acc 0.230 scale 0.260 lp -1284.53 share 0.5185 logW seq 0.198 mc 0.180 (ok) nW 1000 ESS 1000.0 lambda 0.30 3524s
+[sd-pt] it 11100 (keep) acc 0.310 scale 0.260 lp -1284.70 share 0.5512 logW seq 0.072 mc 0.091 (ok) nW 1000 ESS 1000.0 lambda 0.30 3530s
+[sd-pt] it 11200 (keep) acc 0.340 scale 0.260 lp -1285.36 share 0.5543 logW seq 0.266 mc 0.414 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 3536s
+[sd-pt] it 11300 (keep) acc 0.280 scale 0.260 lp -1284.26 share 0.4850 logW seq 0.285 mc 0.287 (ok) nW 1000 ESS 1000.0 lambda 0.30 3542s
+[sd-pt] it 11400 (keep) acc 0.190 scale 0.260 lp -1280.21 share 0.4730 logW seq 0.311 mc 0.181 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 3547s
+[sd-pt] it 11500 (keep) acc 0.350 scale 0.260 lp -1283.66 share 0.4999 logW seq 0.353 mc 0.381 (ok) nW 1000 ESS 1000.0 lambda 0.30 3553s
+[sd-pt] it 11600 (keep) acc 0.190 scale 0.260 lp -1289.66 share 0.5254 logW seq 0.026 mc 0.079 (ok) nW 1000 ESS 1000.0 lambda 0.30 3558s
+[sd-pt] it 11700 (keep) acc 0.300 scale 0.260 lp -1289.41 share 0.6125 logW seq -0.085 mc 0.077 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 3563s
+[sd-pt] it 11800 (keep) acc 0.320 scale 0.260 lp -1283.21 share 0.5159 logW seq 0.051 mc 0.006 (ok) nW 1000 ESS 1000.0 lambda 0.30 3568s
+[sd-pt] it 11900 (keep) acc 0.250 scale 0.260 lp -1287.82 share 0.5393 logW seq -0.133 mc -0.434 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 3573s
+[sd-pt] it 12000 (keep) acc 0.280 scale 0.260 lp -1286.94 share 0.5828 logW seq -0.001 mc -0.100 (FLAG) nW 1000 ESS 1000.0 lambda 0.30 3578s
+┌ Info: CondaPkg: Waiting for lock to be freed. You may delete this file if no other process is resolving.
+└   lock_file = "<NSP_ROOT>/use_cases/6_extended_elb/julia_hmc/ELBNSPHMC/.CondaPkg/lock"
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+[sd-pt] done: kept 1000, acceptance 0.284, 3578s ==SD PT DONE==
+==EXIT 0==

@@ -1,0 +1,130 @@
+Remove redundant variables in non-stochastic steady state problem:	0.68 seconds
+Set up non-stochastic steady state problem:				6.76 seconds
+Find non-stochastic steady state:					1.632 seconds
+Take symbolic derivatives up to first order:				2.724 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.339 seconds
+Set up non-stochastic steady state problem:				0.423 seconds
+Find non-stochastic steady state:					0.614 seconds
+Take symbolic derivatives up to first order:				0.128 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[hc] GHK check: N(0, I_28) gives -19.4081 (exact -19.4081), ESS 20000
+[hc] sd  upd1   true   full      logW   -1.7060 logS  -81.8449 S/W  -80.1389 
+[hc] sd  upd1   true   winzero   logW   -1.4823 logS -102.9552 S/W -101.4729 
+[hc] sd  upd1   true   winsmooth logW   -1.2197 logS  -81.1974 S/W  -79.9778 
+[hc] sd  upd1   plugin full      logW   -1.6266 logS -117.2951 S/W -115.6684 MC 300 simulated data sets
+[hc] sd  upd1   plugin winzero   logW   -1.0901 logS -117.2951 S/W -116.2050 MC 300 simulated data sets
+[hc] sd  upd1   plugin winsmooth logW   -1.2377 logS -117.2951 S/W -116.0573 MC 300 simulated data sets
+[hc] sd  upd3   true   full      logW   -0.4378 logS    0.6494 S/W    1.0872 
+[hc] sd  upd3   true   winzero   logW   -0.5571 logS   -0.9736 S/W   -0.4165 
+[hc] sd  upd3   true   winsmooth logW    0.0209 logS    0.5649 S/W    0.5441 
+[hc] sd  upd3   plugin full      logW    0.0578 logS   -9.2916 S/W   -9.3494 MC 300 simulated data sets
+[hc] sd  upd3   plugin winzero   logW    0.2154 logS   -9.2916 S/W   -9.5070 MC 300 simulated data sets
+[hc] sd  upd3   plugin winsmooth logW   -0.1690 logS   -9.2916 S/W   -9.1226 MC 300 simulated data sets
+[hc] sd  own1   true   full      logW    0.2523 logS    1.1513 S/W    0.8990 
+[hc] sd  own1   true   winzero   logW   -0.2946 logS    0.9351 S/W    1.2297 
+[hc] sd  own1   true   winsmooth logW   -0.1648 logS    1.1404 S/W    1.3052 
+[hc] sd  own1   plugin full      logW    0.0845 logS   -0.4689 S/W   -0.5534 MC 300 simulated data sets
+[hc] sd  own1   plugin winzero   logW    0.2718 logS   -0.4689 S/W   -0.7407 MC 300 simulated data sets
+[hc] sd  own1   plugin winsmooth logW   -0.0215 logS   -0.4689 S/W   -0.4474 MC 300 simulated data sets
+[hc] sd  own2   true   full      logW    0.1123 logS    1.7823 S/W    1.6701 
+[hc] sd  own2   true   winzero   logW   -0.4022 logS   -0.4348 S/W   -0.0326 
+[hc] sd  own2   true   winsmooth logW    0.1539 logS    1.8286 S/W    1.6746 
+[hc] sd  own2   plugin full      logW   -0.0162 logS    1.2652 S/W    1.2815 MC 300 simulated data sets
+[hc] sd  own2   plugin winzero   logW   -0.0627 logS    1.2652 S/W    1.3279 MC 300 simulated data sets
+[hc] sd  own2   plugin winsmooth logW    0.0693 logS    1.2652 S/W    1.1960 MC 300 simulated data sets
+[hc] aig upd1   true   full      logW    0.3955 logS    0.6751 S/W    0.2796 
+[hc] aig upd1   true   winzero   logW    0.4446 logS    0.2088 S/W   -0.2357 
+[hc] aig upd1   true   winsmooth logW    0.4441 logS    0.6738 S/W    0.2297 
+[hc] aig upd1   plugin full      logW    0.3945 logS    0.6753 S/W    0.2808 MC 300 simulated data sets
+[hc] aig upd1   plugin winzero   logW    0.4673 logS    0.6753 S/W    0.2080 MC 300 simulated data sets
+[hc] aig upd1   plugin winsmooth logW    0.4379 logS    0.6753 S/W    0.2374 MC 300 simulated data sets
+[hc] aig upd3   true   full      logW    0.3819 logS    0.3097 S/W   -0.0722 
+[hc] aig upd3   true   winzero   logW    0.3701 logS   -0.3546 S/W   -0.7248 
+[hc] aig upd3   true   winsmooth logW    0.3615 logS    0.2996 S/W   -0.0619 
+[hc] aig upd3   plugin full      logW    0.3294 logS    0.3097 S/W   -0.0197 MC 300 simulated data sets
+[hc] aig upd3   plugin winzero   logW    0.3169 logS    0.3097 S/W   -0.0072 MC 300 simulated data sets
+[hc] aig upd3   plugin winsmooth logW    0.3695 logS    0.3097 S/W   -0.0598 MC 300 simulated data sets
+[hc] aig own1   true   full      logW    0.4559 logS    0.5207 S/W    0.0648 
+[hc] aig own1   true   winzero   logW    0.3941 logS    0.1491 S/W   -0.2450 
+[hc] aig own1   true   winsmooth logW    0.4537 logS    0.5215 S/W    0.0678 
+[hc] aig own1   plugin full      logW    0.3475 logS    0.5206 S/W    0.1731 MC 300 simulated data sets
+[hc] aig own1   plugin winzero   logW    0.3611 logS    0.5206 S/W    0.1595 MC 300 simulated data sets
+[hc] aig own1   plugin winsmooth logW    0.4001 logS    0.5206 S/W    0.1205 MC 300 simulated data sets
+[hc] aig own2   true   full      logW    0.3451 logS    0.3047 S/W   -0.0404 
+[hc] aig own2   true   winzero   logW    0.4553 logS   -0.2910 S/W   -0.7463 
+[hc] aig own2   true   winsmooth logW    0.4068 logS    0.3073 S/W   -0.0995 
+[hc] aig own2   plugin full      logW    0.3628 logS    0.3047 S/W   -0.0581 MC 300 simulated data sets
+[hc] aig own2   plugin winzero   logW    0.4431 logS    0.3047 S/W   -0.1384 MC 300 simulated data sets
+[hc] aig own2   plugin winsmooth logW    0.3588 logS    0.3047 S/W   -0.0541 MC 300 simulated data sets
+[hc] aiv upd1   true   full      logW   -1.3863 logS    0.0000 S/W    1.3863 W exact (independent window shocks)
+[hc] aiv upd1   true   winzero   logW   -1.3863 logS    0.0000 S/W    1.3863 W exact (independent window shocks)
+[hc] aiv upd1   true   winsmooth logW   -1.3863 logS    0.0000 S/W    1.3863 W exact (independent window shocks)
+[hc] aiv upd1   plugin full      logW   -1.5237 logS   -0.0000 S/W    1.5237 GHK ESS 19927; Gaussian law from 300 data sets
+[hc] aiv upd1   plugin winzero   logW   -1.2824 logS   -0.0000 S/W    1.2824 GHK ESS 19999; Gaussian law from 300 data sets
+[hc] aiv upd1   plugin winsmooth logW   -1.1988 logS   -0.0000 S/W    1.1988 GHK ESS 19995; Gaussian law from 300 data sets
+[hc] aiv upd2   true   full      logW   -1.3863 logS    0.0000 S/W    1.3863 W exact (independent window shocks)
+[hc] aiv upd2   true   winzero   logW   -1.3863 logS    0.0000 S/W    1.3863 W exact (independent window shocks)
+[hc] aiv upd2   true   winsmooth logW   -1.3863 logS    0.0000 S/W    1.3863 W exact (independent window shocks)
+[hc] aiv upd2   plugin full      logW   -1.3224 logS   -0.0000 S/W    1.3224 GHK ESS 20000; Gaussian law from 300 data sets
+[hc] aiv upd2   plugin winzero   logW   -1.3353 logS   -0.0000 S/W    1.3353 GHK ESS 19990; Gaussian law from 300 data sets
+[hc] aiv upd2   plugin winsmooth logW   -1.3917 logS   -0.0000 S/W    1.3917 GHK ESS 19994; Gaussian law from 300 data sets
+[hc] aiv upd3   true   full      logW   -1.3863 logS    0.0000 S/W    1.3863 W exact (independent window shocks)
+[hc] aiv upd3   true   winzero   logW   -1.3863 logS    0.0000 S/W    1.3863 W exact (independent window shocks)
+[hc] aiv upd3   true   winsmooth logW   -1.3863 logS    0.0000 S/W    1.3863 W exact (independent window shocks)
+[hc] aiv upd3   plugin full      logW   -1.4360 logS   -0.0000 S/W    1.4360 GHK ESS 19995; Gaussian law from 300 data sets
+[hc] aiv upd3   plugin winzero   logW   -1.4844 logS   -0.0000 S/W    1.4844 GHK ESS 20000; Gaussian law from 300 data sets
+[hc] aiv upd3   plugin winsmooth logW   -1.2887 logS   -0.0000 S/W    1.2887 GHK ESS 19982; Gaussian law from 300 data sets
+[hc] aiv upd4   true   full      logW   -1.3863 logS    0.0000 S/W    1.3863 W exact (independent window shocks)
+[hc] aiv upd4   true   winzero   logW   -1.3863 logS    0.0000 S/W    1.3863 W exact (independent window shocks)
+[hc] aiv upd4   true   winsmooth logW   -1.3863 logS    0.0000 S/W    1.3863 W exact (independent window shocks)
+[hc] aiv upd4   plugin full      logW   -1.3464 logS   -0.0000 S/W    1.3464 GHK ESS 19983; Gaussian law from 300 data sets
+[hc] aiv upd4   plugin winzero   logW   -1.4322 logS   -0.0000 S/W    1.4322 GHK ESS 19992; Gaussian law from 300 data sets
+[hc] aiv upd4   plugin winsmooth logW   -1.4432 logS   -0.0000 S/W    1.4432 GHK ESS 20000; Gaussian law from 300 data sets
+[hc] elb upd1   true   full      logW  -19.4081 logS -678.5877 S/W -659.1795 W exact (independent window shocks)
+[hc] elb upd1   true   winzero   logW  -19.4081 logS -678.5877 S/W -659.1795 W exact (independent window shocks)
+[hc] elb upd1   true   winsmooth logW  -19.4081 logS -678.5877 S/W -659.1795 W exact (independent window shocks)
+[hc] elb upd1   plugin full      logW  -19.6346 logS -890.5264 S/W -870.8918 GHK ESS 16220; Gaussian law from 300 data sets
+[hc] elb upd1   plugin winzero   logW  -19.5704 logS -890.5264 S/W -870.9560 GHK ESS 15714; Gaussian law from 300 data sets
+[hc] elb upd1   plugin winsmooth logW  -20.0479 logS -890.5264 S/W -870.4785 GHK ESS 13809; Gaussian law from 300 data sets
+[hc] elb upd3   true   full      logW  -19.4081 logS -381.5666 S/W -362.1585 W exact (independent window shocks)
+[hc] elb upd3   true   winzero   logW  -19.4081 logS -381.5666 S/W -362.1585 W exact (independent window shocks)
+[hc] elb upd3   true   winsmooth logW  -19.4081 logS -381.5666 S/W -362.1585 W exact (independent window shocks)
+[hc] elb upd3   plugin full      logW  -18.8136 logS -466.5099 S/W -447.6963 GHK ESS 15709; Gaussian law from 300 data sets
+[hc] elb upd3   plugin winzero   logW  -19.5878 logS -466.5099 S/W -446.9220 GHK ESS 16580; Gaussian law from 300 data sets
+[hc] elb upd3   plugin winsmooth logW  -20.0966 logS -466.5099 S/W -446.4133 GHK ESS 11146; Gaussian law from 300 data sets
+[hc] elb own1   true   full      logW  -19.4081 logS   -1.6108 S/W   17.7973 W exact (independent window shocks)
+[hc] elb own1   true   winzero   logW  -19.4081 logS   -1.6108 S/W   17.7973 W exact (independent window shocks)
+[hc] elb own1   true   winsmooth logW  -19.4081 logS   -1.6108 S/W   17.7973 W exact (independent window shocks)
+[hc] elb own1   plugin full      logW  -19.8763 logS   -1.8782 S/W   17.9982 GHK ESS 13845; Gaussian law from 300 data sets
+[hc] elb own1   plugin winzero   logW  -20.7844 logS   -1.8782 S/W   18.9062 GHK ESS 12588; Gaussian law from 300 data sets
+[hc] elb own1   plugin winsmooth logW  -18.5910 logS   -1.8782 S/W   16.7128 GHK ESS 12826; Gaussian law from 300 data sets
+[hc] elb own2   true   full      logW  -19.4081 logS   -1.9460 S/W   17.4621 W exact (independent window shocks)
+[hc] elb own2   true   winzero   logW  -19.4081 logS   -1.9460 S/W   17.4621 W exact (independent window shocks)
+[hc] elb own2   true   winsmooth logW  -19.4081 logS   -1.9460 S/W   17.4621 W exact (independent window shocks)
+[hc] elb own2   plugin full      logW  -19.1390 logS   -3.1056 S/W   16.0334 GHK ESS 17031; Gaussian law from 300 data sets
+[hc] elb own2   plugin winzero   logW  -20.1078 logS   -3.1056 S/W   17.0022 GHK ESS 15694; Gaussian law from 300 data sets
+[hc] elb own2   plugin winsmooth logW  -20.8677 logS   -3.1056 S/W   17.7621 GHK ESS 14913; Gaussian law from 300 data sets
+[33m[1m┌ [22m[39m[33m[1mWarning: [22m[39mParameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+[33m[1m└ [22m[39m[90m@ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483[39m
+[33m[1m┌ [22m[39m[33m[1mWarning: [22m[39mParameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+[33m[1m└ [22m[39m[90m@ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483[39m
+==HISTORY CHECK DONE==

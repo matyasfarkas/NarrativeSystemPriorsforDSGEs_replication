@@ -1,0 +1,60 @@
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+Remove redundant variables in non-stochastic steady state problem:	0.805 seconds
+Set up non-stochastic steady state problem:				7.842 seconds
+Find non-stochastic steady state:					1.909 seconds
+Take symbolic derivatives up to first order:				3.054 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.411 seconds
+Set up non-stochastic steady state problem:				0.485 seconds
+Find non-stochastic steady state:					0.708 seconds
+Take symbolic derivatives up to first order:				0.148 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+Published n=10000 ESS=-
+Updated   n=10000 ESS=-
+IRF       n=10000 ESS=-
+HF        n=10000 ESS=-
+VIX       n=3000 ESS=45.3
+Shadow    n=10000 ESS=-
+rstar     n=10000 ESS=-
+ELB       n=16000 ESS=-
+E+I       n=16000 ESS=-
+Volcker   n=16000 ESS=-
+S/D       n=16000 ESS=-
+thp               0.6435     0.7726     0.8535     0.7872     0.8169     0.7851     0.6357     0.8493     0.7019     0.7708     0.7444
+thw               0.7012     0.7843     0.9194     0.7923     0.8330     0.7937     0.8955     0.8199     0.7638     0.7818     0.7665
+kappa             0.0283     0.0115     0.0039     0.0099     0.0073     0.0103     0.0286     0.0054     0.0239     0.0118     0.0148
+phi               1.6099     1.5023     1.5820     1.5014     1.4889     1.4901     1.6424     1.4263     1.4426     1.4990     1.5087
+rpi               2.0295     1.9980     1.6021     1.9994     1.9275     2.0720     1.7866     2.1846     2.4682     2.0072     2.0383
+rho               0.8055     0.8528     0.8835     0.8604     0.8852     0.8607     0.7546     0.8875     0.8997     0.8516     0.8463
+sigc              1.3297     1.3237     1.3849     1.3207     1.3408     1.3085     1.4078     1.1907     1.1740     1.3289     1.3155
+h                 0.7170     0.5975     0.7395     0.6096     0.6515     0.5939     0.6694     0.6257     0.6119     0.5959     0.5922
+ll04           -802.5527  -833.1630  -842.8600  -834.1710  -839.7188  -832.9563  -833.7591  -832.8274  -840.4257  -832.7732  -833.2750
+ll19_given04   -422.7483  -272.5792  -275.6160  -271.9908  -273.3762  -273.4981  -305.2083  -278.6070  -281.9074  -273.1664  -272.3786
+ll19          -1225.3010 -1105.7422 -1118.4760 -1106.1618 -1113.0950 -1106.4544 -1138.9675 -1111.4344 -1122.3331 -1105.9396 -1105.6535
+ll25          -1419.8651 -1244.6930 -1254.6373 -1244.7474 -1249.7737 -1245.1332 -1292.3723 -1254.6613 -1262.4779 -1244.9679 -1244.2503
+logprior        -19.0943   -27.1804   -34.8946   -27.2886   -26.9443   -28.1657   -39.0399   -31.9120   -32.4683   -27.1345   -27.3049
+share            45.0132    57.3167    89.8873    61.3625    74.1286    59.5462    60.1250    76.4105    46.7692    56.5782    50.6938
+ndraws        10000.0000 10000.0000 10000.0000 10000.0000  3000.0000 10000.0000 10000.0000 16000.0000 16000.0000 16000.0000 16000.0000
+ess                  NaN        NaN        NaN        NaN    45.2858        NaN        NaN        NaN        NaN        NaN        NaN
+==TABLE COMMON DONE==

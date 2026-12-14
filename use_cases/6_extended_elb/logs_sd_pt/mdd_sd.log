@@ -1,0 +1,46 @@
+Remove redundant variables in non-stochastic steady state problem:	0.747 seconds
+Set up non-stochastic steady state problem:				7.357 seconds
+Find non-stochastic steady state:					1.988 seconds
+Take symbolic derivatives up to first order:				2.943 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.374 seconds
+Set up non-stochastic steady state problem:				0.377 seconds
+Find non-stochastic steady state:					0.675 seconds
+Take symbolic derivatives up to first order:				0.141 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[mdd sd] 250/2000 159s
+[mdd sd] 500/2000 301s
+[mdd sd] 750/2000 453s
+[mdd sd] 1000/2000 600s
+[mdd sd] 1250/2000 741s
+[mdd sd] 1500/2000 886s
+[mdd sd] 1750/2000 1029s
+[mdd sd] 2000/2000 1175s
+[MDD sd] log MDD at p=0.5: -1355.45 | range over p=0.1..0.9: -1355.50 to -1355.29 | draws 2000 (0 non-finite dropped) | 1175s
+┌ Info: CondaPkg: Waiting for lock to be freed. You may delete this file if no other process is resolving.
+└   lock_file = "<NSP_ROOT>/use_cases/6_extended_elb/julia_hmc/ELBNSPHMC/.CondaPkg/lock"
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Assignment to `nsol` in soft scope is ambiguous because a global variable by the same name exists: `nsol` will be treated as a new local. Disambiguate by using `local nsol` to suppress this warning or `global nsol` to assign to the existing global variable.
+└ @ ~/Documents/GitHub/system prior/NSP/use_cases/6_extended_elb/compute_mdd.jl:104
+==MDD DONE==

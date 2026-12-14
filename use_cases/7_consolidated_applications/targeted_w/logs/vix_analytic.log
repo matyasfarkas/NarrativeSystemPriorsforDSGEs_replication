@@ -1,0 +1,19 @@
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+[vix-analytic] n = 141, exact log W = -216.6516
+[vix-analytic] plain MC N =    1000: log W -240.670 -240.827 -237.742 -240.413 -241.904  (exact -216.6516)
+[vix-analytic] plain MC N =   10000: log W -234.360 -234.270 -236.777 -232.059 -238.617  (exact -216.6516)
+[vix-analytic] plain MC N =  100000: log W -228.416 -231.643 -230.871 -230.933 -230.735  (exact -216.6516)
+[vix-analytic] plain MC N = 1000000: log W -228.537 -228.389 -226.231 -218.027 -227.321  (exact -216.6516)
+[vix-analytic] IS alpha 0.05 infl 1.0 N =   1000: log W -216.5258 (exact -216.6516) se 0.2382 ESS 17
+[vix-analytic] IS alpha 0.05 infl 1.0 N =  10000: log W -216.7879 (exact -216.6516) se 0.1633 ESS 37
+[vix-analytic] IS alpha 0.05 infl 1.0 N = 100000: log W -216.7635 (exact -216.6516) se 0.0732 ESS 186
+[vix-analytic] IS alpha 0.05 infl 1.5 N =   1000: log W -217.1080 (exact -216.6516) se 0.1609 ESS 37
+[vix-analytic] IS alpha 0.05 infl 1.5 N =  10000: log W -216.7238 (exact -216.6516) se 0.0822 ESS 146
+[vix-analytic] IS alpha 0.05 infl 1.5 N = 100000: log W -216.6564 (exact -216.6516) se 0.0319 ESS 972
+[vix-analytic] IS alpha 0.20 infl 1.0 N =   1000: log W -215.6808 (exact -216.6516) se 0.6756 ESS 2
+[vix-analytic] IS alpha 0.20 infl 1.0 N =  10000: log W -215.9816 (exact -216.6516) se 0.5775 ESS 3
+[vix-analytic] IS alpha 0.20 infl 1.0 N = 100000: log W -216.6774 (exact -216.6516) se 0.0764 ESS 171
+[vix-analytic] IS alpha 0.20 infl 1.5 N =   1000: log W -216.8410 (exact -216.6516) se 0.2435 ESS 17
+[vix-analytic] IS alpha 0.20 infl 1.5 N =  10000: log W -216.5710 (exact -216.6516) se 0.1142 ESS 76
+[vix-analytic] IS alpha 0.20 infl 1.5 N = 100000: log W -216.6034 (exact -216.6516) se 0.0342 ESS 848

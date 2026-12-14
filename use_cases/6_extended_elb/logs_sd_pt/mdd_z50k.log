@@ -1,0 +1,34 @@
+Remove redundant variables in non-stochastic steady state problem:	0.879 seconds
+Set up non-stochastic steady state problem:				9.229 seconds
+Find non-stochastic steady state:					2.052 seconds
+Take symbolic derivatives up to first order:				3.534 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.518 seconds
+Set up non-stochastic steady state problem:				0.611 seconds
+Find non-stochastic steady state:					0.926 seconds
+Take symbolic derivatives up to first order:				0.343 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[Z_irf] 38495 of 50000 prior draws solve; log Z -10.972; ESS of K 36.5
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+==Z ONLY DONE==

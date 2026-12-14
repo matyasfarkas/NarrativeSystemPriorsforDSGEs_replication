@@ -1,0 +1,10 @@
+case,sr12,sr20,kappa,ytrough,pitrough
+"Published mean",1.586,1.593,0.02832,-0.4442,-0.0718
+"price setting (cprobp cindp cfc)",2.275,2.286,0.01149,-0.4895,-0.0538
+"wage setting (cprobw cindw csigl)",2.378,2.402,0.02832,-0.4781,-0.0511
+"real frictions (chabb csigma csadjcost czcap)",1.656,1.702,0.02832,-0.5371,-0.0809
+"Taylor rule (crpi crr cry crdy)",1.436,1.460,0.02832,-0.6058,-0.1090
+"MP shock (crhoms em)",1.577,1.586,0.02832,-0.4963,-0.0806
+"markup shocks (crhopinf cmap epinf crhow cmaw ew)",1.586,1.593,0.02832,-0.4442,-0.0718
+"only cprobp",2.769,2.832,0.00975,-0.5014,-0.0459
+"all (Updated mean)",3.009,3.097,0.01149,-0.8937,-0.0753

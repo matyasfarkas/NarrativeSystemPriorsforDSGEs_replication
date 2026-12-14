@@ -1,0 +1,9 @@
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+[hf] 4 chains, 2000000 kept draws; mean cprobp: MCMC files 0.8061, table draw file 0.7872
+[MDD hf] log MDD at p=0.5: -1558.02 | range over p=0.1..0.9: -1558.10 to -1557.69
+[hf_m] 4 chains, 2000000 kept draws; mean cprobp: MCMC files 0.7878, table draw file 0.7872
+[MDD hf_m] log MDD at p=0.5: -1544.73 | range over p=0.1..0.9: -1544.94 to -1544.73
+[rstar] 4 chains, 400000 kept draws; mean cprobp: MCMC files 0.6352, table draw file 0.6357
+[MDD rstar] log MDD at p=0.5: -1492.93 | range over p=0.1..0.9: -1493.59 to -1492.75
+==MDD DYNARE DONE==

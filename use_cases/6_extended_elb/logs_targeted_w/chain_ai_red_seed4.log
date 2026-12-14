@@ -1,0 +1,155 @@
+Remove redundant variables in non-stochastic steady state problem:	0.993 seconds
+Set up non-stochastic steady state problem:				8.896 seconds
+Find non-stochastic steady state:					1.899 seconds
+Take symbolic derivatives up to first order:				3.18 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.385 seconds
+Set up non-stochastic steady state problem:				0.451 seconds
+Find non-stochastic steady state:					0.76 seconds
+Take symbolic derivatives up to first order:				0.145 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[ai-gfc] seed=4 M=50 WN=1000 center=0.625 tau=0.150 window 168:174: lp=-1289.676 logS=0.580 logW=0.394 share=0.7589
+[ai-gfc] it 100 (adapt) acc 0.210 scale 0.235 lp -1295.06 share 0.7479 logS 0.643 logW 0.418 7s
+[ai-gfc] it 200 (adapt) acc 0.250 scale 0.237 lp -1294.17 share 0.7937 logS 0.345 logW 0.412 21s
+[ai-gfc] it 300 (adapt) acc 0.320 scale 0.269 lp -1296.03 share 0.7773 logS 0.463 logW 0.436 29s
+[ai-gfc] it 400 (adapt) acc 0.330 scale 0.304 lp -1289.34 share 0.7949 logS 0.337 logW 0.376 35s
+[ai-gfc] it 500 (adapt) acc 0.220 scale 0.292 lp -1286.38 share 0.7554 logS 0.600 logW 0.379 44s
+[ai-gfc] it 600 (adapt) acc 0.270 scale 0.299 lp -1280.78 share 0.7596 logS 0.575 logW 0.367 51s
+[ai-gfc] it 700 (adapt) acc 0.250 scale 0.299 lp -1289.30 share 0.7728 logS 0.493 logW 0.386 60s
+[ai-gfc] it 800 (adapt) acc 0.280 scale 0.307 lp -1291.82 share 0.7372 logS 0.699 logW 0.412 67s
+[ai-gfc] it 900 (adapt) acc 0.300 scale 0.321 lp -1281.48 share 0.7425 logS 0.671 logW 0.428 73s
+[ai-gfc] it 1000 (adapt) acc 0.330 scale 0.342 lp -1281.15 share 0.7512 logS 0.624 logW 0.372 81s
+[ai-gfc] it 1100 (adapt) acc 0.220 scale 0.334 lp -1279.97 share 0.7636 logS 0.551 logW 0.360 90s
+[ai-gfc] it 1200 (adapt) acc 0.160 scale 0.313 lp -1287.69 share 0.7634 logS 0.553 logW 0.361 101s
+[ai-gfc] it 1300 (adapt) acc 0.270 scale 0.317 lp -1287.89 share 0.7273 logS 0.745 logW 0.364 110s
+[ai-gfc] it 1400 (adapt) acc 0.180 scale 0.303 lp -1282.48 share 0.7869 logS 0.396 logW 0.278 117s
+[ai-gfc] it 1500 (adapt) acc 0.100 scale 0.275 lp -1282.31 share 0.7848 logS 0.410 logW 0.285 139s
+[ai-gfc] it 1600 (adapt) acc 0.320 scale 0.288 lp -1290.04 share 0.7391 logS 0.689 logW 0.358 161s
+[ai-gfc] it 1700 (adapt) acc 0.310 scale 0.298 lp -1281.51 share 0.7524 logS 0.617 logW 0.349 184s
+[ai-gfc] it 1800 (adapt) acc 0.240 scale 0.296 lp -1286.18 share 0.7586 logS 0.582 logW 0.323 202s
+[ai-gfc] it 1900 (adapt) acc 0.230 scale 0.293 lp -1291.45 share 0.8120 logS 0.201 logW 0.431 222s
+[ai-gfc] it 2000 (adapt) acc 0.230 scale 0.290 lp -1289.06 share 0.7664 logS 0.534 logW 0.338 255s
+[ai-gfc] it 2100 (keep) acc 0.140 scale 0.290 lp -1285.52 share 0.8041 logS 0.265 logW 0.318 263s
+[ai-gfc] it 2200 (keep) acc 0.270 scale 0.290 lp -1288.79 share 0.7577 logS 0.587 logW 0.345 275s
+[ai-gfc] it 2300 (keep) acc 0.340 scale 0.290 lp -1290.09 share 0.8036 logS 0.269 logW 0.237 285s
+[ai-gfc] it 2400 (keep) acc 0.340 scale 0.290 lp -1296.26 share 0.7559 logS 0.597 logW 0.325 295s
+[ai-gfc] it 2500 (keep) acc 0.250 scale 0.290 lp -1289.68 share 0.7384 logS 0.693 logW 0.341 313s
+[ai-gfc] it 2600 (keep) acc 0.260 scale 0.290 lp -1290.36 share 0.7213 logS 0.772 logW 0.398 327s
+[ai-gfc] it 2700 (keep) acc 0.260 scale 0.290 lp -1286.29 share 0.7508 logS 0.626 logW 0.319 342s
+[ai-gfc] it 2800 (keep) acc 0.260 scale 0.290 lp -1289.52 share 0.7260 logS 0.752 logW 0.386 357s
+[ai-gfc] it 2900 (keep) acc 0.350 scale 0.290 lp -1286.78 share 0.7891 logS 0.380 logW 0.325 380s
+[ai-gfc] it 3000 (keep) acc 0.180 scale 0.290 lp -1292.23 share 0.7965 logS 0.324 logW 0.339 395s
+[ai-gfc] it 3100 (keep) acc 0.310 scale 0.290 lp -1294.59 share 0.7642 logS 0.548 logW 0.372 409s
+[ai-gfc] it 3200 (keep) acc 0.420 scale 0.290 lp -1282.38 share 0.7568 logS 0.592 logW 0.348 423s
+[ai-gfc] it 3300 (keep) acc 0.210 scale 0.290 lp -1277.62 share 0.7712 logS 0.503 logW 0.351 430s
+[ai-gfc] it 3400 (keep) acc 0.240 scale 0.290 lp -1282.45 share 0.7712 logS 0.503 logW 0.402 446s
+[ai-gfc] it 3500 (keep) acc 0.270 scale 0.290 lp -1282.50 share 0.7421 logS 0.674 logW 0.389 457s
+[ai-gfc] it 3600 (keep) acc 0.300 scale 0.290 lp -1288.71 share 0.7740 logS 0.485 logW 0.341 470s
+[ai-gfc] it 3700 (keep) acc 0.290 scale 0.290 lp -1281.29 share 0.7632 logS 0.554 logW 0.397 488s
+[ai-gfc] it 3800 (keep) acc 0.200 scale 0.290 lp -1280.76 share 0.7253 logS 0.755 logW 0.414 500s
+[ai-gfc] it 3900 (keep) acc 0.360 scale 0.290 lp -1284.76 share 0.7535 logS 0.611 logW 0.389 514s
+[ai-gfc] it 4000 (keep) acc 0.240 scale 0.290 lp -1282.26 share 0.7826 logS 0.426 logW 0.325 536s
+[ai-gfc] it 4100 (keep) acc 0.200 scale 0.290 lp -1277.84 share 0.7947 logS 0.338 logW 0.304 555s
+[ai-gfc] it 4200 (keep) acc 0.340 scale 0.290 lp -1285.79 share 0.7674 logS 0.528 logW 0.362 573s
+[ai-gfc] it 4300 (keep) acc 0.200 scale 0.290 lp -1287.57 share 0.7690 logS 0.518 logW 0.327 590s
+[ai-gfc] it 4400 (keep) acc 0.170 scale 0.290 lp -1285.96 share 0.7179 logS 0.787 logW 0.384 614s
+[ai-gfc] it 4500 (keep) acc 0.210 scale 0.290 lp -1288.15 share 0.7722 logS 0.496 logW 0.330 644s
+[ai-gfc] it 4600 (keep) acc 0.230 scale 0.290 lp -1280.47 share 0.7390 logS 0.689 logW 0.414 662s
+[ai-gfc] it 4700 (keep) acc 0.210 scale 0.290 lp -1289.10 share 0.7677 logS 0.526 logW 0.383 688s
+[ai-gfc] it 4800 (keep) acc 0.310 scale 0.290 lp -1292.36 share 0.7603 logS 0.571 logW 0.412 742s
+[ai-gfc] it 4900 (keep) acc 0.320 scale 0.290 lp -1285.63 share 0.7444 logS 0.661 logW 0.415 775s
+[ai-gfc] it 5000 (keep) acc 0.330 scale 0.290 lp -1287.45 share 0.7422 logS 0.673 logW 0.389 795s
+[ai-gfc] it 5100 (keep) acc 0.180 scale 0.290 lp -1292.66 share 0.7521 logS 0.619 logW 0.389 821s
+[ai-gfc] it 5200 (keep) acc 0.330 scale 0.290 lp -1281.43 share 0.7434 logS 0.667 logW 0.391 853s
+[ai-gfc] it 5300 (keep) acc 0.460 scale 0.290 lp -1294.38 share 0.7497 logS 0.633 logW 0.361 876s
+[ai-gfc] it 5400 (keep) acc 0.240 scale 0.290 lp -1290.32 share 0.7839 logS 0.417 logW 0.353 896s
+[ai-gfc] it 5500 (keep) acc 0.200 scale 0.290 lp -1286.45 share 0.7786 logS 0.454 logW 0.324 920s
+[ai-gfc] it 5600 (keep) acc 0.230 scale 0.290 lp -1282.54 share 0.7740 logS 0.485 logW 0.337 945s
+[ai-gfc] it 5700 (keep) acc 0.150 scale 0.290 lp -1286.32 share 0.7500 logS 0.631 logW 0.393 975s
+[ai-gfc] it 5800 (keep) acc 0.290 scale 0.290 lp -1287.22 share 0.7764 logS 0.469 logW 0.365 1012s
+[ai-gfc] it 5900 (keep) acc 0.180 scale 0.290 lp -1287.61 share 0.7462 logS 0.652 logW 0.408 1034s
+[ai-gfc] it 6000 (keep) acc 0.150 scale 0.290 lp -1289.17 share 0.7617 logS 0.563 logW 0.375 1052s
+[ai-gfc] it 6100 (keep) acc 0.200 scale 0.290 lp -1292.13 share 0.8175 logS 0.155 logW 0.331 1076s
+[ai-gfc] it 6200 (keep) acc 0.170 scale 0.290 lp -1294.86 share 0.8194 logS 0.138 logW 0.395 1098s
+[ai-gfc] it 6300 (keep) acc 0.170 scale 0.290 lp -1287.07 share 0.7832 logS 0.422 logW 0.348 1116s
+[ai-gfc] it 6400 (keep) acc 0.230 scale 0.290 lp -1291.57 share 0.7966 logS 0.323 logW 0.371 1124s
+[ai-gfc] it 6500 (keep) acc 0.290 scale 0.290 lp -1285.66 share 0.7600 logS 0.573 logW 0.419 1144s
+[ai-gfc] it 6600 (keep) acc 0.230 scale 0.290 lp -1289.28 share 0.7451 logS 0.658 logW 0.388 1168s
+[ai-gfc] it 6700 (keep) acc 0.280 scale 0.290 lp -1296.42 share 0.7967 logS 0.323 logW 0.437 1206s
+[ai-gfc] it 6800 (keep) acc 0.230 scale 0.290 lp -1290.84 share 0.7984 logS 0.310 logW 0.379 1255s
+[ai-gfc] it 6900 (keep) acc 0.290 scale 0.290 lp -1285.29 share 0.7684 logS 0.521 logW 0.383 1316s
+[ai-gfc] it 7000 (keep) acc 0.320 scale 0.290 lp -1281.88 share 0.7417 logS 0.676 logW 0.359 1341s
+[ai-gfc] it 7100 (keep) acc 0.310 scale 0.290 lp -1284.70 share 0.7742 logS 0.483 logW 0.357 1365s
+[ai-gfc] it 7200 (keep) acc 0.280 scale 0.290 lp -1287.96 share 0.7578 logS 0.587 logW 0.357 1430s
+[ai-gfc] it 7300 (keep) acc 0.200 scale 0.290 lp -1290.63 share 0.7768 logS 0.466 logW 0.352 1481s
+[ai-gfc] it 7400 (keep) acc 0.190 scale 0.290 lp -1285.39 share 0.7562 logS 0.596 logW 0.407 1505s
+[ai-gfc] it 7500 (keep) acc 0.330 scale 0.290 lp -1287.89 share 0.7786 logS 0.454 logW 0.407 1565s
+[ai-gfc] it 7600 (keep) acc 0.240 scale 0.290 lp -1283.30 share 0.7387 logS 0.691 logW 0.423 1666s
+[ai-gfc] it 7700 (keep) acc 0.270 scale 0.290 lp -1287.28 share 0.7157 logS 0.795 logW 0.444 1735s
+[ai-gfc] it 7800 (keep) acc 0.150 scale 0.290 lp -1286.35 share 0.7326 logS 0.721 logW 0.414 1814s
+[ai-gfc] it 7900 (keep) acc 0.220 scale 0.290 lp -1287.87 share 0.7510 logS 0.625 logW 0.350 1861s
+[ai-gfc] it 8000 (keep) acc 0.170 scale 0.290 lp -1290.58 share 0.7798 logS 0.446 logW 0.324 1938s
+[ai-gfc] it 8100 (keep) acc 0.180 scale 0.290 lp -1287.97 share 0.7811 logS 0.437 logW 0.300 1971s
+[ai-gfc] it 8200 (keep) acc 0.320 scale 0.290 lp -1284.12 share 0.7469 logS 0.648 logW 0.388 2009s
+[ai-gfc] it 8300 (keep) acc 0.320 scale 0.290 lp -1282.65 share 0.7257 logS 0.753 logW 0.433 2037s
+[ai-gfc] it 8400 (keep) acc 0.320 scale 0.290 lp -1284.05 share 0.7190 logS 0.782 logW 0.385 2059s
+[ai-gfc] it 8500 (keep) acc 0.260 scale 0.290 lp -1285.30 share 0.7734 logS 0.489 logW 0.308 2086s
+[ai-gfc] it 8600 (keep) acc 0.160 scale 0.290 lp -1292.63 share 0.7699 logS 0.512 logW 0.332 2110s
+[ai-gfc] it 8700 (keep) acc 0.160 scale 0.290 lp -1289.38 share 0.8138 logS 0.186 logW 0.379 2165s
+[ai-gfc] it 8800 (keep) acc 0.270 scale 0.290 lp -1283.21 share 0.7714 logS 0.502 logW 0.377 2239s
+[ai-gfc] it 8900 (keep) acc 0.310 scale 0.290 lp -1284.09 share 0.7354 logS 0.707 logW 0.353 2309s
+[ai-gfc] it 9000 (keep) acc 0.250 scale 0.290 lp -1284.74 share 0.7339 logS 0.714 logW 0.420 2376s
+[ai-gfc] it 9100 (keep) acc 0.280 scale 0.290 lp -1291.29 share 0.7114 logS 0.812 logW 0.405 2435s
+[ai-gfc] it 9200 (keep) acc 0.310 scale 0.290 lp -1282.37 share 0.7090 logS 0.821 logW 0.430 2458s
+[ai-gfc] it 9300 (keep) acc 0.270 scale 0.290 lp -1281.70 share 0.7566 logS 0.593 logW 0.352 2500s
+[ai-gfc] it 9400 (keep) acc 0.200 scale 0.290 lp -1281.99 share 0.7691 logS 0.517 logW 0.380 2543s
+[ai-gfc] it 9500 (keep) acc 0.250 scale 0.290 lp -1287.75 share 0.8237 logS 0.101 logW 0.294 2572s
+[ai-gfc] it 9600 (keep) acc 0.290 scale 0.290 lp -1289.24 share 0.8241 logS 0.097 logW 0.264 2591s
+[ai-gfc] it 9700 (keep) acc 0.270 scale 0.290 lp -1289.40 share 0.7770 logS 0.465 logW 0.318 2615s
+[ai-gfc] it 9800 (keep) acc 0.300 scale 0.290 lp -1285.30 share 0.7549 logS 0.603 logW 0.354 2653s
+[ai-gfc] it 9900 (keep) acc 0.300 scale 0.290 lp -1285.65 share 0.7873 logS 0.393 logW 0.333 2678s
+[ai-gfc] it 10000 (keep) acc 0.280 scale 0.290 lp -1283.60 share 0.7555 logS 0.600 logW 0.397 2726s
+[ai-gfc] it 10100 (keep) acc 0.260 scale 0.290 lp -1285.48 share 0.7499 logS 0.631 logW 0.368 2775s
+[ai-gfc] it 10200 (keep) acc 0.410 scale 0.290 lp -1284.03 share 0.7495 logS 0.634 logW 0.348 2808s
+[ai-gfc] it 10300 (keep) acc 0.280 scale 0.290 lp -1282.20 share 0.7679 logS 0.524 logW 0.311 2833s
+[ai-gfc] it 10400 (keep) acc 0.170 scale 0.290 lp -1286.39 share 0.7539 logS 0.609 logW 0.412 2890s
+[ai-gfc] it 10500 (keep) acc 0.330 scale 0.290 lp -1293.50 share 0.8022 logS 0.280 logW 0.348 2927s
+[ai-gfc] it 10600 (keep) acc 0.330 scale 0.290 lp -1284.82 share 0.7766 logS 0.467 logW 0.327 2954s
+[ai-gfc] it 10700 (keep) acc 0.210 scale 0.290 lp -1287.45 share 0.7937 logS 0.346 logW 0.399 2974s
+[ai-gfc] it 10800 (keep) acc 0.290 scale 0.290 lp -1286.06 share 0.7784 logS 0.455 logW 0.398 3019s
+[ai-gfc] it 10900 (keep) acc 0.220 scale 0.290 lp -1284.30 share 0.7303 logS 0.732 logW 0.416 3070s
+[ai-gfc] it 11000 (keep) acc 0.220 scale 0.290 lp -1283.10 share 0.7446 logS 0.660 logW 0.400 3108s
+[ai-gfc] it 11100 (keep) acc 0.240 scale 0.290 lp -1280.01 share 0.7913 logS 0.364 logW 0.260 3146s
+[ai-gfc] it 11200 (keep) acc 0.180 scale 0.290 lp -1283.94 share 0.7474 logS 0.645 logW 0.405 3173s
+[ai-gfc] it 11300 (keep) acc 0.210 scale 0.290 lp -1294.83 share 0.7161 logS 0.794 logW 0.371 3191s
+[ai-gfc] it 11400 (keep) acc 0.230 scale 0.290 lp -1287.21 share 0.7534 logS 0.612 logW 0.375 3216s
+[ai-gfc] it 11500 (keep) acc 0.180 scale 0.290 lp -1286.45 share 0.7665 logS 0.533 logW 0.380 3236s
+[ai-gfc] it 11600 (keep) acc 0.180 scale 0.290 lp -1282.10 share 0.7429 logS 0.669 logW 0.408 3275s
+[ai-gfc] it 11700 (keep) acc 0.270 scale 0.290 lp -1282.92 share 0.7883 logS 0.386 logW 0.331 3339s
+[ai-gfc] it 11800 (keep) acc 0.160 scale 0.290 lp -1289.89 share 0.7453 logS 0.657 logW 0.392 3372s
+[ai-gfc] it 11900 (keep) acc 0.220 scale 0.290 lp -1284.56 share 0.7615 logS 0.564 logW 0.350 3398s
+[ai-gfc] it 12000 (keep) acc 0.130 scale 0.290 lp -1282.49 share 0.7322 logS 0.723 logW 0.394 3431s
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+[ai-gfc] done: kept 1000, acceptance 0.252, 3432s ==AI GFC DONE==
+==EXIT 0==

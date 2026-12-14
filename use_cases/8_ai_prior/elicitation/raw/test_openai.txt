@@ -1,0 +1,40 @@
+{
+  "narratives": [
+    {
+      "rank": 1,
+      "episode": "Volcker monetary tightening",
+      "shocks": ["monetary_policy"],
+      "observable": "federal_funds_rate",
+      "start": "1979Q4",
+      "end": "1979Q4",
+      "form": "sign",
+      "value": 1,
+      "range68": null,
+      "rationale": "The Fed's October 1979 decision to restrain reserve growth and accept higher short-term rates supports a positive, contractionary monetary policy shock. [FOMC announcement](https://fraser.stlouisfed.org/files/docs/historical/frsbog/pr/frsbog_pr_19791123_01.pdf)"
+    },
+    {
+      "rank": 2,
+      "episode": "Post-Lehman credit crunch",
+      "shocks": ["risk_premium"],
+      "observable": "investment_growth",
+      "start": "2008Q4",
+      "end": "2008Q4",
+      "form": "sign",
+      "value": 1,
+      "range68": null,
+      "rationale": "The panic after Lehman's failure raised the cost of private financing and curtailed credit availability, supporting a positive risk premium shock that depressed investment. [Federal Reserve crisis account](https://www.federalreserve.gov/newsevents/speech/bernanke20090821a.htm)"
+    },
+    {
+      "rank": 3,
+      "episode": "First OPEC oil shock",
+      "shocks": ["price_markup"],
+      "observable": "inflation",
+      "start": "1973Q4",
+      "end": "1974Q1",
+      "form": "sign",
+      "value": 1,
+      "range68": null,
+      "rationale": "The embargo and production cuts drove oil prices sharply higher in late 1973 and again in January 1974, supporting a positive price markup shock as a proxy for the resulting inflationary cost pressure. [Chicago Fed oil crisis history](https://www.chicagofed.org/publications/chicago-fed-letter/1994/october-86)"
+    }
+  ]
+}

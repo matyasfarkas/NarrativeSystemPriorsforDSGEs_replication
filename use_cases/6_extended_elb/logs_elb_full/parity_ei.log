@@ -1,0 +1,38 @@
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+Remove redundant variables in non-stochastic steady state problem:	0.736 seconds
+Set up non-stochastic steady state problem:				7.252 seconds
+Find non-stochastic steady state:					1.702 seconds
+Take symbolic derivatives up to first order:				2.858 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.344 seconds
+Set up non-stochastic steady state problem:				0.468 seconds
+Find non-stochastic steady state:					0.645 seconds
+Take symbolic derivatives up to first order:				0.138 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[ef-parity ei] row 1 stored lp -1213.754709 new lp -1213.754709 diff 0.00e+00 | ll -1138.967 nsp -0.889 irf -31.318 nexp 0
+[ef-parity ei] row 2500 stored lp -1205.492186 new lp -1205.492186 diff 0.00e+00 | ll -1140.711 nsp -3.270 irf -19.861 nexp 1
+[ef-parity ei] row 5000 stored lp -1205.405681 new lp -1205.405681 diff 0.00e+00 | ll -1147.735 nsp -0.398 irf -25.872 nexp 0
+[ef-parity ei] row 7500 stored lp -1198.123826 new lp -1198.123826 diff 0.00e+00 | ll -1150.166 nsp -6.470 irf -21.252 nexp 2
+[ef-parity ei] row 10000 stored lp -1196.107616 new lp -1196.107616 diff 0.00e+00 | ll -1147.969 nsp -0.912 irf -20.901 nexp 0
+==EF PARITY DONE==

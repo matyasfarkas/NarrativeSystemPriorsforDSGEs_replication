@@ -1,0 +1,103 @@
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+[fullpost-sd] 16000 draws from 4 chains, mean cprobp 0.7412
+Starting Dynare (version 6.3).
+Calling Dynare with arguments: -DNOBS=236 noclearall nolog
+Starting preprocessing of the model file ...
+WARNING: in the 'steady_state_model' block, variable 'ewma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'epinfma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcapf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'cf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'invef' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'yf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'labf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'wf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rrf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'mc' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcap' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'k' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'c' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'inve' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'y' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'lab' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'w' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'r' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'a' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'b' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'g' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'qs' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'ms' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'spinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'sw' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kpf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kp' is not assigned a value
+Found 40 equation(s).
+Evaluating expressions...
+Computing static model derivatives (order 1).
+Normalizing the static model...
+Finding the optimal block decomposition of the static model...
+11 block(s) found:
+  9 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 13 feedback variable(s).
+Computing dynamic model derivatives (order 2).
+Normalizing the dynamic model...
+Finding the optimal block decomposition of the dynamic model...
+4 block(s) found:
+  2 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 12 feedback variable(s).
+Preprocessing completed.
+Preprocessing time: 0h00m00s.
+
+[Warning: Some of the parameters have no value (ccs, cinvs, crdpi) when using
+initial_estimation_checks. If these parameters are not initialized in a
+steadystate file or a steady_state_model-block, Dynare may not be able to solve
+the model. Note that simul, perfect_foresight_setup, and
+perfect_foresight_solver do not automatically call the steady state file.] 
+Initial value of the log posterior (or likelihood): -3991.2042
+Total computing time : 0h00m02s
+Note: 33 warning(s) encountered in the preprocessor
+Note: warning(s) encountered in MATLAB/Octave code
+[predlik] sd: 16000 parameter vector(s)
+[predlik] sd draw 500/16000 (112s)
+[predlik] sd draw 1000/16000 (142s)
+[predlik] sd draw 1500/16000 (165s)
+[predlik] sd draw 2000/16000 (188s)
+[predlik] sd draw 2500/16000 (210s)
+[predlik] sd draw 3000/16000 (232s)
+[predlik] sd draw 3500/16000 (253s)
+[predlik] sd draw 4000/16000 (276s)
+[predlik] sd draw 4500/16000 (298s)
+[predlik] sd draw 5000/16000 (319s)
+[predlik] sd draw 5500/16000 (340s)
+[predlik] sd draw 6000/16000 (364s)
+[predlik] sd draw 6500/16000 (393s)
+[predlik] sd draw 7000/16000 (421s)
+[predlik] sd draw 7500/16000 (457s)
+[predlik] sd draw 8000/16000 (479s)
+[predlik] sd draw 8500/16000 (502s)
+[predlik] sd draw 9000/16000 (523s)
+[predlik] sd draw 9500/16000 (546s)
+[predlik] sd draw 10000/16000 (675s)
+[predlik] sd draw 10500/16000 (1287s)
+[predlik] sd draw 11000/16000 (1683s)
+[predlik] sd draw 11500/16000 (1824s)
+[predlik] sd draw 12000/16000 (1856s)
+[predlik] sd draw 12500/16000 (1888s)
+[predlik] sd draw 13000/16000 (1925s)
+[predlik] sd draw 13500/16000 (1956s)
+[predlik] sd draw 14000/16000 (1988s)
+[predlik] sd draw 14500/16000 (2019s)
+[predlik] sd draw 15000/16000 (2054s)
+[predlik] sd draw 15500/16000 (2087s)
+[predlik] sd draw 16000/16000 (2117s)
+[predlik] sd: 16000 usable, 0 failed (2117s)
+==PREDLIK DONE== sw236full66sdpt
+==PREDLIK SD DONE==

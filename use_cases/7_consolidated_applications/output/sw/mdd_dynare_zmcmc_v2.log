@@ -1,0 +1,19 @@
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+[zmcmc] it 10000 (246s) log k 41.51 scale 0.031
+[zmcmc] it 20000 (504s) log k 43.22 scale 0.057
+[zmcmc] it 30000 (666s) log k 55.22 scale 0.075
+[zmcmc] it 40000 (813s) log k 51.10 scale 0.055
+[zmcmc] it 50000 (967s) log k 57.53 scale 0.044
+[zmcmc] it 60000 (1108s) log k 62.29 scale 0.044
+[zmcmc] it 70000 (1278s) log k 60.07 scale 0.044
+[zmcmc] it 80000 (1448s) log k 52.59 scale 0.044
+[zmcmc] it 90000 (1609s) log k 64.62 scale 0.044
+[zmcmc] it 100000 (1702s) log k 59.60 scale 0.044
+[zmcmc] it 110000 (1715s) log k 69.73 scale 0.044
+[zmcmc] it 120000 (1728s) log k 63.06 scale 0.044
+[zmcmc] it 130000 (1743s) log k 58.34 scale 0.044
+[zmcmc] it 140000 (1756s) log k 62.90 scale 0.044
+[zmcmc] it 150000 (1769s) log k 55.46 scale 0.044
+[zmcmc] acceptance after burn-in 0.217; log Z at p=0.5: 3.022 | range over p=0.1..0.9: 2.502 to 3.383
+==ZMCMC DONE==

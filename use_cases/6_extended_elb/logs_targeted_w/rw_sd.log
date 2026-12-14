@@ -1,0 +1,55 @@
+Remove redundant variables in non-stochastic steady state problem:	0.794 seconds
+Set up non-stochastic steady state problem:				7.667 seconds
+Find non-stochastic steady state:					1.914 seconds
+Take symbolic derivatives up to first order:				2.978 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.361 seconds
+Set up non-stochastic steady state problem:				0.351 seconds
+Find non-stochastic steady state:					0.682 seconds
+Take symbolic derivatives up to first order:				0.135 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[rw] sd: logW_pairs 0.199713544736, logW_pairs_stream 0.199713544736, diff 1.6e-13
+[rw] sd 1000 of 16000, 55s
+[rw] sd 2000 of 16000, 102s
+[rw] sd 3000 of 16000, 148s
+[rw] sd 4000 of 16000, 194s
+[rw] sd 5000 of 16000, 239s
+[rw] sd 6000 of 16000, 284s
+[rw] sd 7000 of 16000, 329s
+[rw] sd 8000 of 16000, 374s
+[rw] sd 9000 of 16000, 421s
+[rw] sd 10000 of 16000, 467s
+[rw] sd 11000 of 16000, 513s
+[rw] sd 12000 of 16000, 558s
+[rw] sd 13000 of 16000, 603s
+[rw] sd 14000 of 16000, 648s
+[rw] sd 15000 of 16000, 697s
+[rw] sd 16000 of 16000, 741s
+┌ Info: CondaPkg: Waiting for lock to be freed. You may delete this file if no other process is resolving.
+└   lock_file = "<NSP_ROOT>/use_cases/6_extended_elb/julia_hmc/ELBNSPHMC/.CondaPkg/lock"
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+[rw] sd red1000: d = logW_prod - logW_red mean -0.0195 sd 0.0958 (within chain 0.0958) | ESS/N 0.991 | max |mean shift| 0.014 sd (crhopinf) | share mean 0.5145 -> 0.5145, 90% [0.4513, 0.5845] -> [0.4512, 0.5842] | failed 0
+[rw] sd red4000: d = logW_prod - logW_red mean -0.0037 sd 0.0955 (within chain 0.0955) | ESS/N 0.991 | max |mean shift| 0.014 sd (crhopinf) | share mean 0.5145 -> 0.5144, 90% [0.4513, 0.5845] -> [0.4512, 0.5841] | failed 0
+==TW REWEIGHT DONE==
+==EXIT 0==

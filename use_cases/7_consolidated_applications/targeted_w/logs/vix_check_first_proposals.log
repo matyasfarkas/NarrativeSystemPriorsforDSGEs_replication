@@ -1,0 +1,231 @@
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+Starting Dynare (version 6.3).
+Calling Dynare with arguments: -DMC=0 noclearall nolog
+Starting preprocessing of the model file ...
+WARNING: in the 'steady_state_model' block, variable 'ewma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'epinfma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcapf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'cf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'invef' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'yf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'labf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'wf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rrf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'mc' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcap' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'k' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'c' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'inve' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'y' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'lab' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'w' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'r' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'a' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'b' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'g' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'qs' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'ms' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'spinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'sw' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kpf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kp' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'emobs' is not assigned a value
+Found 41 equation(s).
+Evaluating expressions...
+Computing static model derivatives (order 1).
+Normalizing the static model...
+Finding the optimal block decomposition of the static model...
+11 block(s) found:
+  9 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 13 feedback variable(s).
+Computing dynamic model derivatives (order 2).
+Normalizing the dynamic model...
+Finding the optimal block decomposition of the dynamic model...
+4 block(s) found:
+  2 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 12 feedback variable(s).
+Preprocessing completed.
+Preprocessing time: 0h00m00s.
+
+You did not declare endogenous variables after the estimation/calib_smoother command.
+
+[Warning: Your prior allows for negative standard deviations for measurement
+error. Due to working with variances, Dynare will be able to continue, but it
+is recommended to change your prior.] 
+[> In check_prior_stderr_corr (line 42)
+In initial_estimation_checks (line 169)
+In dynare_estimation_1 (line 165)
+In dynare_estimation (line 105)
+In Smets_Wouters_2007_45_vix_ext66.driver (line 1216)
+In dynare (line 308)
+In targeted_w_vix (line 25)] 
+[Warning: Some of the parameters have no value (ccs, cinvs, crdpi) when using
+initial_estimation_checks. If these parameters are not initialized in a
+steadystate file or a steady_state_model-block, Dynare may not be able to solve
+the model. Note that simul, perfect_foresight_setup, and
+perfect_foresight_solver do not automatically call the steady state file.] 
+[VIX DEBUG] call=1, sigma_em=0.218896, sigma_epinf=0.132998, rho_r=0.756350
+
+
+Initial value of the log posterior (or likelihood): -1449.7164
+
+RESULTS FROM POSTERIOR ESTIMATION
+parameters
+           prior mean     mode    s.d.  prior pstdev
+
+crhoa          0.5000   0.9954  0.0026   beta 0.2000 
+crhob          0.5000   0.8142  0.0416   beta 0.2000 
+crhog          0.5000   0.9644  0.0119   beta 0.2000 
+crhoqs         0.5000   0.7563  0.0617   beta 0.2000 
+crhoms         0.5000   0.1872  0.0609   beta 0.2000 
+crhopinf       0.5000   0.9309  0.0515   beta 0.2000 
+crhow          0.5000   0.9834  0.0092   beta 0.2000 
+cmap           0.5000   0.8394  0.0766   beta 0.2000 
+cmaw           0.5000   0.9671  0.0109   beta 0.2000 
+csadjcost      4.0000   5.6762  1.0532   norm 1.5000 
+csigma         1.5000   1.3265  0.1692   norm 0.3750 
+chabb          0.7000   0.5985  0.0586   beta 0.1000 
+cprobw         0.5000   0.8050  0.0423   beta 0.1000 
+csigl          2.0000   1.4099  0.5430   norm 0.7500 
+cprobp         0.5000   0.7756  0.0598   beta 0.1000 
+cindw          0.5000   0.5666  0.1415   beta 0.1500 
+cindp          0.5000   0.3271  0.1051   beta 0.1500 
+czcap          0.5000   0.8237  0.0718   beta 0.1500 
+cfc            1.2500   1.4919  0.0719   norm 0.1250 
+crpi           1.5000   2.0221  0.1708   norm 0.2500 
+crr            0.7500   0.8622  0.0197   beta 0.1000 
+cry            0.1250   0.0998  0.0267   norm 0.0500 
+crdy           0.1250   0.2101  0.0240   norm 0.0500 
+constepinf     0.6250   0.7326  0.1057   gamm 0.1000 
+constebeta     0.2500   0.1379  0.0553   gamm 0.1000 
+constelab      0.0000   0.3249  1.4000   norm 2.0000 
+ctrend         0.4000   0.2883  0.0392   norm 0.1000 
+cgy            0.5000   0.4983  0.0646   norm 0.2500 
+calfa          0.3000   0.1970  0.0168   norm 0.0500 
+
+standard deviation of shocks
+           prior mean     mode    s.d.  prior pstdev
+
+ea             0.1000   0.4761  0.0258   invg 2.0000 
+eb             0.1000   0.1071  0.0126   invg 2.0000 
+eg             0.1000   0.4445  0.0216   invg 2.0000 
+eqs            0.1000   0.3344  0.0350   invg 2.0000 
+em             0.1000   0.2189  0.0118   invg 2.0000 
+epinf          0.1000   0.1330  0.0122   invg 2.0000 
+ew             0.1000   0.3644  0.0211   invg 2.0000 
+
+standard deviation of measurement errors
+           prior mean     mode    s.d.  prior pstdev
+
+emobs          0.0000   0.9768  0.0579   norm 1.0000 
+
+[VIX DEBUG] call=2, sigma_em=0.218896, sigma_epinf=0.132998, rho_r=0.756350
+
+
+
+Log data density [Laplace approximation] is -1540.242312.
+
+Total computing time : 0h00m13s
+Note: 34 warning(s) encountered in the preprocessor
+Note: warning(s) encountered in MATLAB/Octave code
+
+
+[tw-vix] 1 (1/30) emdiff 6.5e-16 simdiff 1.4e-15 | logS -234.0738 | logW prod -241.9575 rep -241.9575 (rep-prod -5.3e-14) | plain 1k -231.688 | IS -215.6299 (se 0.0318, ESS 981) IS2 -216.0468 (se 0.2409) withME -215.6314 | logK mean/sd targeted -272.98/12.18 prod sims -273.19/12.53 | 0.4s 0.6s
+
+
+[tw-vix] 104 (2/30) emdiff 1.1e-15 simdiff NaN | logS -239.1178 | logW prod -241.9826 rep -241.9826 (rep-prod -5.7e-14) | plain 1k -232.289 | IS -215.6153 (se 0.0310, ESS 1030) IS2 -216.0119 (se 0.2500) withME -215.6170 | logK mean/sd targeted -272.99/12.18 prod sims -273.19/12.53 | 0.3s 0.4s
+
+
+[tw-vix] 208 (3/30) emdiff 6.7e-16 simdiff NaN | logS -239.6162 | logW prod -241.9759 rep -241.9759 (rep-prod -1.8e-15) | plain 1k -231.592 | IS -215.6268 (se 0.0321, ESS 962) IS2 -216.0496 (se 0.2389) withME -215.6284 | logK mean/sd targeted -272.98/12.18 prod sims -273.19/12.53 | 0.3s 0.4s
+
+
+[tw-vix] 311 (4/30) emdiff 4.4e-16 simdiff NaN | logS -236.7563 | logW prod -241.9775 rep -241.9775 (rep-prod 5.5e-14) | plain 1k -231.729 | IS -215.6293 (se 0.0316, ESS 989) IS2 -216.0440 (se 0.2404) withME -215.6307 | logK mean/sd targeted -272.97/12.18 prod sims -273.18/12.53 | 0.3s 0.4s
+
+
+[tw-vix] 415 (5/30) emdiff 5.3e-16 simdiff NaN | logS -233.1696 | logW prod -241.9978 rep -241.9978 (rep-prod -5.3e-15) | plain 1k -231.945 | IS -215.6214 (se 0.0313, ESS 1012) IS2 -216.0281 (se 0.2445) withME -215.6230 | logK mean/sd targeted -272.98/12.18 prod sims -273.19/12.53 | 0.3s 0.4s
+
+
+[tw-vix] 518 (6/30) emdiff 5.3e-16 simdiff NaN | logS -236.1338 | logW prod -241.9595 rep -241.9595 (rep-prod 3.6e-15) | plain 1k -231.732 | IS -215.6323 (se 0.0316, ESS 992) IS2 -216.0455 (se 0.2412) withME -215.6336 | logK mean/sd targeted -272.97/12.18 prod sims -273.18/12.53 | 0.2s 0.4s
+
+
+[tw-vix] 621 (7/30) emdiff 6.1e-16 simdiff NaN | logS -237.5902 | logW prod -241.9692 rep -241.9692 (rep-prod -3.6e-15) | plain 1k -231.491 | IS -215.6399 (se 0.0323, ESS 947) IS2 -216.0665 (se 0.2370) withME -215.6416 | logK mean/sd targeted -272.96/12.18 prod sims -273.18/12.53 | 0.2s 0.4s
+
+
+[tw-vix] 725 (8/30) emdiff 6.7e-16 simdiff NaN | logS -235.8835 | logW prod -241.9473 rep -241.9473 (rep-prod -4.4e-15) | plain 1k -231.240 | IS -215.6596 (se 0.0340, ESS 860) IS2 -216.1070 (se 0.2340) withME -215.6608 | logK mean/sd targeted -272.96/12.18 prod sims -273.18/12.53 | 0.2s 0.4s
+
+
+[tw-vix] 828 (9/30) emdiff 6.7e-16 simdiff NaN | logS -238.6519 | logW prod -241.9578 rep -241.9578 (rep-prod 8.6e-14) | plain 1k -231.439 | IS -215.6515 (se 0.0326, ESS 930) IS2 -216.0822 (se 0.2351) withME -215.6527 | logK mean/sd targeted -272.96/12.18 prod sims -273.18/12.53 | 0.2s 0.4s
+
+
+[tw-vix] 932 (10/30) emdiff 3.9e-16 simdiff NaN | logS -231.6461 | logW prod -241.9556 rep -241.9556 (rep-prod -3.6e-15) | plain 1k -231.753 | IS -215.6320 (se 0.0316, ESS 993) IS2 -216.0451 (se 0.2416) withME -215.6334 | logK mean/sd targeted -272.97/12.18 prod sims -273.18/12.53 | 0.2s 0.3s
+
+
+[tw-vix] 1035 (11/30) emdiff 6.4e-16 simdiff NaN | logS -238.5911 | logW prod -241.9806 rep -241.9806 (rep-prod 3.6e-15) | plain 1k -231.367 | IS -215.6547 (se 0.0330, ESS 910) IS2 -216.0901 (se 0.2343) withME -215.6560 | logK mean/sd targeted -272.96/12.18 prod sims -273.18/12.53 | 0.2s 0.3s
+
+
+[tw-vix] 1139 (12/30) emdiff 5.6e-16 simdiff NaN | logS -231.4239 | logW prod -241.9755 rep -241.9755 (rep-prod -1.6e-14) | plain 1k -232.273 | IS -215.6283 (se 0.0309, ESS 1034) IS2 -216.0245 (se 0.2484) withME -215.6293 | logK mean/sd targeted -272.97/12.17 prod sims -273.18/12.53 | 0.2s 0.3s
+
+
+[tw-vix] 1242 (13/30) emdiff 5.2e-16 simdiff NaN | logS -239.4889 | logW prod -241.9705 rep -241.9705 (rep-prod -3.0e-14) | plain 1k -231.334 | IS -215.6543 (se 0.0332, ESS 897) IS2 -216.0930 (se 0.2339) withME -215.6555 | logK mean/sd targeted -272.96/12.18 prod sims -273.18/12.53 | 0.2s 0.4s
+
+
+[tw-vix] 1345 (14/30) emdiff 8.9e-16 simdiff NaN | logS -236.8028 | logW prod -241.9913 rep -241.9913 (rep-prod -8.2e-14) | plain 1k -232.045 | IS -215.6253 (se 0.0311, ESS 1022) IS2 -216.0283 (se 0.2451) withME -215.6267 | logK mean/sd targeted -272.97/12.17 prod sims -273.18/12.53 | 0.2s 0.3s
+
+
+[tw-vix] 1449 (15/30) emdiff 8.9e-16 simdiff NaN | logS -240.0164 | logW prod -241.9522 rep -241.9522 (rep-prod -1.6e-15) | plain 1k -231.599 | IS -215.6311 (se 0.0320, ESS 967) IS2 -216.0520 (se 0.2397) withME -215.6324 | logK mean/sd targeted -272.97/12.18 prod sims -273.19/12.53 | 0.3s 0.3s
+
+
+[tw-vix] 1552 (16/30) emdiff 4.4e-16 simdiff NaN | logS -233.9878 | logW prod -241.9343 rep -241.9343 (rep-prod 3.2e-14) | plain 1k -231.781 | IS -215.6303 (se 0.0315, ESS 997) IS2 -216.0422 (se 0.2415) withME -215.6319 | logK mean/sd targeted -272.97/12.18 prod sims -273.18/12.53 | 0.2s 0.3s
+
+
+[tw-vix] 1656 (17/30) emdiff 1.2e-15 simdiff NaN | logS -237.6916 | logW prod -241.9844 rep -241.9844 (rep-prod 1.8e-15) | plain 1k -231.620 | IS -215.6241 (se 0.0320, ESS 967) IS2 -216.0456 (se 0.2397) withME -215.6263 | logK mean/sd targeted -272.98/12.18 prod sims -273.19/12.53 | 0.2s 0.3s
+
+
+[tw-vix] 1759 (18/30) emdiff 8.8e-16 simdiff NaN | logS -244.0371 | logW prod -241.9719 rep -241.9719 (rep-prod 2.4e-14) | plain 1k -231.673 | IS -215.6330 (se 0.0317, ESS 983) IS2 -216.0499 (se 0.2388) withME -215.6344 | logK mean/sd targeted -272.96/12.18 prod sims -273.18/12.53 | 0.2s 0.3s
+
+
+[tw-vix] 1862 (19/30) emdiff 6.7e-16 simdiff NaN | logS -235.6517 | logW prod -241.9296 rep -241.9296 (rep-prod 3.2e-14) | plain 1k -231.470 | IS -215.6452 (se 0.0326, ESS 932) IS2 -216.0757 (se 0.2363) withME -215.6467 | logK mean/sd targeted -272.97/12.18 prod sims -273.18/12.53 | 0.2s 0.3s
+
+
+[tw-vix] 1966 (20/30) emdiff 1.3e-15 simdiff NaN | logS -237.8580 | logW prod -241.9681 rep -241.9681 (rep-prod -5.8e-14) | plain 1k -231.162 | IS -215.6684 (se 0.0348, ESS 818) IS2 -216.1253 (se 0.2326) withME -215.6700 | logK mean/sd targeted -272.96/12.18 prod sims -273.18/12.53 | 0.2s 0.3s
+
+
+[tw-vix] 2069 (21/30) emdiff 7.9e-16 simdiff NaN | logS -235.6951 | logW prod -241.9564 rep -241.9564 (rep-prod -2.7e-14) | plain 1k -231.522 | IS -215.6360 (se 0.0324, ESS 946) IS2 -216.0627 (se 0.2382) withME -215.6377 | logK mean/sd targeted -272.98/12.18 prod sims -273.19/12.53 | 0.2s 0.4s
+
+
+[tw-vix] 2173 (22/30) emdiff 8.9e-16 simdiff NaN | logS -232.0726 | logW prod -241.9793 rep -241.9793 (rep-prod -2.5e-14) | plain 1k -231.681 | IS -215.6277 (se 0.0318, ESS 979) IS2 -216.0450 (se 0.2413) withME -215.6293 | logK mean/sd targeted -272.98/12.18 prod sims -273.19/12.53 | 0.3s 0.3s
+
+
+[tw-vix] 2276 (23/30) emdiff 7.7e-16 simdiff NaN | logS -233.8369 | logW prod -241.9723 rep -241.9723 (rep-prod -1.8e-15) | plain 1k -231.423 | IS -215.6389 (se 0.0328, ESS 924) IS2 -216.0718 (se 0.2369) withME -215.6404 | logK mean/sd targeted -272.98/12.18 prod sims -273.19/12.53 | 0.3s 0.3s
+
+
+[tw-vix] 2380 (24/30) emdiff 6.7e-16 simdiff NaN | logS -238.0185 | logW prod -241.9482 rep -241.9482 (rep-prod 2.4e-14) | plain 1k -231.393 | IS -215.6433 (se 0.0329, ESS 914) IS2 -216.0785 (se 0.2355) withME -215.6451 | logK mean/sd targeted -272.97/12.18 prod sims -273.18/12.53 | 0.3s 0.4s
+
+
+[tw-vix] 2483 (25/30) emdiff 6.5e-16 simdiff NaN | logS -234.0043 | logW prod -241.9561 rep -241.9561 (rep-prod 2.8e-14) | plain 1k -231.496 | IS -215.6365 (se 0.0324, ESS 941) IS2 -216.0645 (se 0.2378) withME -215.6379 | logK mean/sd targeted -272.97/12.18 prod sims -273.19/12.53 | 0.3s 0.4s
+
+
+[tw-vix] 2586 (26/30) emdiff 8.9e-16 simdiff NaN | logS -237.6094 | logW prod -241.9825 rep -241.9825 (rep-prod -6.0e-14) | plain 1k -231.514 | IS -215.6441 (se 0.0323, ESS 952) IS2 -216.0693 (se 0.2366) withME -215.6452 | logK mean/sd targeted -272.96/12.18 prod sims -273.18/12.53 | 0.3s 0.4s
+
+
+[tw-vix] 2690 (27/30) emdiff 8.9e-16 simdiff NaN | logS -241.0184 | logW prod -241.9687 rep -241.9687 (rep-prod 2.8e-14) | plain 1k -231.789 | IS -215.6250 (se 0.0315, ESS 996) IS2 -216.0379 (se 0.2413) withME -215.6271 | logK mean/sd targeted -272.97/12.18 prod sims -273.19/12.53 | 0.2s 0.4s
+
+
+[tw-vix] 2793 (28/30) emdiff 4.4e-16 simdiff NaN | logS -237.3760 | logW prod -241.9579 rep -241.9579 (rep-prod 4.4e-15) | plain 1k -231.296 | IS -215.6549 (se 0.0336, ESS 879) IS2 -216.0982 (se 0.2340) withME -215.6563 | logK mean/sd targeted -272.96/12.18 prod sims -273.18/12.53 | 0.2s 0.3s
+
+
+[tw-vix] 2897 (29/30) emdiff 1.6e-15 simdiff NaN | logS -246.6282 | logW prod -241.9849 rep -241.9849 (rep-prod -1.8e-15) | plain 1k -232.144 | IS -215.6196 (se 0.0310, ESS 1029) IS2 -216.0198 (se 0.2462) withME -215.6214 | logK mean/sd targeted -272.97/12.18 prod sims -273.18/12.53 | 0.2s 0.4s
+
+
+[tw-vix] 3000 (30/30) emdiff 4.9e-16 simdiff NaN | logS -237.6531 | logW prod -241.9451 rep -241.9451 (rep-prod 5.3e-14) | plain 1k -231.624 | IS -215.6237 (se 0.0320, ESS 969) IS2 -216.0446 (se 0.2402) withME -215.6263 | logK mean/sd targeted -272.98/12.18 prod sims -273.19/12.53 | 0.2s 0.3s
+==TW VIX DONE==
+==EXIT 0==

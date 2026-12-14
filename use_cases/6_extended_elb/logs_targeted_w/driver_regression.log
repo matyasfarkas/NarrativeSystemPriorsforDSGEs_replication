@@ -1,0 +1,25 @@
+# Driver regression, 2026-11-22: run_sd_rwmh_pt.jl / run_ai_rwmh_pt.jl as shipped against the copies from before the
+# reduced-W modes were added (not shipped), default mode (crn), same seed, run from a copy of the package.
+# OPENBLAS_NUM_THREADS=1 JULIA_NUM_THREADS=1 JULIA_LOAD_PATH=@:@stdlib, julia --project=julia_hmc/ELBNSPHMC --heap-size-hint=3G
+# sha256 of the scripts:
+#   506a5ae1ab13b0f6906de593fe121b3f0c3ef93ea64270cd4a3c4ba2ba40eaa9  run_sd_rwmh_pt.jl.orig (before)
+#   f350d78555896cd28443d4580803395db07b94d69385bdf79d62ae842091c6be  run_ai_rwmh_pt.jl.orig (before)
+#   e7c90d74f3390c426d1f8796d606e527d35d704fef0cbd305948382b536c5767  run_sd_rwmh_pt.jl (shipped)
+#   67d1220f299a9c882158579aaeb620ab3e7a357590dfa7568250dd6c2045531d  run_ai_rwmh_pt.jl (shipped)
+
+== run 1: seed 1, 20 adaptive + 20 kept iterations (SD_/AI_ M=50 ADAPT=20 KEEP=20 THIN=1 CHECK=10; S/D TAU=0.02)
+  [sd-pt] done: kept 20, acceptance 0.000, 3s ==SD PT DONE==
+  [sd-pt] done: kept 20, acceptance 0.000, 3s ==SD PT DONE==
+  [ai-gfc] done: kept 20, acceptance 0.100, 8s ==AI GFC DONE==
+  [ai-gfc] done: kept 20, acceptance 0.100, 8s ==AI GFC DONE==
+  before vs shipped, S/D draws: identical; S/D wcheck: identical; AI-G draws: identical
+
+== run 2: seed 2, 150 adaptive + 150 kept iterations (ADAPT=150 KEEP=150 THIN=1 CHECK=50)
+  [sd-pt] done: kept 150, acceptance 0.333, 25s ==SD PT DONE==
+  [sd-pt] done: kept 150, acceptance 0.333, 25s ==SD PT DONE==
+  [ai-gfc] done: kept 150, acceptance 0.233, 56s ==AI GFC DONE==
+  [ai-gfc] done: kept 150, acceptance 0.233, 55s ==AI GFC DONE==
+  before vs shipped, S/D draws: identical; S/D wcheck: identical; AI-G draws: identical
+  distinct states among the 150 kept draws: S/D 51, AI-G 36
+  sha256 d38ade12a0cc825280cf352e4701a051e3101f2039eefd2875588cc5cd04b94e  output_sd_pt_reg2N/draws_seed2.csv
+  sha256 a3f4ea4b3c2ca66784aa84e390ff66e125e0dedcbb1c047dbf71b95449c8ca05  output_ai_gfc_reg2N/draws_seed2.csv

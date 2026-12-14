@@ -1,0 +1,97 @@
+narrative,theta,scoring,version,logW,logS,logS_minus_logW,note
+sd,upd1,true,full,-1.27336,-57.70502,-56.43166,
+sd,upd1,true,winzero,-1.46193,-72.18452,-70.72259,
+sd,upd1,true,winsmooth,-1.27727,-54.44110,-53.16383,
+sd,upd1,plugin,full,-1.31317,-117.29506,-115.98189,MC 4000 simulated data sets
+sd,upd1,plugin,winzero,-1.37218,-117.29506,-115.92288,MC 4000 simulated data sets
+sd,upd1,plugin,winsmooth,-0.99106,-117.29506,-116.30400,MC 4000 simulated data sets
+sd,upd3,true,full,-0.02904,-0.14617,-0.11713,
+sd,upd3,true,winzero,-0.13215,-2.85739,-2.72524,
+sd,upd3,true,winsmooth,0.00510,-0.10294,-0.10804,
+sd,upd3,plugin,full,0.04339,-9.29160,-9.33499,MC 4000 simulated data sets
+sd,upd3,plugin,winzero,-0.03930,-9.29160,-9.25230,MC 4000 simulated data sets
+sd,upd3,plugin,winsmooth,0.11799,-9.29160,-9.40959,MC 4000 simulated data sets
+sd,own1,true,full,0.08587,1.48282,1.39695,
+sd,own1,true,winzero,0.02984,1.19998,1.17014,
+sd,own1,true,winsmooth,0.04106,1.48592,1.44487,
+sd,own1,plugin,full,0.17788,-0.46892,-0.64680,MC 4000 simulated data sets
+sd,own1,plugin,winzero,0.15295,-0.46892,-0.62187,MC 4000 simulated data sets
+sd,own1,plugin,winsmooth,0.08521,-0.46892,-0.55413,MC 4000 simulated data sets
+sd,own2,true,full,-0.03212,1.84693,1.87905,
+sd,own2,true,winzero,-0.17166,-0.45836,-0.28670,
+sd,own2,true,winsmooth,0.12252,1.84885,1.72633,
+sd,own2,plugin,full,0.15132,1.26521,1.11390,MC 4000 simulated data sets
+sd,own2,plugin,winzero,-0.08803,1.26521,1.35325,MC 4000 simulated data sets
+sd,own2,plugin,winsmooth,0.21671,1.26521,1.04850,MC 4000 simulated data sets
+aig,upd1,true,full,0.43623,0.67532,0.23909,
+aig,upd1,true,winzero,0.45011,0.20711,-0.24300,
+aig,upd1,true,winsmooth,0.42993,0.67369,0.24376,
+aig,upd1,plugin,full,0.44474,0.67530,0.23056,MC 4000 simulated data sets
+aig,upd1,plugin,winzero,0.45126,0.67530,0.22403,MC 4000 simulated data sets
+aig,upd1,plugin,winsmooth,0.40993,0.67530,0.26537,MC 4000 simulated data sets
+aig,upd3,true,full,0.32164,0.30968,-0.01196,
+aig,upd3,true,winzero,0.32047,-0.34211,-0.66258,
+aig,upd3,true,winsmooth,0.32419,0.31049,-0.01371,
+aig,upd3,plugin,full,0.31842,0.30970,-0.00871,MC 4000 simulated data sets
+aig,upd3,plugin,winzero,0.33490,0.30970,-0.02520,MC 4000 simulated data sets
+aig,upd3,plugin,winsmooth,0.31942,0.30970,-0.00972,MC 4000 simulated data sets
+aig,own1,true,full,0.38717,0.52060,0.13343,
+aig,own1,true,winzero,0.39118,0.14837,-0.24281,
+aig,own1,true,winsmooth,0.39172,0.52033,0.12861,
+aig,own1,plugin,full,0.38931,0.52060,0.13129,MC 4000 simulated data sets
+aig,own1,plugin,winzero,0.38769,0.52060,0.13291,MC 4000 simulated data sets
+aig,own1,plugin,winsmooth,0.39110,0.52060,0.12950,MC 4000 simulated data sets
+aig,own2,true,full,0.38507,0.30474,-0.08033,
+aig,own2,true,winzero,0.39163,-0.29338,-0.68501,
+aig,own2,true,winsmooth,0.38436,0.30797,-0.07639,
+aig,own2,plugin,full,0.37128,0.30471,-0.06657,MC 4000 simulated data sets
+aig,own2,plugin,winzero,0.39693,0.30471,-0.09222,MC 4000 simulated data sets
+aig,own2,plugin,winsmooth,0.36995,0.30471,-0.06525,MC 4000 simulated data sets
+aiv,upd1,true,full,-1.38629,0.00000,1.38629,W exact (independent window shocks)
+aiv,upd1,true,winzero,-1.38629,0.00000,1.38629,W exact (independent window shocks)
+aiv,upd1,true,winsmooth,-1.38629,0.00000,1.38629,W exact (independent window shocks)
+aiv,upd1,plugin,full,-1.38612,-0.00000,1.38612,GHK ESS 20000; Gaussian law from 4000 data sets
+aiv,upd1,plugin,winzero,-1.39547,-0.00000,1.39547,GHK ESS 20000; Gaussian law from 4000 data sets
+aiv,upd1,plugin,winsmooth,-1.32657,-0.00000,1.32657,GHK ESS 20000; Gaussian law from 4000 data sets
+aiv,upd2,true,full,-1.38629,0.00000,1.38629,W exact (independent window shocks)
+aiv,upd2,true,winzero,-1.38629,0.00000,1.38629,W exact (independent window shocks)
+aiv,upd2,true,winsmooth,-1.38629,0.00000,1.38629,W exact (independent window shocks)
+aiv,upd2,plugin,full,-1.36510,-0.00000,1.36510,GHK ESS 20000; Gaussian law from 4000 data sets
+aiv,upd2,plugin,winzero,-1.42395,-0.00000,1.42395,GHK ESS 19999; Gaussian law from 4000 data sets
+aiv,upd2,plugin,winsmooth,-1.36691,-0.00000,1.36691,GHK ESS 19999; Gaussian law from 4000 data sets
+aiv,upd3,true,full,-1.38629,0.00000,1.38629,W exact (independent window shocks)
+aiv,upd3,true,winzero,-1.38629,0.00000,1.38629,W exact (independent window shocks)
+aiv,upd3,true,winsmooth,-1.38629,0.00000,1.38629,W exact (independent window shocks)
+aiv,upd3,plugin,full,-1.41471,-0.00000,1.41471,GHK ESS 19994; Gaussian law from 4000 data sets
+aiv,upd3,plugin,winzero,-1.36359,-0.00000,1.36359,GHK ESS 19999; Gaussian law from 4000 data sets
+aiv,upd3,plugin,winsmooth,-1.35894,-0.00000,1.35894,GHK ESS 19997; Gaussian law from 4000 data sets
+aiv,upd4,true,full,-1.38629,0.00000,1.38629,W exact (independent window shocks)
+aiv,upd4,true,winzero,-1.38629,0.00000,1.38629,W exact (independent window shocks)
+aiv,upd4,true,winsmooth,-1.38629,0.00000,1.38629,W exact (independent window shocks)
+aiv,upd4,plugin,full,-1.36931,-0.00000,1.36931,GHK ESS 19997; Gaussian law from 4000 data sets
+aiv,upd4,plugin,winzero,-1.36084,-0.00000,1.36084,GHK ESS 20000; Gaussian law from 4000 data sets
+aiv,upd4,plugin,winsmooth,-1.35043,-0.00000,1.35043,GHK ESS 19999; Gaussian law from 4000 data sets
+elb,upd1,true,full,-19.40812,-691.55600,-672.14788,W exact (independent window shocks)
+elb,upd1,true,winzero,-19.40812,-691.55600,-672.14788,W exact (independent window shocks)
+elb,upd1,true,winsmooth,-19.40812,-691.55600,-672.14788,W exact (independent window shocks)
+elb,upd1,plugin,full,-19.45529,-890.52640,-871.07112,GHK ESS 19721; Gaussian law from 4000 data sets
+elb,upd1,plugin,winzero,-19.93150,-890.52640,-870.59490,GHK ESS 19490; Gaussian law from 4000 data sets
+elb,upd1,plugin,winsmooth,-19.29424,-890.52640,-871.23216,GHK ESS 19079; Gaussian law from 4000 data sets
+elb,upd3,true,full,-19.40812,-369.55688,-350.14876,W exact (independent window shocks)
+elb,upd3,true,winzero,-19.40812,-369.55688,-350.14876,W exact (independent window shocks)
+elb,upd3,true,winsmooth,-19.40812,-369.55688,-350.14876,W exact (independent window shocks)
+elb,upd3,plugin,full,-19.47662,-466.50987,-447.03325,GHK ESS 19703; Gaussian law from 4000 data sets
+elb,upd3,plugin,winzero,-19.90417,-466.50987,-446.60571,GHK ESS 19599; Gaussian law from 4000 data sets
+elb,upd3,plugin,winsmooth,-19.38491,-466.50987,-447.12497,GHK ESS 19754; Gaussian law from 4000 data sets
+elb,own1,true,full,-19.40812,-1.47743,17.93069,W exact (independent window shocks)
+elb,own1,true,winzero,-19.40812,-1.47743,17.93069,W exact (independent window shocks)
+elb,own1,true,winsmooth,-19.40812,-1.47743,17.93069,W exact (independent window shocks)
+elb,own1,plugin,full,-19.74375,-1.87815,17.86560,GHK ESS 19676; Gaussian law from 4000 data sets
+elb,own1,plugin,winzero,-20.35331,-1.87815,18.47515,GHK ESS 19001; Gaussian law from 4000 data sets
+elb,own1,plugin,winsmooth,-19.28494,-1.87815,17.40679,GHK ESS 19608; Gaussian law from 4000 data sets
+elb,own2,true,full,-19.40812,-2.19583,17.21229,W exact (independent window shocks)
+elb,own2,true,winzero,-19.40812,-2.19583,17.21229,W exact (independent window shocks)
+elb,own2,true,winsmooth,-19.40812,-2.19583,17.21229,W exact (independent window shocks)
+elb,own2,plugin,full,-19.63023,-3.10560,16.52462,GHK ESS 19218; Gaussian law from 4000 data sets
+elb,own2,plugin,winzero,-20.34346,-3.10560,17.23786,GHK ESS 19112; Gaussian law from 4000 data sets
+elb,own2,plugin,winsmooth,-19.81284,-3.10560,16.70724,GHK ESS 19519; Gaussian law from 4000 data sets

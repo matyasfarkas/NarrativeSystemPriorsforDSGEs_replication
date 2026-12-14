@@ -1,0 +1,3821 @@
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+Starting Dynare (version 6.3).
+Calling Dynare with arguments: -DMC=0 -DMF="publ_mode" -DMH=0 -DNB=1 -DJS=0.2 noclearall nolog
+Starting preprocessing of the model file ...
+WARNING: in the 'steady_state_model' block, variable 'ewma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'epinfma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcapf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'cf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'invef' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'yf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'labf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'wf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rrf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'mc' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcap' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'k' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'c' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'inve' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'y' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'lab' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'w' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'r' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'a' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'b' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'g' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'qs' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'ms' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'spinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'sw' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kpf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kp' is not assigned a value
+Found 40 equation(s).
+Evaluating expressions...
+Computing static model derivatives (order 1).
+Normalizing the static model...
+Finding the optimal block decomposition of the static model...
+11 block(s) found:
+  9 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 13 feedback variable(s).
+Computing dynamic model derivatives (order 2).
+Normalizing the dynamic model...
+Finding the optimal block decomposition of the dynamic model...
+4 block(s) found:
+  2 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 12 feedback variable(s).
+Preprocessing completed.
+Preprocessing time: 0h00m00s.
+
+[Warning: Some of the parameters have no value (ccs, cinvs, crdpi) when using
+initial_estimation_checks. If these parameters are not initialized in a
+steadystate file or a steady_state_model-block, Dynare may not be able to solve
+the model. Note that simul, perfect_foresight_setup, and
+perfect_foresight_solver do not automatically call the steady state file.] 
+Initial value of the log posterior (or likelihood): -824.5654
+
+RESULTS FROM POSTERIOR ESTIMATION
+parameters
+           prior mean     mode    s.d.  prior pstdev
+
+crhoa          0.5000   0.9545     NaN   beta 0.2000 
+crhob          0.5000   0.1882     NaN   beta 0.2000 
+crhog          0.5000   0.9791     NaN   beta 0.2000 
+crhoqs         0.5000   0.7012     NaN   beta 0.2000 
+crhoms         0.5000   0.1240     NaN   beta 0.2000 
+crhopinf       0.5000   0.9010     NaN   beta 0.2000 
+crhow          0.5000   0.9766     NaN   beta 0.2000 
+cmap           0.5000   0.7210     NaN   beta 0.2000 
+cmaw           0.5000   0.8970     NaN   beta 0.2000 
+csadjcost      4.0000   5.5075     NaN   norm 1.5000 
+csigma         1.5000   1.3568     NaN   norm 0.3750 
+chabb          0.7000   0.7128     NaN   beta 0.1000 
+cprobw         0.5000   0.7332     NaN   beta 0.1000 
+csigl          2.0000   1.8468     NaN   norm 0.7500 
+cprobp         0.5000   0.6453     NaN   beta 0.1000 
+cindw          0.5000   0.6014     NaN   beta 0.1500 
+cindp          0.5000   0.2087     NaN   beta 0.1500 
+czcap          0.5000   0.5951     NaN   beta 0.1500 
+cfc            1.2500   1.6121     NaN   norm 0.1250 
+crpi           1.5000   2.0026     NaN   norm 0.2500 
+crr            0.7500   0.8101     NaN   beta 0.1000 
+cry            0.1250   0.0824     NaN   norm 0.0500 
+crdy           0.1250   0.2265     NaN   norm 0.0500 
+constepinf     0.6250   0.7315     NaN   gamm 0.1000 
+constebeta     0.2500   0.1470     NaN   gamm 0.1000 
+constelab      0.0000   0.6989     NaN   norm 2.0000 
+ctrend         0.4000   0.4237     NaN   norm 0.1000 
+cgy            0.5000   0.5223     NaN   norm 0.2500 
+calfa          0.3000   0.1930     NaN   norm 0.0500 
+
+standard deviation of shocks
+           prior mean     mode    s.d.  prior pstdev
+
+ea             0.1000   0.4521     NaN   invg 2.0000 
+eb             0.1000   0.2423     NaN   invg 2.0000 
+eg             0.1000   0.5197     NaN   invg 2.0000 
+eqs            0.1000   0.4577     NaN   invg 2.0000 
+em             0.1000   0.2425     NaN   invg 2.0000 
+epinf          0.1000   0.1402     NaN   invg 2.0000 
+ew             0.1000   0.2492     NaN   invg 2.0000 
+
+Total computing time : 0h00m01s
+Note: 33 warning(s) encountered in the preprocessor
+Note: warning(s) encountered in MATLAB/Octave code
+[check] Published mode: file fval 824.5654, here -(LL+lnprior) 824.5654
+Starting Dynare (version 6.3).
+Calling Dynare with arguments: -DMC=4 -DMF="FT_orig_point_start" -DMH=0 -DNB=1 -DJS=0.2 noclearall nolog
+Starting preprocessing of the model file ...
+WARNING: in the 'steady_state_model' block, variable 'ewma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'epinfma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcapf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'cf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'invef' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'yf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'labf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'wf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rrf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'mc' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcap' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'k' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'c' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'inve' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'y' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'lab' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'w' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'r' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'a' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'b' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'g' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'qs' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'ms' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'spinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'sw' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kpf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kp' is not assigned a value
+Found 40 equation(s).
+Evaluating expressions...
+Computing static model derivatives (order 1).
+Normalizing the static model...
+Finding the optimal block decomposition of the static model...
+11 block(s) found:
+  9 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 13 feedback variable(s).
+Computing dynamic model derivatives (order 2).
+Normalizing the dynamic model...
+Finding the optimal block decomposition of the dynamic model...
+4 block(s) found:
+  2 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 12 feedback variable(s).
+Preprocessing completed.
+Preprocessing time: 0h00m00s.
+
+The 'mode_file' FT_orig_point_start has been generated using another specification of the model or another model!
+
+[Warning: Some of the parameters have no value (ccs, cinvs, crdpi) when using
+initial_estimation_checks. If these parameters are not initialized in a
+steadystate file or a steady_state_model-block, Dynare may not be able to solve
+the model. Note that simul, perfect_foresight_setup, and
+perfect_foresight_solver do not automatically call the steady state file.] 
+Initial value of the log posterior (or likelihood): -837.3395
+-----------------
+f at the beginning of new iteration,       837.3394770336
+Predicted improvement:       19.317892390
+lambda =          1; f =          880.2686398
+lambda =    0.33333; f =          835.8893717
+lambda =    0.11111; f =          834.5467480
+Norm of dx   0.062158
+----
+Improvement on iteration 1 =        2.792729013
+-----------------
+f at the beginning of new iteration,       834.5467480203
+Predicted improvement:        3.000597079
+lambda =          1; f =          831.9168752
+Norm of dx   0.025902
+----
+Improvement on iteration 2 =        2.629872803
+-----------------
+f at the beginning of new iteration,       831.9168752171
+Predicted improvement:        5.320086020
+lambda =          1; f =          831.4692760
+lambda =    0.33333; f =          829.4563465
+Norm of dx   0.050894
+----
+Improvement on iteration 3 =        2.460528708
+-----------------
+f at the beginning of new iteration,       829.4563465089
+Predicted improvement:        1.968634941
+lambda =          1; f =          828.4029673
+lambda =    0.33333; f =          828.4574908
+lambda =    0.64439; f =          828.0972623
+Norm of dx   0.028221
+----
+Improvement on iteration 4 =        1.359084202
+-----------------
+f at the beginning of new iteration,       828.0972623073
+Predicted improvement:        0.627171962
+lambda =          1; f =          827.4853059
+Norm of dx   0.016452
+----
+Improvement on iteration 5 =        0.611956400
+-----------------
+f at the beginning of new iteration,       827.4853059072
+Predicted improvement:        0.298408613
+lambda =          1; f =          827.3286787
+lambda =    0.33333; f =          827.3359835
+lambda =    0.64439; f =          827.2848836
+Norm of dx  0.0098561
+----
+Improvement on iteration 6 =        0.200422351
+-----------------
+f at the beginning of new iteration,       827.2848835561
+Predicted improvement:        0.241848119
+lambda =          1; f =          827.0007722
+Norm of dx  0.0098616
+----
+Improvement on iteration 7 =        0.284111399
+-----------------
+f at the beginning of new iteration,       827.0007721566
+Predicted improvement:        0.134192043
+lambda =          1; f =          826.7819387
+lambda =     1.9332; f =          826.6680492
+Norm of dx  0.0096679
+----
+Improvement on iteration 8 =        0.332722958
+-----------------
+f at the beginning of new iteration,       826.6680491989
+Predicted improvement:        0.147413064
+lambda =          1; f =          826.4360549
+lambda =     1.9332; f =          826.3338075
+Norm of dx   0.014053
+----
+Improvement on iteration 9 =        0.334241746
+-----------------
+f at the beginning of new iteration,       826.3338074524
+Predicted improvement:        0.123664416
+lambda =          1; f =          826.1322449
+lambda =     1.9332; f =          826.0255458
+Norm of dx   0.011286
+----
+Improvement on iteration 10 =        0.308261635
+-----------------
+f at the beginning of new iteration,       826.0255458178
+Predicted improvement:        0.127440008
+lambda =          1; f =          825.8242648
+lambda =     1.9332; f =          825.7310765
+Norm of dx   0.014201
+----
+Improvement on iteration 11 =        0.294469302
+-----------------
+f at the beginning of new iteration,       825.7310765159
+Predicted improvement:        0.114021302
+lambda =          1; f =          825.5437756
+lambda =     1.9332; f =          825.4424925
+Norm of dx    0.01453
+----
+Improvement on iteration 12 =        0.288584003
+-----------------
+f at the beginning of new iteration,       825.4424925126
+Predicted improvement:        0.116276340
+lambda =          1; f =          825.2743729
+lambda =     1.9332; f =          825.2329638
+Norm of dx    0.01722
+----
+Improvement on iteration 13 =        0.209528733
+-----------------
+f at the beginning of new iteration,       825.2329637796
+Predicted improvement:        0.055333810
+lambda =          1; f =          825.1450875
+lambda =     1.9332; f =          825.1044227
+Norm of dx  0.0034661
+----
+Improvement on iteration 14 =        0.128541054
+-----------------
+f at the beginning of new iteration,       825.1044227256
+Predicted improvement:        0.028467548
+lambda =          1; f =          825.0642306
+lambda =     1.9332; f =          825.0568632
+Norm of dx  0.0069182
+----
+Improvement on iteration 15 =        0.047559565
+-----------------
+f at the beginning of new iteration,       825.0568631607
+Predicted improvement:        0.013439097
+lambda =          1; f =          825.0346634
+lambda =     1.9332; f =          825.0223764
+Norm of dx  0.0024294
+----
+Improvement on iteration 16 =        0.034486746
+-----------------
+f at the beginning of new iteration,       825.0223764150
+Predicted improvement:        0.019592285
+lambda =          1; f =          824.9911295
+lambda =     1.9332; f =          824.9762994
+Norm of dx   0.005384
+----
+Improvement on iteration 17 =        0.046077039
+-----------------
+f at the beginning of new iteration,       824.9762993756
+Predicted improvement:        0.020588730
+lambda =          1; f =          824.9424725
+lambda =     1.9332; f =          824.9241466
+Norm of dx  0.0068386
+----
+Improvement on iteration 18 =        0.052152769
+-----------------
+f at the beginning of new iteration,       824.9241466070
+Predicted improvement:        0.021377821
+lambda =          1; f =          824.8920491
+lambda =     1.9332; f =          824.8812451
+Norm of dx  0.0072925
+----
+Improvement on iteration 19 =        0.042901551
+-----------------
+f at the beginning of new iteration,       824.8812450561
+Predicted improvement:        0.013911223
+lambda =          1; f =          824.8564166
+lambda =     1.9332; f =          824.8386356
+lambda =     3.7372; f =          824.8189749
+Norm of dx  0.0032359
+----
+Improvement on iteration 20 =        0.062270130
+-----------------
+f at the beginning of new iteration,       824.8189749260
+Predicted improvement:        0.014921724
+lambda =          1; f =          824.7970807
+lambda =     1.9332; f =          824.7909896
+Norm of dx  0.0074057
+----
+Improvement on iteration 21 =        0.027985325
+-----------------
+f at the beginning of new iteration,       824.7909896010
+Predicted improvement:        0.004936628
+lambda =          1; f =          824.7830836
+lambda =     1.9332; f =          824.7792612
+Norm of dx  0.0014455
+----
+Improvement on iteration 22 =        0.011728425
+-----------------
+f at the beginning of new iteration,       824.7792611759
+Predicted improvement:        0.003361316
+lambda =          1; f =          824.7739550
+lambda =     1.9332; f =          824.7715474
+Norm of dx   0.001949
+----
+Improvement on iteration 23 =        0.007713786
+-----------------
+f at the beginning of new iteration,       824.7715473895
+Predicted improvement:        0.002509450
+lambda =          1; f =          824.7676606
+lambda =     1.9332; f =          824.7660584
+Norm of dx  0.0020674
+----
+Improvement on iteration 24 =        0.005488993
+-----------------
+f at the beginning of new iteration,       824.7660583961
+Predicted improvement:        0.001557805
+lambda =          1; f =          824.7632810
+lambda =     1.9332; f =          824.7612964
+lambda =     3.7372; f =          824.7591063
+Norm of dx  0.0012467
+----
+Improvement on iteration 25 =        0.006952145
+-----------------
+f at the beginning of new iteration,       824.7591062516
+Predicted improvement:        0.003912029
+lambda =          1; f =          824.7524084
+lambda =     1.9332; f =          824.7481871
+lambda =     3.7372; f =          824.7455670
+Norm of dx  0.0031782
+----
+Improvement on iteration 26 =        0.013539296
+-----------------
+f at the beginning of new iteration,       824.7455669554
+Predicted improvement:        0.002860446
+lambda =          1; f =          824.7413368
+lambda =     1.9332; f =          824.7400861
+Norm of dx  0.0017243
+----
+Improvement on iteration 27 =        0.005480893
+-----------------
+f at the beginning of new iteration,       824.7400860620
+Predicted improvement:        0.001032218
+lambda =          1; f =          824.7382665
+lambda =     1.9332; f =          824.7370056
+lambda =     3.7372; f =          824.7357637
+Norm of dx  0.0014491
+----
+Improvement on iteration 28 =        0.004322405
+-----------------
+f at the beginning of new iteration,       824.7357636569
+Predicted improvement:        0.000716110
+lambda =          1; f =          824.7346304
+lambda =     1.9332; f =          824.7341112
+Norm of dx 0.00070229
+----
+Improvement on iteration 29 =        0.001652474
+-----------------
+f at the beginning of new iteration,       824.7341111831
+Predicted improvement:        0.000678108
+lambda =          1; f =          824.7329689
+lambda =     1.9332; f =          824.7322908
+Norm of dx 0.00087982
+----
+Improvement on iteration 30 =        0.001820377
+-----------------
+f at the beginning of new iteration,       824.7322908065
+Predicted improvement:        0.001051566
+lambda =          1; f =          824.7306770
+lambda =     1.9332; f =          824.7300579
+Norm of dx  0.0017693
+----
+Improvement on iteration 31 =        0.002232916
+-----------------
+f at the beginning of new iteration,       824.7300578909
+Predicted improvement:        0.000975527
+lambda =          1; f =          824.7282471
+lambda =     1.9332; f =          824.7268084
+lambda =     3.7372; f =          824.7247141
+lambda =     7.2247; f =          824.7232313
+Norm of dx  0.0014231
+----
+Improvement on iteration 32 =        0.006826568
+-----------------
+f at the beginning of new iteration,       824.7232313225
+Predicted improvement:        0.001607584
+lambda =          1; f =          824.7209994
+Norm of dx  0.0012218
+----
+Improvement on iteration 33 =        0.002231909
+-----------------
+f at the beginning of new iteration,       824.7209994131
+Predicted improvement:        0.000602887
+lambda =          1; f =          824.7202511
+Norm of dx  0.0014714
+----
+Improvement on iteration 34 =        0.000748311
+-----------------
+f at the beginning of new iteration,       824.7202511021
+Predicted improvement:        0.000212602
+lambda =          1; f =          824.7198932
+lambda =     1.9332; f =          824.7196802
+Norm of dx 0.00077037
+----
+Improvement on iteration 35 =        0.000570914
+-----------------
+f at the beginning of new iteration,       824.7196801878
+Predicted improvement:        0.000429859
+lambda =          1; f =          824.7189979
+lambda =     1.9332; f =          824.7186840
+Norm of dx  0.0013067
+----
+Improvement on iteration 36 =        0.000996193
+-----------------
+f at the beginning of new iteration,       824.7186839945
+Predicted improvement:        0.000376754
+lambda =          1; f =          824.7180660
+lambda =     1.9332; f =          824.7177386
+Norm of dx 0.00081924
+----
+Improvement on iteration 37 =        0.000945416
+-----------------
+f at the beginning of new iteration,       824.7177385782
+Predicted improvement:        0.000436739
+lambda =          1; f =          824.7170046
+lambda =     1.9332; f =          824.7165754
+Norm of dx  0.0009859
+----
+Improvement on iteration 38 =        0.001163197
+-----------------
+f at the beginning of new iteration,       824.7165753813
+Predicted improvement:        0.000882783
+lambda =          1; f =          824.7151139
+lambda =     1.9332; f =          824.7143017
+Norm of dx  0.0023893
+----
+Improvement on iteration 39 =        0.002273677
+-----------------
+f at the beginning of new iteration,       824.7143017043
+Predicted improvement:        0.001261226
+lambda =          1; f =          824.7123837
+lambda =     1.9332; f =          824.7116812
+Norm of dx  0.0042323
+----
+Improvement on iteration 40 =        0.002620522
+-----------------
+f at the beginning of new iteration,       824.7116811824
+Predicted improvement:        0.000662218
+lambda =          1; f =          824.7105811
+lambda =     1.9332; f =          824.7099534
+Norm of dx  0.0013298
+----
+Improvement on iteration 41 =        0.001727734
+-----------------
+f at the beginning of new iteration,       824.7099534481
+Predicted improvement:        0.000814877
+lambda =          1; f =          824.7087346
+lambda =     1.9332; f =          824.7083335
+Norm of dx  0.0021571
+----
+Improvement on iteration 42 =        0.001619908
+-----------------
+f at the beginning of new iteration,       824.7083335396
+Predicted improvement:        0.000432398
+lambda =          1; f =          824.7076319
+lambda =     1.9332; f =          824.7072746
+Norm of dx  0.0013204
+----
+Improvement on iteration 43 =        0.001058918
+-----------------
+f at the beginning of new iteration,       824.7072746217
+Predicted improvement:        0.000271138
+lambda =          1; f =          824.7068277
+lambda =     1.9332; f =          824.7065861
+Norm of dx  0.0012323
+----
+Improvement on iteration 44 =        0.000688530
+-----------------
+f at the beginning of new iteration,       824.7065860918
+Predicted improvement:        0.000471954
+lambda =          1; f =          824.7057684
+lambda =     1.9332; f =          824.7052371
+lambda =     3.7372; f =          824.7048456
+Norm of dx  0.0018942
+----
+Improvement on iteration 45 =        0.001740538
+-----------------
+f at the beginning of new iteration,       824.7048455535
+Predicted improvement:        0.000729009
+lambda =          1; f =          824.7036184
+lambda =     1.9332; f =          824.7028879
+Norm of dx  0.0010469
+----
+Improvement on iteration 46 =        0.001957613
+-----------------
+f at the beginning of new iteration,       824.7028879406
+Predicted improvement:        0.000861304
+lambda =          1; f =          824.7015717
+lambda =     1.9332; f =          824.7010755
+Norm of dx  0.0027853
+----
+Improvement on iteration 47 =        0.001812418
+-----------------
+f at the beginning of new iteration,       824.7010755224
+Predicted improvement:        0.000836120
+lambda =          1; f =          824.6995036
+lambda =     1.9332; f =          824.6982168
+lambda =     3.7372; f =          824.6962240
+lambda =     7.2247; f =          824.6942286
+Norm of dx  0.0029773
+----
+Improvement on iteration 48 =        0.006846890
+-----------------
+f at the beginning of new iteration,       824.6942286320
+Predicted improvement:        0.002037212
+lambda =          1; f =          824.6910937
+lambda =     1.9332; f =          824.6898591
+Norm of dx   0.006015
+----
+Improvement on iteration 49 =        0.004369536
+-----------------
+f at the beginning of new iteration,       824.6898590964
+Predicted improvement:        0.000831121
+lambda =          1; f =          824.6886120
+lambda =     1.9332; f =          824.6881925
+Norm of dx  0.0020801
+----
+Improvement on iteration 50 =        0.001666614
+-----------------
+f at the beginning of new iteration,       824.6881924828
+Predicted improvement:        0.000388503
+lambda =          1; f =          824.6874503
+lambda =     1.9332; f =          824.6868192
+lambda =     3.7372; f =          824.6857677
+lambda =     7.2247; f =          824.6843638
+Norm of dx  0.0012245
+----
+Improvement on iteration 51 =        0.003828685
+-----------------
+f at the beginning of new iteration,       824.6843637982
+Predicted improvement:        0.003615863
+lambda =          1; f =          824.6782683
+lambda =     1.9332; f =          824.6746045
+Norm of dx   0.013881
+----
+Improvement on iteration 52 =        0.009759314
+-----------------
+f at the beginning of new iteration,       824.6746044840
+Predicted improvement:        0.005428421
+lambda =          1; f =          824.6675362
+Norm of dx   0.024728
+----
+Improvement on iteration 53 =        0.007068251
+-----------------
+f at the beginning of new iteration,       824.6675362332
+Predicted improvement:        0.001410033
+lambda =          1; f =          824.6657952
+Norm of dx  0.0082416
+----
+Improvement on iteration 54 =        0.001741035
+-----------------
+f at the beginning of new iteration,       824.6657951987
+Predicted improvement:        0.000442936
+lambda =          1; f =          824.6650428
+lambda =     1.9332; f =          824.6645792
+lambda =     3.7372; f =          824.6643359
+Norm of dx  0.0017743
+----
+Improvement on iteration 55 =        0.001459265
+-----------------
+f at the beginning of new iteration,       824.6643359334
+Predicted improvement:        0.000986637
+lambda =          1; f =          824.6624238
+lambda =     1.9332; f =          824.6607498
+lambda =     3.7372; f =          824.6578144
+lambda =     7.2247; f =          824.6532545
+lambda =     13.967; f =          824.6485446
+Norm of dx   0.001234
+----
+Improvement on iteration 56 =        0.015791382
+-----------------
+f at the beginning of new iteration,       824.6485445509
+Predicted improvement:        0.006782885
+lambda =          1; f =          824.6386731
+lambda =     1.9332; f =          824.6360984
+Norm of dx   0.036173
+----
+Improvement on iteration 57 =        0.012446136
+-----------------
+f at the beginning of new iteration,       824.6360984152
+Predicted improvement:        0.000666499
+lambda =          1; f =          824.6351162
+lambda =     1.9332; f =          824.6348322
+Norm of dx  0.0015415
+----
+Improvement on iteration 58 =        0.001266262
+-----------------
+f at the beginning of new iteration,       824.6348321531
+Predicted improvement:        0.000462371
+lambda =          1; f =          824.6339250
+lambda =     1.9332; f =          824.6331096
+lambda =     3.7372; f =          824.6316185
+lambda =     7.2247; f =          824.6290548
+lambda =     13.967; f =          824.6252921
+lambda =         27; f =          824.6224912
+Norm of dx  0.0021919
+----
+Improvement on iteration 59 =        0.012340923
+-----------------
+f at the beginning of new iteration,       824.6224912299
+Predicted improvement:        0.004429371
+lambda =          1; f =          824.6162790
+lambda =     1.9332; f =          824.6152331
+Norm of dx  0.0042051
+----
+Improvement on iteration 60 =        0.007258114
+-----------------
+f at the beginning of new iteration,       824.6152331163
+Predicted improvement:        0.000610762
+lambda =          1; f =          824.6145313
+Norm of dx  0.0026664
+----
+Improvement on iteration 61 =        0.000701802
+-----------------
+f at the beginning of new iteration,       824.6145313146
+Predicted improvement:        0.000117689
+lambda =          1; f =          824.6143202
+lambda =     1.9332; f =          824.6141667
+lambda =     3.7372; f =          824.6139891
+Norm of dx  0.0021165
+----
+Improvement on iteration 62 =        0.000542184
+-----------------
+f at the beginning of new iteration,       824.6139891303
+Predicted improvement:        0.000474354
+lambda =          1; f =          824.6130896
+lambda =     1.9332; f =          824.6123418
+lambda =     3.7372; f =          824.6111479
+lambda =     7.2247; f =          824.6097846
+Norm of dx  0.0035414
+----
+Improvement on iteration 63 =        0.004204481
+-----------------
+f at the beginning of new iteration,       824.6097846497
+Predicted improvement:        0.002712229
+lambda =          1; f =          824.6054919
+lambda =     1.9332; f =          824.6035560
+Norm of dx  0.0082732
+----
+Improvement on iteration 64 =        0.006228628
+-----------------
+f at the beginning of new iteration,       824.6035560215
+Predicted improvement:        0.000725669
+lambda =          1; f =          824.6027031
+Norm of dx  0.0071143
+----
+Improvement on iteration 65 =        0.000852895
+-----------------
+f at the beginning of new iteration,       824.6027031264
+Predicted improvement:        0.000099210
+lambda =          1; f =          824.6025324
+lambda =     1.9332; f =          824.6024243
+lambda =     3.7372; f =          824.6023551
+Norm of dx  0.0016949
+----
+Improvement on iteration 66 =        0.000347996
+-----------------
+f at the beginning of new iteration,       824.6023551307
+Predicted improvement:        0.000237175
+lambda =          1; f =          824.6018919
+lambda =     1.9332; f =          824.6014780
+lambda =     3.7372; f =          824.6007280
+lambda =     7.2247; f =          824.5994650
+lambda =     13.967; f =          824.5977210
+Norm of dx  0.0012899
+----
+Improvement on iteration 67 =        0.004634150
+-----------------
+f at the beginning of new iteration,       824.5977209803
+Predicted improvement:        0.001782719
+lambda =          1; f =          824.5957817
+Norm of dx   0.013787
+----
+Improvement on iteration 68 =        0.001939315
+-----------------
+f at the beginning of new iteration,       824.5957816657
+Predicted improvement:        0.000043895
+lambda =          1; f =          824.5957253
+Norm of dx  0.0010628
+----
+Improvement on iteration 69 =        0.000056353
+-----------------
+f at the beginning of new iteration,       824.5957253131
+Predicted improvement:        0.000020979
+lambda =          1; f =          824.5956892
+lambda =     1.9332; f =          824.5956659
+lambda =     3.7372; f =          824.5956490
+Norm of dx 0.00041822
+----
+Improvement on iteration 70 =        0.000076283
+-----------------
+f at the beginning of new iteration,       824.5956490303
+Predicted improvement:        0.000053604
+lambda =          1; f =          824.5955437
+lambda =     1.9332; f =          824.5954490
+lambda =     3.7372; f =          824.5952753
+lambda =     7.2247; f =          824.5949753
+lambda =     13.967; f =          824.5945286
+lambda =         27; f =          824.5941621
+Norm of dx 0.00024719
+----
+Improvement on iteration 71 =        0.001486922
+-----------------
+f at the beginning of new iteration,       824.5941621079
+Predicted improvement:        0.000048465
+lambda =          1; f =          824.5941045
+Norm of dx  0.0015882
+----
+Improvement on iteration 72 =        0.000057596
+-----------------
+f at the beginning of new iteration,       824.5941045122
+Predicted improvement:        0.000010935
+lambda =          1; f =          824.5940861
+lambda =     1.9332; f =          824.5940744
+lambda =     3.7372; f =          824.5940672
+Norm of dx 0.00039038
+----
+Improvement on iteration 73 =        0.000037286
+-----------------
+f at the beginning of new iteration,       824.5940672261
+Predicted improvement:        0.000026886
+lambda =          1; f =          824.5940139
+lambda =     1.9332; f =          824.5939649
+lambda =     3.7372; f =          824.5938722
+lambda =     7.2247; f =          824.5937003
+lambda =     13.967; f =          824.5933956
+lambda =         27; f =          824.5929102
+lambda =     52.196; f =          824.5923578
+Norm of dx 0.00015524
+----
+Improvement on iteration 74 =        0.001709428
+-----------------
+f at the beginning of new iteration,       824.5923577981
+Predicted improvement:        0.000974092
+lambda =          1; f =          824.5908989
+lambda =     1.9332; f =          824.5904036
+Norm of dx   0.011619
+----
+Improvement on iteration 75 =        0.001954205
+-----------------
+f at the beginning of new iteration,       824.5904035934
+Predicted improvement:        0.000137983
+lambda =          1; f =          824.5902253
+Norm of dx  0.0029627
+----
+Improvement on iteration 76 =        0.000178272
+-----------------
+f at the beginning of new iteration,       824.5902253209
+Predicted improvement:        0.000055199
+lambda =          1; f =          824.5901335
+lambda =     1.9332; f =          824.5900808
+Norm of dx  0.0013434
+----
+Improvement on iteration 77 =        0.000144512
+-----------------
+f at the beginning of new iteration,       824.5900808086
+Predicted improvement:        0.000130946
+lambda =          1; f =          824.5898416
+lambda =     1.9332; f =          824.5896593
+lambda =     3.7372; f =          824.5894191
+Norm of dx  0.0021223
+----
+Improvement on iteration 78 =        0.000661741
+-----------------
+f at the beginning of new iteration,       824.5894190671
+Predicted improvement:        0.000673168
+lambda =          1; f =          824.5882054
+lambda =     1.9332; f =          824.5873153
+lambda =     3.7372; f =          824.5862608
+Norm of dx  0.0084182
+----
+Improvement on iteration 79 =        0.003158285
+-----------------
+f at the beginning of new iteration,       824.5862607820
+Predicted improvement:        0.001971918
+lambda =          1; f =          824.5831294
+lambda =     1.9332; f =          824.5816871
+Norm of dx   0.020031
+----
+Improvement on iteration 80 =        0.004573719
+-----------------
+f at the beginning of new iteration,       824.5816870629
+Predicted improvement:        0.000754479
+lambda =          1; f =          824.5807556
+Norm of dx  0.0055196
+----
+Improvement on iteration 81 =        0.000931441
+-----------------
+f at the beginning of new iteration,       824.5807556222
+Predicted improvement:        0.000165048
+lambda =          1; f =          824.5804839
+lambda =     1.9332; f =          824.5803370
+Norm of dx  0.0018121
+----
+Improvement on iteration 82 =        0.000418655
+-----------------
+f at the beginning of new iteration,       824.5803369669
+Predicted improvement:        0.000330527
+lambda =          1; f =          824.5797242
+lambda =     1.9332; f =          824.5792409
+lambda =     3.7372; f =          824.5785492
+lambda =     7.2247; f =          824.5781180
+Norm of dx  0.0022558
+----
+Improvement on iteration 83 =        0.002218987
+-----------------
+f at the beginning of new iteration,       824.5781179796
+Predicted improvement:        0.001656244
+lambda =          1; f =          824.5750327
+lambda =     1.9332; f =          824.5725633
+lambda =     3.7372; f =          824.5689122
+lambda =     7.2247; f =          824.5660591
+Norm of dx   0.014748
+----
+Improvement on iteration 84 =        0.012058849
+-----------------
+f at the beginning of new iteration,       824.5660591310
+Predicted improvement:        0.000481852
+lambda =          1; f =          824.5655519
+Norm of dx   0.010947
+----
+Improvement on iteration 85 =        0.000507227
+-----------------
+f at the beginning of new iteration,       824.5655519040
+Predicted improvement:        0.000002138
+lambda =          1; f =          824.5655489
+Norm of dx 0.00036557
+----
+Improvement on iteration 86 =        0.000002991
+-----------------
+f at the beginning of new iteration,       824.5655489129
+Predicted improvement:        0.000001691
+lambda =          1; f =          824.5655460
+lambda =     1.9332; f =          824.5655441
+lambda =     3.7372; f =          824.5655428
+Norm of dx 0.00020669
+----
+Improvement on iteration 87 =        0.000006089
+-----------------
+f at the beginning of new iteration,       824.5655428235
+Predicted improvement:        0.000004144
+lambda =          1; f =          824.5655348
+lambda =     1.9332; f =          824.5655276
+lambda =     3.7372; f =          824.5655145
+lambda =     7.2247; f =          824.5654927
+lambda =     13.967; f =          824.5654632
+Norm of dx 9.1249e-05
+----
+Improvement on iteration 88 =        0.000079644
+-----------------
+f at the beginning of new iteration,       824.5654631798
+Predicted improvement:        0.000022586
+lambda =          1; f =          824.5654398
+Norm of dx 0.00082456
+----
+Improvement on iteration 89 =        0.000023356
+-----------------
+f at the beginning of new iteration,       824.5654398242
+Predicted improvement:        0.000000195
+lambda =          1; f =          824.5654395
+lambda =     1.9332; f =          824.5654394
+Norm of dx 0.00010309
+----
+Improvement on iteration 90 =        0.000000422
+-----------------
+f at the beginning of new iteration,       824.5654394022
+Predicted improvement:        0.000000187
+lambda =          1; f =          824.5654390
+lambda =     1.9332; f =          824.5654387
+lambda =     3.7372; f =          824.5654381
+lambda =     7.2247; f =          824.5654370
+lambda =     13.967; f =          824.5654353
+lambda =         27; f =          824.5654333
+Norm of dx 1.6678e-05
+----
+Improvement on iteration 91 =        0.000006092
+-----------------
+f at the beginning of new iteration,       824.5654333103
+Predicted improvement:        0.000002239
+lambda =          1; f =          824.5654306
+Norm of dx 0.00026645
+----
+Improvement on iteration 92 =        0.000002743
+-----------------
+f at the beginning of new iteration,       824.5654305673
+Predicted improvement:        0.000000228
+lambda =          1; f =          824.5654304
+Norm of dx  8.609e-05
+----
+Improvement on iteration 93 =        0.000000201
+-----------------
+f at the beginning of new iteration,       824.5654303664
+Predicted improvement:        0.000000004
+lambda =          1; f =          824.5654304
+lambda =     1.9332; f =          824.5654303
+lambda =     3.7372; f =          824.5654303
+lambda =     7.2247; f =          824.5654303
+lambda =     13.967; f =          824.5654303
+Norm of dx 2.4242e-05
+----
+Improvement on iteration 94 =        0.000000062
+improvement < crit termination
+
+Final value of minus the log posterior (or likelihood):824.565430 
+
+RESULTS FROM POSTERIOR ESTIMATION
+parameters
+           prior mean     mode    s.d.  prior pstdev
+
+crhoa          0.5000   0.9545     NaN   beta 0.2000 
+crhob          0.5000   0.1882     NaN   beta 0.2000 
+crhog          0.5000   0.9791     NaN   beta 0.2000 
+crhoqs         0.5000   0.7012     NaN   beta 0.2000 
+crhoms         0.5000   0.1240     NaN   beta 0.2000 
+crhopinf       0.5000   0.9010     NaN   beta 0.2000 
+crhow          0.5000   0.9766     NaN   beta 0.2000 
+cmap           0.5000   0.7210     NaN   beta 0.2000 
+cmaw           0.5000   0.8970     NaN   beta 0.2000 
+csadjcost      4.0000   5.5060     NaN   norm 1.5000 
+csigma         1.5000   1.3570     NaN   norm 0.3750 
+chabb          0.7000   0.7128     NaN   beta 0.1000 
+cprobw         0.5000   0.7332     NaN   beta 0.1000 
+csigl          2.0000   1.8468     NaN   norm 0.7500 
+cprobp         0.5000   0.6453     NaN   beta 0.1000 
+cindw          0.5000   0.6015     NaN   beta 0.1500 
+cindp          0.5000   0.2086     NaN   beta 0.1500 
+czcap          0.5000   0.5951     NaN   beta 0.1500 
+cfc            1.2500   1.6121     NaN   norm 0.1250 
+crpi           1.5000   2.0026     NaN   norm 0.2500 
+crr            0.7500   0.8101     NaN   beta 0.1000 
+cry            0.1250   0.0824     NaN   norm 0.0500 
+crdy           0.1250   0.2265     NaN   norm 0.0500 
+constepinf     0.6250   0.7312     NaN   gamm 0.1000 
+constebeta     0.2500   0.1470     NaN   gamm 0.1000 
+constelab      0.0000   0.7052     NaN   norm 2.0000 
+ctrend         0.4000   0.4237     NaN   norm 0.1000 
+cgy            0.5000   0.5222     NaN   norm 0.2500 
+calfa          0.3000   0.1930     NaN   norm 0.0500 
+
+standard deviation of shocks
+           prior mean     mode    s.d.  prior pstdev
+
+ea             0.1000   0.4521     NaN   invg 2.0000 
+eb             0.1000   0.2423     NaN   invg 2.0000 
+eg             0.1000   0.5198     NaN   invg 2.0000 
+eqs            0.1000   0.4577     NaN   invg 2.0000 
+em             0.1000   0.2425     NaN   invg 2.0000 
+epinf          0.1000   0.1402     NaN   invg 2.0000 
+ew             0.1000   0.2492     NaN   invg 2.0000 
+
+Total computing time : 0h00m07s
+Note: 33 warning(s) encountered in the preprocessor
+Note: warning(s) encountered in MATLAB/Octave code
+Starting Dynare (version 6.3).
+Calling Dynare with arguments: -DMC=4 -DMF="FT_alt_point_start" -DMH=0 -DNB=1 -DJS=0.2 noclearall nolog
+Starting preprocessing of the model file ...
+WARNING: in the 'steady_state_model' block, variable 'ewma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'epinfma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcapf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'cf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'invef' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'yf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'labf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'wf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rrf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'mc' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcap' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'k' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'c' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'inve' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'y' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'lab' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'w' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'r' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'a' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'b' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'g' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'qs' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'ms' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'spinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'sw' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kpf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kp' is not assigned a value
+Found 40 equation(s).
+Evaluating expressions...
+Computing static model derivatives (order 1).
+Normalizing the static model...
+Finding the optimal block decomposition of the static model...
+11 block(s) found:
+  9 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 13 feedback variable(s).
+Computing dynamic model derivatives (order 2).
+Normalizing the dynamic model...
+Finding the optimal block decomposition of the dynamic model...
+4 block(s) found:
+  2 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 12 feedback variable(s).
+Preprocessing completed.
+Preprocessing time: 0h00m00s.
+
+The 'mode_file' FT_alt_point_start has been generated using another specification of the model or another model!
+
+[Warning: Some of the parameters have no value (ccs, cinvs, crdpi) when using
+initial_estimation_checks. If these parameters are not initialized in a
+steadystate file or a steady_state_model-block, Dynare may not be able to solve
+the model. Note that simul, perfect_foresight_setup, and
+perfect_foresight_solver do not automatically call the steady state file.] 
+Initial value of the log posterior (or likelihood): -840.9834
+-----------------
+f at the beginning of new iteration,       840.9833873348
+Predicted improvement:        5.017438958
+lambda =          1; f =          844.5927774
+lambda =    0.33333; f =          839.0581720
+Norm of dx   0.031678
+----
+Improvement on iteration 1 =        1.925215307
+-----------------
+f at the beginning of new iteration,       839.0581720282
+Predicted improvement:        1.776962562
+lambda =          1; f =          837.6223101
+Norm of dx   0.022585
+----
+Improvement on iteration 2 =        1.435861896
+-----------------
+f at the beginning of new iteration,       837.6223101325
+Predicted improvement:        5.566964791
+lambda =          1; f =          846.5350055
+lambda =    0.33333; f =          835.7410617
+Norm of dx   0.074579
+----
+Improvement on iteration 3 =        1.881248446
+-----------------
+f at the beginning of new iteration,       835.7410616862
+Predicted improvement:        0.742108599
+lambda =          1; f =          834.6497827
+lambda =     1.9332; f =          834.3987723
+Norm of dx   0.013033
+----
+Improvement on iteration 4 =        1.342289363
+-----------------
+f at the beginning of new iteration,       834.3987723233
+Predicted improvement:        0.672740320
+lambda =          1; f =          833.5334250
+Norm of dx   0.015867
+----
+Improvement on iteration 5 =        0.865347283
+-----------------
+f at the beginning of new iteration,       833.5334250402
+Predicted improvement:        0.450334986
+lambda =          1; f =          832.9397698
+Norm of dx   0.020733
+----
+Improvement on iteration 6 =        0.593655209
+-----------------
+f at the beginning of new iteration,       832.9397698316
+Predicted improvement:        0.195519916
+lambda =          1; f =          832.6768961
+Norm of dx   0.014145
+----
+Improvement on iteration 7 =        0.262873778
+-----------------
+f at the beginning of new iteration,       832.6768960539
+Predicted improvement:        0.099604281
+lambda =          1; f =          832.5333530
+lambda =     1.9332; f =          832.4986403
+Norm of dx   0.009363
+----
+Improvement on iteration 8 =        0.178255736
+-----------------
+f at the beginning of new iteration,       832.4986403175
+Predicted improvement:        0.063592591
+lambda =          1; f =          832.3878945
+lambda =     1.9332; f =          832.3137104
+lambda =     3.7372; f =          832.2478744
+Norm of dx  0.0041071
+----
+Improvement on iteration 9 =        0.250765925
+-----------------
+f at the beginning of new iteration,       832.2478743929
+Predicted improvement:        0.111392803
+lambda =          1; f =          832.0639653
+lambda =     1.9332; f =          831.9617331
+Norm of dx   0.011152
+----
+Improvement on iteration 10 =        0.286141274
+-----------------
+f at the beginning of new iteration,       831.9617331191
+Predicted improvement:        0.225129772
+lambda =          1; f =          831.6176651
+lambda =     1.9332; f =          831.4917634
+Norm of dx   0.032365
+----
+Improvement on iteration 11 =        0.469969701
+-----------------
+f at the beginning of new iteration,       831.4917634183
+Predicted improvement:        0.111315249
+lambda =          1; f =          831.3159498
+lambda =     1.9332; f =          831.2377838
+Norm of dx   0.010212
+----
+Improvement on iteration 12 =        0.253979621
+-----------------
+f at the beginning of new iteration,       831.2377837970
+Predicted improvement:        0.083353795
+lambda =          1; f =          831.0993777
+lambda =     1.9332; f =          831.0221805
+Norm of dx   0.010053
+----
+Improvement on iteration 13 =        0.215603271
+-----------------
+f at the beginning of new iteration,       831.0221805257
+Predicted improvement:        0.096477643
+lambda =          1; f =          830.8913566
+Norm of dx   0.018827
+----
+Improvement on iteration 14 =        0.130823948
+-----------------
+f at the beginning of new iteration,       830.8913565776
+Predicted improvement:        0.047715010
+lambda =          1; f =          830.8227174
+lambda =     1.9332; f =          830.8079815
+Norm of dx   0.012098
+----
+Improvement on iteration 15 =        0.083375104
+-----------------
+f at the beginning of new iteration,       830.8079814732
+Predicted improvement:        0.030481585
+lambda =          1; f =          830.7532889
+lambda =     1.9332; f =          830.7135899
+lambda =     3.7372; f =          830.6679601
+Norm of dx  0.0032367
+----
+Improvement on iteration 16 =        0.140021339
+-----------------
+f at the beginning of new iteration,       830.6679601345
+Predicted improvement:        0.048262239
+lambda =          1; f =          830.5970933
+lambda =     1.9332; f =          830.5778705
+Norm of dx   0.015598
+----
+Improvement on iteration 17 =        0.090089635
+-----------------
+f at the beginning of new iteration,       830.5778704997
+Predicted improvement:        0.023460837
+lambda =          1; f =          830.5388214
+lambda =     1.9332; f =          830.5165498
+Norm of dx  0.0040606
+----
+Improvement on iteration 18 =        0.061320682
+-----------------
+f at the beginning of new iteration,       830.5165498177
+Predicted improvement:        0.026013997
+lambda =          1; f =          830.4799968
+lambda =     1.9332; f =          830.4734969
+Norm of dx  0.0074318
+----
+Improvement on iteration 19 =        0.043052927
+-----------------
+f at the beginning of new iteration,       830.4734968906
+Predicted improvement:        0.013344592
+lambda =          1; f =          830.4512336
+lambda =     1.9332; f =          830.4385167
+Norm of dx  0.0020642
+----
+Improvement on iteration 20 =        0.034980146
+-----------------
+f at the beginning of new iteration,       830.4385167446
+Predicted improvement:        0.013571540
+lambda =          1; f =          830.4210252
+Norm of dx   0.005227
+----
+Improvement on iteration 21 =        0.017491506
+-----------------
+f at the beginning of new iteration,       830.4210252389
+Predicted improvement:        0.004819764
+lambda =          1; f =          830.4138423
+lambda =     1.9332; f =          830.4115732
+Norm of dx    0.00367
+----
+Improvement on iteration 22 =        0.009452008
+-----------------
+f at the beginning of new iteration,       830.4115732312
+Predicted improvement:        0.003059493
+lambda =          1; f =          830.4061876
+lambda =     1.9332; f =          830.4024761
+lambda =     3.7372; f =          830.3988868
+Norm of dx  0.0010167
+----
+Improvement on iteration 23 =        0.012686384
+-----------------
+f at the beginning of new iteration,       830.3988868470
+Predicted improvement:        0.002912522
+lambda =          1; f =          830.3938395
+lambda =     1.9332; f =          830.3905284
+lambda =     3.7372; f =          830.3879692
+Norm of dx  0.0017964
+----
+Improvement on iteration 24 =        0.010917637
+-----------------
+f at the beginning of new iteration,       830.3879692104
+Predicted improvement:        0.004226684
+lambda =          1; f =          830.3810909
+lambda =     1.9332; f =          830.3775027
+Norm of dx  0.0021029
+----
+Improvement on iteration 25 =        0.010466479
+-----------------
+f at the beginning of new iteration,       830.3775027312
+Predicted improvement:        0.003310084
+lambda =          1; f =          830.3728734
+Norm of dx  0.0030542
+----
+Improvement on iteration 26 =        0.004629297
+-----------------
+f at the beginning of new iteration,       830.3728734346
+Predicted improvement:        0.002182339
+lambda =          1; f =          830.3697921
+lambda =     1.9332; f =          830.3692214
+Norm of dx  0.0025962
+----
+Improvement on iteration 27 =        0.003651989
+-----------------
+f at the beginning of new iteration,       830.3692214456
+Predicted improvement:        0.001128903
+lambda =          1; f =          830.3672596
+lambda =     1.9332; f =          830.3659635
+lambda =     3.7372; f =          830.3649194
+Norm of dx 0.00065993
+----
+Improvement on iteration 28 =        0.004302065
+-----------------
+f at the beginning of new iteration,       830.3649193805
+Predicted improvement:        0.001057566
+lambda =          1; f =          830.3633539
+lambda =     1.9332; f =          830.3628738
+Norm of dx  0.0020631
+----
+Improvement on iteration 29 =        0.002045627
+-----------------
+f at the beginning of new iteration,       830.3628737532
+Predicted improvement:        0.000151840
+lambda =          1; f =          830.3626405
+lambda =     1.9332; f =          830.3625496
+Norm of dx 0.00021773
+----
+Improvement on iteration 30 =        0.000324191
+-----------------
+f at the beginning of new iteration,       830.3625495620
+Predicted improvement:        0.000103538
+lambda =          1; f =          830.3623511
+lambda =     1.9332; f =          830.3621825
+lambda =     3.7372; f =          830.3619021
+lambda =     7.2247; f =          830.3615306
+Norm of dx 0.00023079
+----
+Improvement on iteration 31 =        0.001018967
+-----------------
+f at the beginning of new iteration,       830.3615305952
+Predicted improvement:        0.000672083
+lambda =          1; f =          830.3605709
+lambda =     1.9332; f =          830.3603837
+Norm of dx  0.0019067
+----
+Improvement on iteration 32 =        0.001146928
+-----------------
+f at the beginning of new iteration,       830.3603836671
+Predicted improvement:        0.000159519
+lambda =          1; f =          830.3601598
+lambda =     1.9332; f =          830.3601205
+Norm of dx 0.00052754
+----
+Improvement on iteration 33 =        0.000263192
+-----------------
+f at the beginning of new iteration,       830.3601204754
+Predicted improvement:        0.000062208
+lambda =          1; f =          830.3600094
+lambda =     1.9332; f =          830.3599319
+lambda =     3.7372; f =          830.3598536
+Norm of dx 0.00039729
+----
+Improvement on iteration 34 =        0.000266865
+-----------------
+f at the beginning of new iteration,       830.3598536105
+Predicted improvement:        0.000113892
+lambda =          1; f =          830.3596658
+lambda =     1.9332; f =          830.3595628
+Norm of dx 0.00042442
+----
+Improvement on iteration 35 =        0.000290776
+-----------------
+f at the beginning of new iteration,       830.3595628342
+Predicted improvement:        0.000119523
+lambda =          1; f =          830.3593698
+lambda =     1.9332; f =          830.3592706
+Norm of dx 0.00052725
+----
+Improvement on iteration 36 =        0.000292272
+-----------------
+f at the beginning of new iteration,       830.3592705618
+Predicted improvement:        0.000186478
+lambda =          1; f =          830.3589476
+lambda =     1.9332; f =          830.3587339
+lambda =     3.7372; f =          830.3585604
+Norm of dx 0.00089315
+----
+Improvement on iteration 37 =        0.000710155
+-----------------
+f at the beginning of new iteration,       830.3585604066
+Predicted improvement:        0.000248723
+lambda =          1; f =          830.3581739
+lambda =     1.9332; f =          830.3580147
+Norm of dx 0.00074599
+----
+Improvement on iteration 38 =        0.000545747
+-----------------
+f at the beginning of new iteration,       830.3580146595
+Predicted improvement:        0.000083421
+lambda =          1; f =          830.3578642
+lambda =     1.9332; f =          830.3577548
+lambda =     3.7372; f =          830.3576277
+Norm of dx 0.00045308
+----
+Improvement on iteration 39 =        0.000386910
+-----------------
+f at the beginning of new iteration,       830.3576277495
+Predicted improvement:        0.000216459
+lambda =          1; f =          830.3572826
+lambda =     1.9332; f =          830.3571204
+Norm of dx  0.0012068
+----
+Improvement on iteration 40 =        0.000507334
+-----------------
+f at the beginning of new iteration,       830.3571204155
+Predicted improvement:        0.000114176
+lambda =          1; f =          830.3569535
+lambda =     1.9332; f =          830.3569068
+Norm of dx 0.00060758
+----
+Improvement on iteration 41 =        0.000213586
+-----------------
+f at the beginning of new iteration,       830.3569068293
+Predicted improvement:        0.000067801
+lambda =          1; f =          830.3567801
+lambda =     1.9332; f =          830.3566766
+lambda =     3.7372; f =          830.3565164
+lambda =     7.2247; f =          830.3563566
+Norm of dx 0.00017776
+----
+Improvement on iteration 42 =        0.000550261
+-----------------
+f at the beginning of new iteration,       830.3563565680
+Predicted improvement:        0.000239210
+lambda =          1; f =          830.3559350
+lambda =     1.9332; f =          830.3556404
+lambda =     3.7372; f =          830.3553416
+Norm of dx  0.0018138
+----
+Improvement on iteration 43 =        0.001014953
+-----------------
+f at the beginning of new iteration,       830.3553416148
+Predicted improvement:        0.000355812
+lambda =          1; f =          830.3547750
+lambda =     1.9332; f =          830.3545060
+Norm of dx  0.0020613
+----
+Improvement on iteration 44 =        0.000835604
+-----------------
+f at the beginning of new iteration,       830.3545060111
+Predicted improvement:        0.000273722
+lambda =          1; f =          830.3540386
+lambda =     1.9332; f =          830.3537481
+lambda =     3.7372; f =          830.3535849
+Norm of dx  0.0012954
+----
+Improvement on iteration 45 =        0.000921102
+-----------------
+f at the beginning of new iteration,       830.3535849086
+Predicted improvement:        0.000476225
+lambda =          1; f =          830.3527394
+lambda =     1.9332; f =          830.3521445
+lambda =     3.7372; f =          830.3515259
+Norm of dx  0.0016077
+----
+Improvement on iteration 46 =        0.002059031
+-----------------
+f at the beginning of new iteration,       830.3515258779
+Predicted improvement:        0.000368760
+lambda =          1; f =          830.3509815
+lambda =     1.9332; f =          830.3508226
+Norm of dx  0.0048651
+----
+Improvement on iteration 47 =        0.000703240
+-----------------
+f at the beginning of new iteration,       830.3508226380
+Predicted improvement:        0.000220033
+lambda =          1; f =          830.3504049
+lambda =     1.9332; f =          830.3500539
+lambda =     3.7372; f =          830.3494814
+lambda =     7.2247; f =          830.3487700
+Norm of dx 0.00064988
+----
+Improvement on iteration 48 =        0.002052629
+-----------------
+f at the beginning of new iteration,       830.3487700090
+Predicted improvement:        0.001298995
+lambda =          1; f =          830.3466160
+lambda =     1.9332; f =          830.3454003
+Norm of dx  0.0082415
+----
+Improvement on iteration 49 =        0.003369659
+-----------------
+f at the beginning of new iteration,       830.3454003497
+Predicted improvement:        0.001467150
+lambda =          1; f =          830.3434702
+Norm of dx   0.012979
+----
+Improvement on iteration 50 =        0.001930131
+-----------------
+f at the beginning of new iteration,       830.3434702189
+Predicted improvement:        0.000436193
+lambda =          1; f =          830.3428975
+Norm of dx  0.0051693
+----
+Improvement on iteration 51 =        0.000572737
+-----------------
+f at the beginning of new iteration,       830.3428974815
+Predicted improvement:        0.000219009
+lambda =          1; f =          830.3425276
+lambda =     1.9332; f =          830.3423066
+Norm of dx   0.002343
+----
+Improvement on iteration 52 =        0.000590910
+-----------------
+f at the beginning of new iteration,       830.3423065712
+Predicted improvement:        0.000553395
+lambda =          1; f =          830.3413273
+lambda =     1.9332; f =          830.3406448
+lambda =     3.7372; f =          830.3399583
+Norm of dx  0.0046776
+----
+Improvement on iteration 53 =        0.002348283
+-----------------
+f at the beginning of new iteration,       830.3399582878
+Predicted improvement:        0.001527904
+lambda =          1; f =          830.3372209
+lambda =     1.9332; f =          830.3352379
+lambda =     3.7372; f =          830.3329644
+Norm of dx  0.0085545
+----
+Improvement on iteration 54 =        0.006993910
+-----------------
+f at the beginning of new iteration,       830.3329643774
+Predicted improvement:        0.001093117
+lambda =          1; f =          830.3317297
+Norm of dx  0.0050979
+----
+Improvement on iteration 55 =        0.001234660
+-----------------
+f at the beginning of new iteration,       830.3317297178
+Predicted improvement:        0.000095424
+lambda =          1; f =          830.3315677
+lambda =     1.9332; f =          830.3314685
+lambda =     3.7372; f =          830.3314193
+Norm of dx 0.00051408
+----
+Improvement on iteration 56 =        0.000310422
+-----------------
+f at the beginning of new iteration,       830.3314192955
+Predicted improvement:        0.000210480
+lambda =          1; f =          830.3310115
+lambda =     1.9332; f =          830.3306551
+lambda =     3.7372; f =          830.3300328
+lambda =     7.2247; f =          830.3290781
+lambda =     13.967; f =          830.3281604
+Norm of dx 0.00098135
+----
+Improvement on iteration 57 =        0.003258868
+-----------------
+f at the beginning of new iteration,       830.3281604277
+Predicted improvement:        0.001464324
+lambda =          1; f =          830.3259771
+lambda =     1.9332; f =          830.3252870
+Norm of dx    0.01137
+----
+Improvement on iteration 58 =        0.002873408
+-----------------
+f at the beginning of new iteration,       830.3252870200
+Predicted improvement:        0.000099931
+lambda =          1; f =          830.3251536
+Norm of dx  0.0014766
+----
+Improvement on iteration 59 =        0.000133385
+-----------------
+f at the beginning of new iteration,       830.3251536348
+Predicted improvement:        0.000051111
+lambda =          1; f =          830.3250733
+lambda =     1.9332; f =          830.3250358
+Norm of dx 0.00068989
+----
+Improvement on iteration 60 =        0.000117818
+-----------------
+f at the beginning of new iteration,       830.3250358164
+Predicted improvement:        0.000073516
+lambda =          1; f =          830.3249007
+lambda =     1.9332; f =          830.3247940
+lambda =     3.7372; f =          830.3246412
+lambda =     7.2247; f =          830.3245445
+Norm of dx 0.00037638
+----
+Improvement on iteration 61 =        0.000491322
+-----------------
+f at the beginning of new iteration,       830.3245444945
+Predicted improvement:        0.000210123
+lambda =          1; f =          830.3242293
+lambda =     1.9332; f =          830.3241246
+Norm of dx  0.0027431
+----
+Improvement on iteration 62 =        0.000419867
+-----------------
+f at the beginning of new iteration,       830.3241246276
+Predicted improvement:        0.000009129
+lambda =          1; f =          830.3241089
+lambda =     1.9332; f =          830.3240982
+lambda =     3.7372; f =          830.3240886
+Norm of dx 0.00033754
+----
+Improvement on iteration 63 =        0.000036012
+-----------------
+f at the beginning of new iteration,       830.3240886158
+Predicted improvement:        0.000027487
+lambda =          1; f =          830.3240349
+lambda =     1.9332; f =          830.3239868
+lambda =     3.7372; f =          830.3238991
+lambda =     7.2247; f =          830.3237498
+lambda =     13.967; f =          830.3235367
+lambda =         27; f =          830.3234062
+Norm of dx  0.0002968
+----
+Improvement on iteration 64 =        0.000682367
+-----------------
+f at the beginning of new iteration,       830.3234062484
+Predicted improvement:        0.000197290
+lambda =          1; f =          830.3231494
+Norm of dx  0.0013536
+----
+Improvement on iteration 65 =        0.000256870
+-----------------
+f at the beginning of new iteration,       830.3231493785
+Predicted improvement:        0.000027186
+lambda =          1; f =          830.3231201
+Norm of dx 0.00047011
+----
+Improvement on iteration 66 =        0.000029268
+-----------------
+f at the beginning of new iteration,       830.3231201103
+Predicted improvement:        0.000001943
+lambda =          1; f =          830.3231163
+lambda =     1.9332; f =          830.3231131
+lambda =     3.7372; f =          830.3231074
+lambda =     7.2247; f =          830.3230988
+lambda =     13.967; f =          830.3230913
+Norm of dx 4.6733e-05
+----
+Improvement on iteration 67 =        0.000028830
+-----------------
+f at the beginning of new iteration,       830.3230912798
+Predicted improvement:        0.000026028
+lambda =          1; f =          830.3230399
+lambda =     1.9332; f =          830.3229934
+lambda =     3.7372; f =          830.3229073
+lambda =     7.2247; f =          830.3227554
+lambda =     13.967; f =          830.3225156
+lambda =         27; f =          830.3222537
+Norm of dx 0.00038321
+----
+Improvement on iteration 68 =        0.000837604
+-----------------
+f at the beginning of new iteration,       830.3222536761
+Predicted improvement:        0.000124705
+lambda =          1; f =          830.3221145
+Norm of dx  0.0029346
+----
+Improvement on iteration 69 =        0.000139173
+-----------------
+f at the beginning of new iteration,       830.3221145034
+Predicted improvement:        0.000006355
+lambda =          1; f =          830.3221038
+lambda =     1.9332; f =          830.3220976
+Norm of dx 0.00022953
+----
+Improvement on iteration 70 =        0.000016912
+-----------------
+f at the beginning of new iteration,       830.3220975911
+Predicted improvement:        0.000015123
+lambda =          1; f =          830.3220698
+lambda =     1.9332; f =          830.3220486
+lambda =     3.7372; f =          830.3220209
+Norm of dx 0.00039854
+----
+Improvement on iteration 71 =        0.000076711
+-----------------
+f at the beginning of new iteration,       830.3220208800
+Predicted improvement:        0.000076250
+lambda =          1; f =          830.3218822
+lambda =     1.9332; f =          830.3217791
+lambda =     3.7372; f =          830.3216522
+Norm of dx  0.0017011
+----
+Improvement on iteration 72 =        0.000368691
+-----------------
+f at the beginning of new iteration,       830.3216521893
+Predicted improvement:        0.000239941
+lambda =          1; f =          830.3212747
+lambda =     1.9332; f =          830.3211108
+Norm of dx  0.0046649
+----
+Improvement on iteration 73 =        0.000541394
+-----------------
+f at the beginning of new iteration,       830.3211107952
+Predicted improvement:        0.000079443
+lambda =          1; f =          830.3210139
+Norm of dx 0.00068829
+----
+Improvement on iteration 74 =        0.000096891
+-----------------
+f at the beginning of new iteration,       830.3210139045
+Predicted improvement:        0.000012216
+lambda =          1; f =          830.3209954
+lambda =     1.9332; f =          830.3209883
+Norm of dx 0.00033191
+----
+Improvement on iteration 75 =        0.000025598
+-----------------
+f at the beginning of new iteration,       830.3209883067
+Predicted improvement:        0.000014115
+lambda =          1; f =          830.3209604
+lambda =     1.9332; f =          830.3209350
+lambda =     3.7372; f =          830.3208873
+lambda =     7.2247; f =          830.3208008
+lambda =     13.967; f =          830.3206552
+lambda =         27; f =          830.3204538
+lambda =     52.196; f =          830.3203642
+Norm of dx 0.00015359
+----
+Improvement on iteration 76 =        0.000624119
+-----------------
+f at the beginning of new iteration,       830.3203641881
+Predicted improvement:        0.000563100
+lambda =          1; f =          830.3193173
+lambda =     1.9332; f =          830.3184869
+lambda =     3.7372; f =          830.3172835
+lambda =     7.2247; f =          830.3164649
+Norm of dx  0.0086745
+----
+Improvement on iteration 77 =        0.003899271
+-----------------
+f at the beginning of new iteration,       830.3164649170
+Predicted improvement:        0.000533804
+lambda =          1; f =          830.3158476
+Norm of dx   0.012694
+----
+Improvement on iteration 78 =        0.000617293
+-----------------
+f at the beginning of new iteration,       830.3158476237
+Predicted improvement:        0.000019430
+lambda =          1; f =          830.3158244
+Norm of dx  0.0029183
+----
+Improvement on iteration 79 =        0.000023216
+-----------------
+f at the beginning of new iteration,       830.3158244076
+Predicted improvement:        0.000005220
+lambda =          1; f =          830.3158148
+lambda =     1.9332; f =          830.3158074
+lambda =     3.7372; f =          830.3157974
+Norm of dx 0.00072417
+----
+Improvement on iteration 80 =        0.000026984
+-----------------
+f at the beginning of new iteration,       830.3157974241
+Predicted improvement:        0.000029489
+lambda =          1; f =          830.3157446
+lambda =     1.9332; f =          830.3157062
+lambda =     3.7372; f =          830.3156614
+Norm of dx  0.0018977
+----
+Improvement on iteration 81 =        0.000136011
+-----------------
+f at the beginning of new iteration,       830.3156614126
+Predicted improvement:        0.000092863
+lambda =          1; f =          830.3155080
+lambda =     1.9332; f =          830.3154215
+Norm of dx  0.0014208
+----
+Improvement on iteration 82 =        0.000239944
+-----------------
+f at the beginning of new iteration,       830.3154214684
+Predicted improvement:        0.000068825
+lambda =          1; f =          830.3153470
+Norm of dx  0.0031002
+----
+Improvement on iteration 83 =        0.000074505
+-----------------
+f at the beginning of new iteration,       830.3153469629
+Predicted improvement:        0.000001564
+lambda =          1; f =          830.3153453
+Norm of dx 0.00088589
+----
+Improvement on iteration 84 =        0.000001656
+-----------------
+f at the beginning of new iteration,       830.3153453064
+Predicted improvement:        0.000000035
+lambda =          1; f =          830.3153452
+lambda =     1.9332; f =          830.3153452
+lambda =     3.7372; f =          830.3153452
+Norm of dx 0.00010073
+----
+Improvement on iteration 85 =        0.000000098
+improvement < crit termination
+
+Final value of minus the log posterior (or likelihood):830.315345 
+
+RESULTS FROM POSTERIOR ESTIMATION
+parameters
+           prior mean     mode    s.d.  prior pstdev
+
+crhoa          0.5000   0.9530     NaN   beta 0.2000 
+crhob          0.5000   0.2218     NaN   beta 0.2000 
+crhog          0.5000   0.9796     NaN   beta 0.2000 
+crhoqs         0.5000   0.6985     NaN   beta 0.2000 
+crhoms         0.5000   0.0980     NaN   beta 0.2000 
+crhopinf       0.5000   0.8774     NaN   beta 0.2000 
+crhow          0.5000   0.9747     NaN   beta 0.2000 
+cmap           0.5000   0.9715     NaN   beta 0.2000 
+cmaw           0.5000   0.9147     NaN   beta 0.2000 
+csadjcost      4.0000   5.2395     NaN   norm 1.5000 
+csigma         1.5000   1.3899     NaN   norm 0.3750 
+chabb          0.7000   0.6993     NaN   beta 0.1000 
+cprobw         0.5000   0.7783     NaN   beta 0.1000 
+csigl          2.0000   1.9910     NaN   norm 0.7500 
+cprobp         0.5000   0.7393     NaN   beta 0.1000 
+cindw          0.5000   0.5527     NaN   beta 0.1500 
+cindp          0.5000   0.3417     NaN   beta 0.1500 
+czcap          0.5000   0.5294     NaN   beta 0.1500 
+cfc            1.2500   1.6105     NaN   norm 0.1250 
+crpi           1.5000   1.9658     NaN   norm 0.2500 
+crr            0.7500   0.8302     NaN   beta 0.1000 
+cry            0.1250   0.0911     NaN   norm 0.0500 
+crdy           0.1250   0.2384     NaN   norm 0.0500 
+constepinf     0.6250   0.7136     NaN   gamm 0.1000 
+constebeta     0.2500   0.1443     NaN   gamm 0.1000 
+constelab      0.0000   0.7377     NaN   norm 2.0000 
+ctrend         0.4000   0.4290     NaN   norm 0.1000 
+cgy            0.5000   0.5269     NaN   norm 0.2500 
+calfa          0.3000   0.1949     NaN   norm 0.0500 
+
+standard deviation of shocks
+           prior mean     mode    s.d.  prior pstdev
+
+ea             0.1000   0.4541     NaN   invg 2.0000 
+eb             0.1000   0.2344     NaN   invg 2.0000 
+eg             0.1000   0.5200     NaN   invg 2.0000 
+eqs            0.1000   0.4645     NaN   invg 2.0000 
+em             0.1000   0.2410     NaN   invg 2.0000 
+epinf          0.1000   0.2146     NaN   invg 2.0000 
+ew             0.1000   0.2378     NaN   invg 2.0000 
+
+Total computing time : 0h00m06s
+Note: 33 warning(s) encountered in the preprocessor
+Note: warning(s) encountered in MATLAB/Octave code
+Starting Dynare (version 6.3).
+Calling Dynare with arguments: -DMC=4 -DMF="base_from_FT_orig_point_mode" -DMH=0 -DNB=1 -DJS=0.2 noclearall nolog
+Starting preprocessing of the model file ...
+WARNING: in the 'steady_state_model' block, variable 'ewma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'epinfma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcapf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'cf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'invef' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'yf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'labf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'wf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rrf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'mc' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcap' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'k' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'c' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'inve' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'y' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'lab' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'w' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'r' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'a' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'b' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'g' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'qs' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'ms' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'spinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'sw' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kpf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kp' is not assigned a value
+Found 40 equation(s).
+Evaluating expressions...
+Computing static model derivatives (order 1).
+Normalizing the static model...
+Finding the optimal block decomposition of the static model...
+11 block(s) found:
+  9 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 13 feedback variable(s).
+Computing dynamic model derivatives (order 2).
+Normalizing the dynamic model...
+Finding the optimal block decomposition of the dynamic model...
+4 block(s) found:
+  2 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 12 feedback variable(s).
+Preprocessing completed.
+Preprocessing time: 0h00m00s.
+
+[Warning: Some of the parameters have no value (ccs, cinvs, crdpi) when using
+initial_estimation_checks. If these parameters are not initialized in a
+steadystate file or a steady_state_model-block, Dynare may not be able to solve
+the model. Note that simul, perfect_foresight_setup, and
+perfect_foresight_solver do not automatically call the steady state file.] 
+Initial value of the log posterior (or likelihood): -852.9505
+-----------------
+f at the beginning of new iteration,       852.9504671616
+Predicted improvement:        2.145214310
+lambda =          1; f =          849.2444472
+lambda =     1.9332; f =          846.8670189
+lambda =     3.7372; f =          845.4589304
+Norm of dx   0.020713
+----
+Improvement on iteration 1 =        7.491536719
+-----------------
+f at the beginning of new iteration,       845.4589304428
+Predicted improvement:       12.603457605
+lambda =          1; f =          855.9455214
+lambda =    0.33333; f =          839.8216164
+Norm of dx    0.12373
+----
+Improvement on iteration 2 =        5.637314035
+-----------------
+f at the beginning of new iteration,       839.8216164073
+Predicted improvement:       18.896096423
+lambda =          1; f =         1001.6150094
+lambda =    0.33333; f =          833.4465432
+Norm of dx    0.20267
+----
+Improvement on iteration 3 =        6.375073172
+-----------------
+f at the beginning of new iteration,       833.4465432351
+Predicted improvement:       11.803880149
+lambda =          1; f =          837.3141787
+lambda =    0.33333; f =          828.8741306
+Norm of dx    0.11393
+----
+Improvement on iteration 4 =        4.572412655
+-----------------
+f at the beginning of new iteration,       828.8741305798
+Predicted improvement:        7.129109628
+lambda =          1; f =          820.9478544
+Norm of dx   0.052868
+----
+Improvement on iteration 5 =        7.926276144
+-----------------
+f at the beginning of new iteration,       820.9478544356
+Predicted improvement:        5.632011557
+lambda =          1; f =          817.9449440
+lambda =    0.33333; f =          818.0614365
+lambda =    0.64439; f =          817.0174249
+Norm of dx   0.070089
+----
+Improvement on iteration 6 =        3.930429495
+-----------------
+f at the beginning of new iteration,       817.0174249410
+Predicted improvement:        2.061067553
+lambda =          1; f =          814.2323896
+Norm of dx   0.028674
+----
+Improvement on iteration 7 =        2.785035325
+-----------------
+f at the beginning of new iteration,       814.2323896163
+Predicted improvement:        1.521966565
+lambda =          1; f =          812.7958285
+Norm of dx   0.027239
+----
+Improvement on iteration 8 =        1.436561104
+-----------------
+f at the beginning of new iteration,       812.7958285124
+Predicted improvement:        0.758915718
+lambda =          1; f =          814.6173646
+lambda =    0.33333; f =          812.5585512
+Norm of dx   0.024906
+----
+Improvement on iteration 9 =        0.237277291
+-----------------
+f at the beginning of new iteration,       812.5585512212
+Predicted improvement:        0.556863176
+lambda =          1; f =          812.0521738
+Norm of dx   0.012635
+----
+Improvement on iteration 10 =        0.506377441
+-----------------
+f at the beginning of new iteration,       812.0521737802
+Predicted improvement:        0.490443949
+lambda =          1; f =          811.8163431
+lambda =    0.33333; f =          811.8081986
+lambda =    0.64439; f =          811.7298586
+Norm of dx    0.02144
+----
+Improvement on iteration 11 =        0.322315229
+-----------------
+f at the beginning of new iteration,       811.7298585509
+Predicted improvement:        0.298416157
+lambda =          1; f =          811.2067898
+lambda =     1.9332; f =          810.8633458
+lambda =     3.7372; f =          810.7003242
+Norm of dx   0.013033
+----
+Improvement on iteration 12 =        1.029534366
+-----------------
+f at the beginning of new iteration,       810.7003241853
+Predicted improvement:        0.536189843
+lambda =          1; f =          810.2948458
+Norm of dx   0.014906
+----
+Improvement on iteration 13 =        0.405478434
+-----------------
+f at the beginning of new iteration,       810.2948457517
+Predicted improvement:        0.221453396
+lambda =          1; f =          809.9556688
+lambda =     1.9332; f =          809.8365104
+Norm of dx   0.012157
+----
+Improvement on iteration 14 =        0.458335305
+-----------------
+f at the beginning of new iteration,       809.8365104471
+Predicted improvement:        0.146739927
+lambda =          1; f =          809.6123212
+lambda =     1.9332; f =          809.5350983
+Norm of dx   0.013148
+----
+Improvement on iteration 15 =        0.301412191
+-----------------
+f at the beginning of new iteration,       809.5350982565
+Predicted improvement:        0.116945654
+lambda =          1; f =          809.3464620
+lambda =     1.9332; f =          809.2504691
+Norm of dx  0.0083621
+----
+Improvement on iteration 16 =        0.284629153
+-----------------
+f at the beginning of new iteration,       809.2504691037
+Predicted improvement:        0.109385699
+lambda =          1; f =          809.0884877
+lambda =     1.9332; f =          809.0374330
+Norm of dx   0.011169
+----
+Improvement on iteration 17 =        0.213036087
+-----------------
+f at the beginning of new iteration,       809.0374330166
+Predicted improvement:        0.070714575
+lambda =          1; f =          808.9166019
+lambda =     1.9332; f =          808.8396119
+lambda =     3.7372; f =          808.7843593
+Norm of dx  0.0079107
+----
+Improvement on iteration 18 =        0.253073701
+-----------------
+f at the beginning of new iteration,       808.7843593159
+Predicted improvement:        0.091099162
+lambda =          1; f =          808.6757073
+Norm of dx   0.009124
+----
+Improvement on iteration 19 =        0.108652040
+-----------------
+f at the beginning of new iteration,       808.6757072763
+Predicted improvement:        0.073628793
+lambda =          1; f =          808.5915550
+Norm of dx    0.01247
+----
+Improvement on iteration 20 =        0.084152244
+-----------------
+f at the beginning of new iteration,       808.5915550322
+Predicted improvement:        0.023633843
+lambda =          1; f =          808.5537832
+lambda =     1.9332; f =          808.5359758
+Norm of dx  0.0047911
+----
+Improvement on iteration 21 =        0.055579204
+-----------------
+f at the beginning of new iteration,       808.5359758284
+Predicted improvement:        0.032037192
+lambda =          1; f =          808.4820039
+lambda =     1.9332; f =          808.4496425
+Norm of dx  0.0062617
+----
+Improvement on iteration 22 =        0.086333306
+-----------------
+f at the beginning of new iteration,       808.4496425223
+Predicted improvement:        0.054917025
+lambda =          1; f =          808.3691529
+lambda =     1.9332; f =          808.3459062
+Norm of dx   0.013614
+----
+Improvement on iteration 23 =        0.103736323
+-----------------
+f at the beginning of new iteration,       808.3459061996
+Predicted improvement:        0.033861071
+lambda =          1; f =          808.2849667
+lambda =     1.9332; f =          808.2400156
+lambda =     3.7372; f =          808.1851808
+Norm of dx  0.0067842
+----
+Improvement on iteration 24 =        0.160725443
+-----------------
+f at the beginning of new iteration,       808.1851807567
+Predicted improvement:        0.057268272
+lambda =          1; f =          808.1034309
+lambda =     1.9332; f =          808.0850445
+Norm of dx   0.021462
+----
+Improvement on iteration 25 =        0.100136232
+-----------------
+f at the beginning of new iteration,       808.0850445244
+Predicted improvement:        0.020268227
+lambda =          1; f =          808.0545818
+lambda =     1.9332; f =          808.0444634
+Norm of dx  0.0030153
+----
+Improvement on iteration 26 =        0.040581117
+-----------------
+f at the beginning of new iteration,       808.0444634076
+Predicted improvement:        0.011160001
+lambda =          1; f =          808.0273874
+lambda =     1.9332; f =          808.0208879
+Norm of dx  0.0026163
+----
+Improvement on iteration 27 =        0.023575510
+-----------------
+f at the beginning of new iteration,       808.0208878973
+Predicted improvement:        0.008775832
+lambda =          1; f =          808.0071793
+lambda =     1.9332; f =          808.0012271
+Norm of dx  0.0057939
+----
+Improvement on iteration 28 =        0.019660812
+-----------------
+f at the beginning of new iteration,       808.0012270854
+Predicted improvement:        0.006960151
+lambda =          1; f =          807.9894907
+lambda =     1.9332; f =          807.9825072
+Norm of dx  0.0028427
+----
+Improvement on iteration 29 =        0.018719887
+-----------------
+f at the beginning of new iteration,       807.9825071983
+Predicted improvement:        0.014161154
+lambda =          1; f =          807.9603628
+lambda =     1.9332; f =          807.9509710
+Norm of dx  0.0061615
+----
+Improvement on iteration 30 =        0.031536153
+-----------------
+f at the beginning of new iteration,       807.9509710451
+Predicted improvement:        0.013451511
+lambda =          1; f =          807.9278984
+lambda =     1.9332; f =          807.9133954
+lambda =     3.7372; f =          807.9049915
+Norm of dx  0.0055831
+----
+Improvement on iteration 31 =        0.045979530
+-----------------
+f at the beginning of new iteration,       807.9049915151
+Predicted improvement:        0.015715501
+lambda =          1; f =          807.8792105
+lambda =     1.9332; f =          807.8651587
+Norm of dx  0.0048462
+----
+Improvement on iteration 32 =        0.039832854
+-----------------
+f at the beginning of new iteration,       807.8651586608
+Predicted improvement:        0.020426054
+lambda =          1; f =          807.8334621
+lambda =     1.9332; f =          807.8202037
+Norm of dx   0.013507
+----
+Improvement on iteration 33 =        0.044954994
+-----------------
+f at the beginning of new iteration,       807.8202036665
+Predicted improvement:        0.014964000
+lambda =          1; f =          807.7965178
+lambda =     1.9332; f =          807.7857937
+Norm of dx   0.010859
+----
+Improvement on iteration 34 =        0.034410006
+-----------------
+f at the beginning of new iteration,       807.7857936602
+Predicted improvement:        0.006992572
+lambda =          1; f =          807.7763006
+Norm of dx   0.003173
+----
+Improvement on iteration 35 =        0.009493100
+-----------------
+f at the beginning of new iteration,       807.7763005598
+Predicted improvement:        0.004128801
+lambda =          1; f =          807.7702044
+lambda =     1.9332; f =          807.7685159
+Norm of dx  0.0033424
+----
+Improvement on iteration 36 =        0.007784636
+-----------------
+f at the beginning of new iteration,       807.7685159240
+Predicted improvement:        0.003373501
+lambda =          1; f =          807.7623124
+lambda =     1.9332; f =          807.7574903
+lambda =     3.7372; f =          807.7508107
+lambda =     7.2247; f =          807.7477472
+Norm of dx  0.0019126
+----
+Improvement on iteration 37 =        0.020768718
+-----------------
+f at the beginning of new iteration,       807.7477472060
+Predicted improvement:        0.010880991
+lambda =          1; f =          807.7311510
+lambda =     1.9332; f =          807.7249629
+Norm of dx  0.0056025
+----
+Improvement on iteration 38 =        0.022784269
+-----------------
+f at the beginning of new iteration,       807.7249629368
+Predicted improvement:        0.007529653
+lambda =          1; f =          807.7125405
+lambda =     1.9332; f =          807.7057306
+Norm of dx  0.0072358
+----
+Improvement on iteration 39 =        0.019232315
+-----------------
+f at the beginning of new iteration,       807.7057306216
+Predicted improvement:        0.008637920
+lambda =          1; f =          807.6924885
+lambda =     1.9332; f =          807.6873843
+Norm of dx  0.0091731
+----
+Improvement on iteration 40 =        0.018346366
+-----------------
+f at the beginning of new iteration,       807.6873842551
+Predicted improvement:        0.006779687
+lambda =          1; f =          807.6760294
+lambda =     1.9332; f =          807.6694210
+Norm of dx  0.0035815
+----
+Improvement on iteration 41 =        0.017963266
+-----------------
+f at the beginning of new iteration,       807.6694209888
+Predicted improvement:        0.007042326
+lambda =          1; f =          807.6597339
+Norm of dx  0.0048974
+----
+Improvement on iteration 42 =        0.009687124
+-----------------
+f at the beginning of new iteration,       807.6597338653
+Predicted improvement:        0.004546977
+lambda =          1; f =          807.6530125
+lambda =     1.9332; f =          807.6510805
+Norm of dx  0.0048877
+----
+Improvement on iteration 43 =        0.008653405
+-----------------
+f at the beginning of new iteration,       807.6510804604
+Predicted improvement:        0.002359145
+lambda =          1; f =          807.6472182
+lambda =     1.9332; f =          807.6451398
+Norm of dx  0.0014001
+----
+Improvement on iteration 44 =        0.005940668
+-----------------
+f at the beginning of new iteration,       807.6451397925
+Predicted improvement:        0.001785633
+lambda =          1; f =          807.6423296
+lambda =     1.9332; f =          807.6410526
+Norm of dx  0.0022108
+----
+Improvement on iteration 45 =        0.004087156
+-----------------
+f at the beginning of new iteration,       807.6410526363
+Predicted improvement:        0.002397446
+lambda =          1; f =          807.6366584
+lambda =     1.9332; f =          807.6332501
+lambda =     3.7372; f =          807.6285486
+Norm of dx  0.0028057
+----
+Improvement on iteration 46 =        0.012504028
+-----------------
+f at the beginning of new iteration,       807.6285486078
+Predicted improvement:        0.008985295
+lambda =          1; f =          807.6154369
+lambda =     1.9332; f =          807.6118407
+Norm of dx   0.010679
+----
+Improvement on iteration 47 =        0.016707954
+-----------------
+f at the beginning of new iteration,       807.6118406535
+Predicted improvement:        0.004520733
+lambda =          1; f =          807.6038840
+lambda =     1.9332; f =          807.5984232
+lambda =     3.7372; f =          807.5932632
+Norm of dx   0.001558
+----
+Improvement on iteration 48 =        0.018577483
+-----------------
+f at the beginning of new iteration,       807.5932631707
+Predicted improvement:        0.005815163
+lambda =          1; f =          807.5844851
+lambda =     1.9332; f =          807.5814032
+Norm of dx  0.0091037
+----
+Improvement on iteration 49 =        0.011859923
+-----------------
+f at the beginning of new iteration,       807.5814032479
+Predicted improvement:        0.002059732
+lambda =          1; f =          807.5786174
+Norm of dx  0.0038915
+----
+Improvement on iteration 50 =        0.002785801
+-----------------
+f at the beginning of new iteration,       807.5786174472
+Predicted improvement:        0.001540411
+lambda =          1; f =          807.5761318
+lambda =     1.9332; f =          807.5748644
+Norm of dx  0.0025153
+----
+Improvement on iteration 51 =        0.003753058
+-----------------
+f at the beginning of new iteration,       807.5748643897
+Predicted improvement:        0.002249114
+lambda =          1; f =          807.5710362
+lambda =     1.9332; f =          807.5686720
+lambda =     3.7372; f =          807.5674194
+Norm of dx  0.0031151
+----
+Improvement on iteration 52 =        0.007445035
+-----------------
+f at the beginning of new iteration,       807.5674193551
+Predicted improvement:        0.002606171
+lambda =          1; f =          807.5631359
+lambda =     1.9332; f =          807.5608307
+Norm of dx  0.0017666
+----
+Improvement on iteration 53 =        0.006588669
+-----------------
+f at the beginning of new iteration,       807.5608306865
+Predicted improvement:        0.003244904
+lambda =          1; f =          807.5551880
+lambda =     1.9332; f =          807.5514494
+lambda =     3.7372; f =          807.5484170
+Norm of dx  0.0042018
+----
+Improvement on iteration 54 =        0.012413696
+-----------------
+f at the beginning of new iteration,       807.5484169902
+Predicted improvement:        0.008005039
+lambda =          1; f =          807.5335983
+lambda =     1.9332; f =          807.5218641
+lambda =     3.7372; f =          807.5048779
+lambda =     7.2247; f =          807.4931588
+Norm of dx    0.01047
+----
+Improvement on iteration 55 =        0.055258157
+-----------------
+f at the beginning of new iteration,       807.4931588327
+Predicted improvement:        0.002204019
+lambda =          1; f =          807.4901863
+Norm of dx  0.0059007
+----
+Improvement on iteration 56 =        0.002972507
+-----------------
+f at the beginning of new iteration,       807.4901863259
+Predicted improvement:        0.001407176
+lambda =          1; f =          807.4878464
+lambda =     1.9332; f =          807.4865490
+Norm of dx  0.0030336
+----
+Improvement on iteration 57 =        0.003637337
+-----------------
+f at the beginning of new iteration,       807.4865489887
+Predicted improvement:        0.002948213
+lambda =          1; f =          807.4811812
+lambda =     1.9332; f =          807.4771494
+lambda =     3.7372; f =          807.4720316
+Norm of dx  0.0036377
+----
+Improvement on iteration 58 =        0.014517429
+-----------------
+f at the beginning of new iteration,       807.4720315595
+Predicted improvement:        0.011904755
+lambda =          1; f =          807.4520141
+lambda =     1.9332; f =          807.4402148
+Norm of dx   0.020576
+----
+Improvement on iteration 59 =        0.031816780
+-----------------
+f at the beginning of new iteration,       807.4402147799
+Predicted improvement:        0.014424920
+lambda =          1; f =          807.4221036
+Norm of dx    0.03492
+----
+Improvement on iteration 60 =        0.018111194
+-----------------
+f at the beginning of new iteration,       807.4221035860
+Predicted improvement:        0.003240394
+lambda =          1; f =          807.4176918
+Norm of dx    0.01105
+----
+Improvement on iteration 61 =        0.004411829
+-----------------
+f at the beginning of new iteration,       807.4176917569
+Predicted improvement:        0.002119629
+lambda =          1; f =          807.4143803
+lambda =     1.9332; f =          807.4129118
+Norm of dx  0.0063794
+----
+Improvement on iteration 62 =        0.004779916
+-----------------
+f at the beginning of new iteration,       807.4129118410
+Predicted improvement:        0.002326285
+lambda =          1; f =          807.4088637
+lambda =     1.9332; f =          807.4061645
+lambda =     3.7372; f =          807.4038794
+Norm of dx  0.0035087
+----
+Improvement on iteration 63 =        0.009032441
+-----------------
+f at the beginning of new iteration,       807.4038793998
+Predicted improvement:        0.002005267
+lambda =          1; f =          807.4007666
+lambda =     1.9332; f =          807.3995345
+Norm of dx  0.0043673
+----
+Improvement on iteration 64 =        0.004344896
+-----------------
+f at the beginning of new iteration,       807.3995345041
+Predicted improvement:        0.001593897
+lambda =          1; f =          807.3964227
+lambda =     1.9332; f =          807.3936617
+lambda =     3.7372; f =          807.3887168
+lambda =     7.2247; f =          807.3806362
+lambda =     13.967; f =          807.3706242
+Norm of dx  0.0021441
+----
+Improvement on iteration 65 =        0.028910287
+-----------------
+f at the beginning of new iteration,       807.3706242167
+Predicted improvement:        0.028385748
+lambda =          1; f =          807.3215505
+lambda =     1.9332; f =          807.2895975
+lambda =     3.7372; f =          807.2657323
+Norm of dx   0.053924
+----
+Improvement on iteration 66 =        0.104891929
+-----------------
+f at the beginning of new iteration,       807.2657322880
+Predicted improvement:        0.029255693
+lambda =          1; f =          807.2657323
+lambda =    0.33333; f =          807.2657323
+lambda =    0.11111; f =          807.2657323
+lambda =   0.037037; f =          807.2635990
+lambda =   0.071599; f =          807.2657323
+lambda =   0.048211; f =          807.2629669
+lambda =   0.061123; f =          807.2657323
+lambda =   0.053011; f =          807.2657323
+lambda =   0.048671; f =          807.2629411
+lambda =    0.05123; f =          807.2657323
+lambda =   0.049679; f =          807.2628843
+lambda =   0.050604; f =          807.2657323
+lambda =   0.050047; f =          807.2657323
+Norm of dx   0.034395
+Cliff.  Perturbing search direction.
+Predicted improvement:        0.204427674
+lambda =          1; f =          807.2657356
+lambda =    0.33333; f =          807.2657327
+lambda =    0.11111; f =          807.2657323
+lambda =   0.037037; f =          807.2657323
+lambda =   0.012346; f =          807.2657323
+lambda =  0.0041152; f =          807.2640947
+lambda =  0.0079555; f =          807.2657323
+lambda =  0.0053568; f =          807.2636184
+lambda =  0.0067914; f =          807.2657323
+lambda =  0.0058901; f =          807.2657323
+lambda =  0.0054079; f =          807.2635990
+lambda =  0.0056923; f =          807.2634911
+lambda =  0.0059916; f =          807.2657323
+lambda =  0.0058102; f =          807.2657323
+lambda =   0.005704; f =          807.2634867
+lambda =  0.0057675; f =          807.2634626
+lambda =  0.0058317; f =          807.2657323
+Norm of dx   0.086426
+Cliff again.  Try traversing
+Predicted improvement:        0.096552919
+lambda =          1; f =          807.2657323
+lambda =    0.33333; f =          808.0849451
+lambda =    0.11111; f =          807.3454253
+lambda =   0.037037; f =          807.2702153
+lambda =   0.012346; f =          807.2647436
+Norm of dx    0.43944
+----
+Improvement on iteration 67 =        0.002847982
+back and forth on step length never finished
+-----------------
+f at the beginning of new iteration,       807.2628843062
+Predicted improvement:        0.029255693
+lambda =          1; f =          807.2628844
+lambda =    0.33333; f =          807.2628843
+lambda =    0.11111; f =          807.2628843
+lambda =   0.037037; f =          807.2628843
+lambda =   0.012346; f =          807.2628843
+lambda =  0.0041152; f =          807.2628843
+lambda =  0.0013717; f =          807.2628843
+lambda = 0.00045725; f =          807.2628843
+Norm of dx   0.034395
+----
+Improvement on iteration 68 =        0.000000000
+improvement < crit termination
+
+Final value of minus the log posterior (or likelihood):807.262884 
+
+RESULTS FROM POSTERIOR ESTIMATION
+parameters
+           prior mean     mode    s.d.  prior pstdev
+
+crhoa          0.5000   0.9573     NaN   beta 0.2000 
+crhob          0.5000   0.2094     NaN   beta 0.2000 
+crhog          0.5000   0.9815     NaN   beta 0.2000 
+crhoqs         0.5000   0.7253     NaN   beta 0.2000 
+crhoms         0.5000   0.2980     NaN   beta 0.2000 
+crhopinf       0.5000   0.8918     NaN   beta 0.2000 
+crhow          0.5000   0.8717     NaN   beta 0.2000 
+cmap           0.5000   0.7631     NaN   beta 0.2000 
+cmaw           0.5000   0.8400     NaN   beta 0.2000 
+csadjcost      4.0000   5.6244     NaN   norm 1.5000 
+csigma         1.5000   1.4080     NaN   norm 0.3750 
+chabb          0.7000   0.7437     NaN   beta 0.1000 
+cprobw         0.5000   0.9500     NaN   beta 0.1000 
+csigl          2.0000   2.3163     NaN   norm 0.7500 
+cprobp         0.5000   0.7167     NaN   beta 0.1000 
+cindw          0.5000   0.5237     NaN   beta 0.1500 
+cindp          0.5000   0.1824     NaN   beta 0.1500 
+czcap          0.5000   0.5788     NaN   beta 0.1500 
+cfc            1.2500   1.6707     NaN   norm 0.1250 
+crpi           1.5000   1.7552     NaN   norm 0.2500 
+crr            0.7500   0.8591     NaN   beta 0.1000 
+cry            0.1250   0.0568     NaN   norm 0.0500 
+crdy           0.1250   0.2167     NaN   norm 0.0500 
+constepinf     0.6250   0.7502     NaN   gamm 0.1000 
+constebeta     0.2500   0.1719     NaN   gamm 0.1000 
+constelab      0.0000   0.4206     NaN   norm 2.0000 
+ctrend         0.4000   0.4288     NaN   norm 0.1000 
+cgy            0.5000   0.5227     NaN   norm 0.2500 
+calfa          0.3000   0.2053     NaN   norm 0.0500 
+
+standard deviation of shocks
+           prior mean     mode    s.d.  prior pstdev
+
+ea             0.1000   0.4445     NaN   invg 2.0000 
+eb             0.1000   0.2431     NaN   invg 2.0000 
+eg             0.1000   0.5242     NaN   invg 2.0000 
+eqs            0.1000   0.4522     NaN   invg 2.0000 
+em             0.1000   0.2452     NaN   invg 2.0000 
+epinf          0.1000   0.1440     NaN   invg 2.0000 
+ew             0.1000   0.2354     NaN   invg 2.0000 
+
+Total computing time : 0h00m08s
+Note: 33 warning(s) encountered in the preprocessor
+Note: warning(s) encountered in MATLAB/Octave code
+[check] IRF mode from FT_orig_point: file fval 807.2629, here -(LL+lnprior+logK) 807.2629
+Starting Dynare (version 6.3).
+Calling Dynare with arguments: -DMC=4 -DMF="base_from_FT_alt_point_mode" -DMH=0 -DNB=1 -DJS=0.2 noclearall nolog
+Starting preprocessing of the model file ...
+WARNING: in the 'steady_state_model' block, variable 'ewma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'epinfma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcapf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'cf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'invef' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'yf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'labf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'wf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rrf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'mc' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcap' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'k' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'c' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'inve' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'y' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'lab' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'w' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'r' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'a' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'b' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'g' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'qs' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'ms' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'spinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'sw' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kpf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kp' is not assigned a value
+Found 40 equation(s).
+Evaluating expressions...
+Computing static model derivatives (order 1).
+Normalizing the static model...
+Finding the optimal block decomposition of the static model...
+11 block(s) found:
+  9 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 13 feedback variable(s).
+Computing dynamic model derivatives (order 2).
+Normalizing the dynamic model...
+Finding the optimal block decomposition of the dynamic model...
+4 block(s) found:
+  2 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 12 feedback variable(s).
+Preprocessing completed.
+Preprocessing time: 0h00m00s.
+
+[Warning: Some of the parameters have no value (ccs, cinvs, crdpi) when using
+initial_estimation_checks. If these parameters are not initialized in a
+steadystate file or a steady_state_model-block, Dynare may not be able to solve
+the model. Note that simul, perfect_foresight_setup, and
+perfect_foresight_solver do not automatically call the steady state file.] 
+Initial value of the log posterior (or likelihood): -846.6833
+-----------------
+f at the beginning of new iteration,       846.6832839660
+Predicted improvement:        3.043613485
+lambda =          1; f =          841.5533588
+lambda =     1.9332; f =          838.7370563
+Norm of dx   0.024672
+----
+Improvement on iteration 1 =        7.946227705
+-----------------
+f at the beginning of new iteration,       838.7370562610
+Predicted improvement:       15.672807705
+lambda =          1; f =          916.9966272
+lambda =    0.33333; f =          833.0678266
+Norm of dx    0.15164
+----
+Improvement on iteration 2 =        5.669229625
+-----------------
+f at the beginning of new iteration,       833.0678266357
+Predicted improvement:       19.780910376
+lambda =          1; f =          868.2661733
+lambda =    0.33333; f =          826.2603951
+Norm of dx    0.20673
+----
+Improvement on iteration 3 =        6.807431489
+-----------------
+f at the beginning of new iteration,       826.2603951470
+Predicted improvement:        4.312855148
+lambda =          1; f =          823.2438379
+Norm of dx   0.034202
+----
+Improvement on iteration 4 =        3.016557259
+-----------------
+f at the beginning of new iteration,       823.2438378877
+Predicted improvement:        5.565941013
+lambda =          1; f =          821.9687981
+lambda =    0.33333; f =          820.6082596
+lambda =    0.64439; f =          820.0994005
+Norm of dx   0.045142
+----
+Improvement on iteration 5 =        3.144437380
+-----------------
+f at the beginning of new iteration,       820.0994005080
+Predicted improvement:        1.832938198
+lambda =          1; f =          818.4401843
+Norm of dx     0.0201
+----
+Improvement on iteration 6 =        1.659216192
+-----------------
+f at the beginning of new iteration,       818.4401843161
+Predicted improvement:        1.262290583
+lambda =          1; f =          816.8436089
+Norm of dx   0.027451
+----
+Improvement on iteration 7 =        1.596575447
+-----------------
+f at the beginning of new iteration,       816.8436088689
+Predicted improvement:        0.779457831
+lambda =          1; f =          816.1215434
+Norm of dx   0.021648
+----
+Improvement on iteration 8 =        0.722065429
+-----------------
+f at the beginning of new iteration,       816.1215434396
+Predicted improvement:        0.627738268
+lambda =          1; f =          815.7608512
+lambda =    0.33333; f =          815.7780728
+lambda =    0.64439; f =          815.6299201
+Norm of dx   0.021703
+----
+Improvement on iteration 9 =        0.491623345
+-----------------
+f at the beginning of new iteration,       815.6299200944
+Predicted improvement:        0.477591224
+lambda =          1; f =          814.9407708
+lambda =     1.9332; f =          814.7466038
+Norm of dx   0.016516
+----
+Improvement on iteration 10 =        0.883316246
+-----------------
+f at the beginning of new iteration,       814.7466038479
+Predicted improvement:        0.440157998
+lambda =          1; f =          814.0741195
+lambda =     1.9332; f =          813.7982014
+Norm of dx   0.016659
+----
+Improvement on iteration 11 =        0.948402473
+-----------------
+f at the beginning of new iteration,       813.7982013750
+Predicted improvement:        0.508334229
+lambda =          1; f =          813.2265640
+Norm of dx   0.032657
+----
+Improvement on iteration 12 =        0.571637335
+-----------------
+f at the beginning of new iteration,       813.2265640396
+Predicted improvement:        0.228248644
+lambda =          1; f =          812.9225469
+Norm of dx   0.012568
+----
+Improvement on iteration 13 =        0.304017174
+-----------------
+f at the beginning of new iteration,       812.9225468652
+Predicted improvement:        0.251431229
+lambda =          1; f =          812.6035056
+Norm of dx   0.018441
+----
+Improvement on iteration 14 =        0.319041290
+-----------------
+f at the beginning of new iteration,       812.6035055749
+Predicted improvement:        0.175658818
+lambda =          1; f =          812.3372373
+lambda =     1.9332; f =          812.2429168
+Norm of dx   0.015045
+----
+Improvement on iteration 15 =        0.360588790
+-----------------
+f at the beginning of new iteration,       812.2429167846
+Predicted improvement:        0.164998799
+lambda =          1; f =          812.0025551
+lambda =     1.9332; f =          811.9385520
+Norm of dx   0.010184
+----
+Improvement on iteration 16 =        0.304364801
+-----------------
+f at the beginning of new iteration,       811.9385519832
+Predicted improvement:        0.157321160
+lambda =          1; f =          811.7622121
+Norm of dx   0.014716
+----
+Improvement on iteration 17 =        0.176339866
+-----------------
+f at the beginning of new iteration,       811.7622121170
+Predicted improvement:        0.058617523
+lambda =          1; f =          811.6665564
+lambda =     1.9332; f =          811.6144493
+Norm of dx  0.0082381
+----
+Improvement on iteration 18 =        0.147762772
+-----------------
+f at the beginning of new iteration,       811.6144493447
+Predicted improvement:        0.055391080
+lambda =          1; f =          811.5382513
+Norm of dx   0.012046
+----
+Improvement on iteration 19 =        0.076198060
+-----------------
+f at the beginning of new iteration,       811.5382512844
+Predicted improvement:        0.037095454
+lambda =          1; f =          811.4835878
+lambda =     1.9332; f =          811.4679445
+Norm of dx  0.0091248
+----
+Improvement on iteration 20 =        0.070306798
+-----------------
+f at the beginning of new iteration,       811.4679444861
+Predicted improvement:        0.028330888
+lambda =          1; f =          811.4195472
+lambda =     1.9332; f =          811.3892398
+lambda =     3.7372; f =          811.3709280
+Norm of dx   0.003845
+----
+Improvement on iteration 21 =        0.097016460
+-----------------
+f at the beginning of new iteration,       811.3709280261
+Predicted improvement:        0.034845282
+lambda =          1; f =          811.3253850
+Norm of dx  0.0048307
+----
+Improvement on iteration 22 =        0.045542993
+-----------------
+f at the beginning of new iteration,       811.3253850329
+Predicted improvement:        0.023631973
+lambda =          1; f =          811.2869700
+lambda =     1.9332; f =          811.2670888
+Norm of dx  0.0062984
+----
+Improvement on iteration 23 =        0.058296218
+-----------------
+f at the beginning of new iteration,       811.2670888147
+Predicted improvement:        0.030711998
+lambda =          1; f =          811.2202955
+lambda =     1.9332; f =          811.2030404
+Norm of dx   0.010217
+----
+Improvement on iteration 24 =        0.064048414
+-----------------
+f at the beginning of new iteration,       811.2030404009
+Predicted improvement:        0.016607796
+lambda =          1; f =          811.1798240
+Norm of dx  0.0039678
+----
+Improvement on iteration 25 =        0.023216378
+-----------------
+f at the beginning of new iteration,       811.1798240225
+Predicted improvement:        0.015593011
+lambda =          1; f =          811.1576967
+lambda =     1.9332; f =          811.1533478
+Norm of dx  0.0046045
+----
+Improvement on iteration 26 =        0.026476183
+-----------------
+f at the beginning of new iteration,       811.1533478394
+Predicted improvement:        0.014025775
+lambda =          1; f =          811.1298070
+lambda =     1.9332; f =          811.1158575
+Norm of dx     0.0032
+----
+Improvement on iteration 27 =        0.037490376
+-----------------
+f at the beginning of new iteration,       811.1158574635
+Predicted improvement:        0.028478633
+lambda =          1; f =          811.0776616
+Norm of dx   0.012676
+----
+Improvement on iteration 28 =        0.038195817
+-----------------
+f at the beginning of new iteration,       811.0776616461
+Predicted improvement:        0.014723810
+lambda =          1; f =          811.0566119
+lambda =     1.9332; f =          811.0517856
+Norm of dx   0.011537
+----
+Improvement on iteration 29 =        0.025876013
+-----------------
+f at the beginning of new iteration,       811.0517856334
+Predicted improvement:        0.009336782
+lambda =          1; f =          811.0351938
+lambda =     1.9332; f =          811.0234836
+lambda =     3.7372; f =          811.0112521
+Norm of dx  0.0018112
+----
+Improvement on iteration 30 =        0.040533547
+-----------------
+f at the beginning of new iteration,       811.0112520868
+Predicted improvement:        0.015617554
+lambda =          1; f =          810.9871045
+lambda =     1.9332; f =          810.9771234
+Norm of dx  0.0095768
+----
+Improvement on iteration 31 =        0.034128677
+-----------------
+f at the beginning of new iteration,       810.9771234100
+Predicted improvement:        0.012441440
+lambda =          1; f =          810.9584248
+lambda =     1.9332; f =          810.9520893
+Norm of dx  0.0093626
+----
+Improvement on iteration 32 =        0.025034122
+-----------------
+f at the beginning of new iteration,       810.9520892882
+Predicted improvement:        0.005548220
+lambda =          1; f =          810.9425716
+lambda =     1.9332; f =          810.9366454
+lambda =     3.7372; f =          810.9333833
+Norm of dx  0.0032526
+----
+Improvement on iteration 33 =        0.018706021
+-----------------
+f at the beginning of new iteration,       810.9333832672
+Predicted improvement:        0.009954446
+lambda =          1; f =          810.9151635
+lambda =     1.9332; f =          810.9012150
+lambda =     3.7372; f =          810.8826148
+Norm of dx   0.004227
+----
+Improvement on iteration 34 =        0.050768464
+-----------------
+f at the beginning of new iteration,       810.8826148028
+Predicted improvement:        0.023753671
+lambda =          1; f =          810.8523006
+Norm of dx   0.019916
+----
+Improvement on iteration 35 =        0.030314216
+-----------------
+f at the beginning of new iteration,       810.8523005868
+Predicted improvement:        0.006291969
+lambda =          1; f =          810.8435019
+Norm of dx  0.0090042
+----
+Improvement on iteration 36 =        0.008798696
+-----------------
+f at the beginning of new iteration,       810.8435018910
+Predicted improvement:        0.004061883
+lambda =          1; f =          810.8377320
+lambda =     1.9332; f =          810.8366568
+Norm of dx   0.004813
+----
+Improvement on iteration 37 =        0.006845136
+-----------------
+f at the beginning of new iteration,       810.8366567545
+Predicted improvement:        0.001840826
+lambda =          1; f =          810.8335758
+lambda =     1.9332; f =          810.8317661
+Norm of dx  0.0029668
+----
+Improvement on iteration 38 =        0.004890639
+-----------------
+f at the beginning of new iteration,       810.8317661157
+Predicted improvement:        0.002836362
+lambda =          1; f =          810.8272217
+lambda =     1.9332; f =          810.8250149
+Norm of dx  0.0025647
+----
+Improvement on iteration 39 =        0.006751254
+-----------------
+f at the beginning of new iteration,       810.8250148622
+Predicted improvement:        0.003936624
+lambda =          1; f =          810.8179629
+lambda =     1.9332; f =          810.8128718
+lambda =     3.7372; f =          810.8071353
+Norm of dx   0.003945
+----
+Improvement on iteration 40 =        0.017879554
+-----------------
+f at the beginning of new iteration,       810.8071353078
+Predicted improvement:        0.008634427
+lambda =          1; f =          810.7934845
+lambda =     1.9332; f =          810.7873031
+Norm of dx   0.011351
+----
+Improvement on iteration 41 =        0.019832166
+-----------------
+f at the beginning of new iteration,       810.7873031420
+Predicted improvement:        0.005895226
+lambda =          1; f =          810.7775485
+lambda =     1.9332; f =          810.7721095
+Norm of dx  0.0056012
+----
+Improvement on iteration 42 =        0.015193625
+-----------------
+f at the beginning of new iteration,       810.7721095168
+Predicted improvement:        0.008501210
+lambda =          1; f =          810.7589769
+lambda =     1.9332; f =          810.7537001
+Norm of dx   0.007431
+----
+Improvement on iteration 43 =        0.018409401
+-----------------
+f at the beginning of new iteration,       810.7537001162
+Predicted improvement:        0.004923886
+lambda =          1; f =          810.7460682
+lambda =     1.9332; f =          810.7429114
+Norm of dx  0.0040285
+----
+Improvement on iteration 44 =        0.010788676
+-----------------
+f at the beginning of new iteration,       810.7429114399
+Predicted improvement:        0.001962178
+lambda =          1; f =          810.7398040
+lambda =     1.9332; f =          810.7383659
+Norm of dx  0.0021057
+----
+Improvement on iteration 45 =        0.004545558
+-----------------
+f at the beginning of new iteration,       810.7383658822
+Predicted improvement:        0.001600673
+lambda =          1; f =          810.7357513
+lambda =     1.9332; f =          810.7343591
+Norm of dx  0.0027447
+----
+Improvement on iteration 46 =        0.004006809
+-----------------
+f at the beginning of new iteration,       810.7343590729
+Predicted improvement:        0.001786163
+lambda =          1; f =          810.7316524
+lambda =     1.9332; f =          810.7306778
+Norm of dx  0.0026525
+----
+Improvement on iteration 47 =        0.003681235
+-----------------
+f at the beginning of new iteration,       810.7306778380
+Predicted improvement:        0.000989369
+lambda =          1; f =          810.7289729
+lambda =     1.9332; f =          810.7278780
+lambda =     3.7372; f =          810.7271143
+Norm of dx  0.0012039
+----
+Improvement on iteration 48 =        0.003563571
+-----------------
+f at the beginning of new iteration,       810.7271142673
+Predicted improvement:        0.001454380
+lambda =          1; f =          810.7243228
+lambda =     1.9332; f =          810.7219363
+lambda =     3.7372; f =          810.7179214
+lambda =     7.2247; f =          810.7124023
+lambda =     13.967; f =          810.7101474
+Norm of dx  0.0013756
+----
+Improvement on iteration 49 =        0.016966854
+-----------------
+f at the beginning of new iteration,       810.7101474136
+Predicted improvement:        0.006778034
+lambda =          1; f =          810.7001930
+lambda =     1.9332; f =          810.6973026
+Norm of dx   0.008219
+----
+Improvement on iteration 50 =        0.012844779
+-----------------
+f at the beginning of new iteration,       810.6973026343
+Predicted improvement:        0.002200747
+lambda =          1; f =          810.6938583
+lambda =     1.9332; f =          810.6923607
+Norm of dx   0.004103
+----
+Improvement on iteration 51 =        0.004941922
+-----------------
+f at the beginning of new iteration,       810.6923607120
+Predicted improvement:        0.002081232
+lambda =          1; f =          810.6889699
+lambda =     1.9332; f =          810.6871886
+Norm of dx  0.0038285
+----
+Improvement on iteration 52 =        0.005172065
+-----------------
+f at the beginning of new iteration,       810.6871886472
+Predicted improvement:        0.002554899
+lambda =          1; f =          810.6833475
+lambda =     1.9332; f =          810.6820610
+Norm of dx  0.0035653
+----
+Improvement on iteration 53 =        0.005127629
+-----------------
+f at the beginning of new iteration,       810.6820610179
+Predicted improvement:        0.001356876
+lambda =          1; f =          810.6796780
+lambda =     1.9332; f =          810.6780698
+lambda =     3.7372; f =          810.6766492
+Norm of dx  0.0010407
+----
+Improvement on iteration 54 =        0.005411808
+-----------------
+f at the beginning of new iteration,       810.6766492094
+Predicted improvement:        0.002357760
+lambda =          1; f =          810.6722778
+lambda =     1.9332; f =          810.6687958
+lambda =     3.7372; f =          810.6636956
+lambda =     7.2247; f =          810.6599088
+Norm of dx  0.0039307
+----
+Improvement on iteration 55 =        0.016740441
+-----------------
+f at the beginning of new iteration,       810.6599087687
+Predicted improvement:        0.005009595
+lambda =          1; f =          810.6519194
+lambda =     1.9332; f =          810.6481728
+Norm of dx  0.0060896
+----
+Improvement on iteration 56 =        0.011735923
+-----------------
+f at the beginning of new iteration,       810.6481728462
+Predicted improvement:        0.004478077
+lambda =          1; f =          810.6407504
+lambda =     1.9332; f =          810.6366066
+Norm of dx  0.0080717
+----
+Improvement on iteration 57 =        0.011566226
+-----------------
+f at the beginning of new iteration,       810.6366066203
+Predicted improvement:        0.006068584
+lambda =          1; f =          810.6276440
+lambda =     1.9332; f =          810.6250244
+Norm of dx   0.012688
+----
+Improvement on iteration 58 =        0.011582176
+-----------------
+f at the beginning of new iteration,       810.6250244442
+Predicted improvement:        0.002171932
+lambda =          1; f =          810.6217355
+lambda =     1.9332; f =          810.6205202
+Norm of dx  0.0017425
+----
+Improvement on iteration 59 =        0.004504255
+-----------------
+f at the beginning of new iteration,       810.6205201893
+Predicted improvement:        0.000721752
+lambda =          1; f =          810.6191846
+lambda =     1.9332; f =          810.6181120
+lambda =     3.7372; f =          810.6165140
+lambda =     7.2247; f =          810.6152043
+Norm of dx   0.001971
+----
+Improvement on iteration 60 =        0.005315904
+-----------------
+f at the beginning of new iteration,       810.6152042857
+Predicted improvement:        0.003838521
+lambda =          1; f =          810.6078405
+lambda =     1.9332; f =          810.6015057
+lambda =     3.7372; f =          810.5907277
+lambda =     7.2247; f =          810.5753722
+lambda =     13.967; f =          810.5661232
+Norm of dx   0.006717
+----
+Improvement on iteration 61 =        0.049081061
+-----------------
+f at the beginning of new iteration,       810.5661232242
+Predicted improvement:        0.013692840
+lambda =          1; f =          810.5471358
+Norm of dx  0.0086977
+----
+Improvement on iteration 62 =        0.018987391
+-----------------
+f at the beginning of new iteration,       810.5471358330
+Predicted improvement:        0.004683778
+lambda =          1; f =          810.5419935
+Norm of dx  0.0089162
+----
+Improvement on iteration 63 =        0.005142310
+-----------------
+f at the beginning of new iteration,       810.5419935235
+Predicted improvement:        0.000656788
+lambda =          1; f =          810.5407695
+lambda =     1.9332; f =          810.5397792
+lambda =     3.7372; f =          810.5382810
+lambda =     7.2247; f =          810.5369383
+Norm of dx  0.0030306
+----
+Improvement on iteration 64 =        0.005055233
+-----------------
+f at the beginning of new iteration,       810.5369382904
+Predicted improvement:        0.004319003
+lambda =          1; f =          810.5284996
+lambda =     1.9332; f =          810.5209728
+lambda =     3.7372; f =          810.5073735
+lambda =     7.2247; f =          810.4846307
+lambda =     13.967; f =          810.4538632
+Norm of dx  0.0080227
+----
+Improvement on iteration 65 =        0.083075065
+-----------------
+f at the beginning of new iteration,       810.4538632251
+Predicted improvement:        0.051760430
+lambda =          1; f =          810.3835276
+Norm of dx    0.11988
+----
+Improvement on iteration 66 =        0.070335620
+-----------------
+f at the beginning of new iteration,       810.3835276049
+Predicted improvement:        0.018451704
+lambda =          1; f =          810.3621008
+Norm of dx   0.058905
+----
+Improvement on iteration 67 =        0.021426784
+-----------------
+f at the beginning of new iteration,       810.3621008207
+Predicted improvement:        0.002023542
+lambda =          1; f =          810.3589281
+lambda =     1.9332; f =          810.3575812
+Norm of dx  0.0067669
+----
+Improvement on iteration 68 =        0.004519599
+-----------------
+f at the beginning of new iteration,       810.3575812219
+Predicted improvement:        0.002299037
+lambda =          1; f =          810.3531851
+lambda =     1.9332; f =          810.3494611
+lambda =     3.7372; f =          810.3432998
+lambda =     7.2247; f =          810.3352791
+Norm of dx  0.0024528
+----
+Improvement on iteration 69 =        0.022302098
+-----------------
+f at the beginning of new iteration,       810.3352791243
+Predicted improvement:        0.017779565
+lambda =          1; f =          810.3074445
+lambda =     1.9332; f =          810.2956404
+Norm of dx   0.036887
+----
+Improvement on iteration 70 =        0.039638770
+-----------------
+f at the beginning of new iteration,       810.2956403543
+Predicted improvement:        0.007764941
+lambda =          1; f =          810.2857327
+Norm of dx   0.029963
+----
+Improvement on iteration 71 =        0.009907661
+-----------------
+f at the beginning of new iteration,       810.2857326936
+Predicted improvement:        0.001348152
+lambda =          1; f =          810.2839983
+Norm of dx    0.01075
+----
+Improvement on iteration 72 =        0.001734382
+-----------------
+f at the beginning of new iteration,       810.2839983121
+Predicted improvement:        0.000670547
+lambda =          1; f =          810.2828202
+lambda =     1.9332; f =          810.2820202
+lambda =     3.7372; f =          810.2812927
+Norm of dx  0.0050218
+----
+Improvement on iteration 73 =        0.002705639
+-----------------
+f at the beginning of new iteration,       810.2812926728
+Predicted improvement:        0.001871702
+lambda =          1; f =          810.2777369
+lambda =     1.9332; f =          810.2747615
+lambda =     3.7372; f =          810.2699459
+lambda =     7.2247; f =          810.2641281
+Norm of dx  0.0040779
+----
+Improvement on iteration 74 =        0.017164535
+-----------------
+f at the beginning of new iteration,       810.2641281382
+Predicted improvement:        0.002749033
+lambda =          1; f =          810.2612474
+Norm of dx  0.0064794
+----
+Improvement on iteration 75 =        0.002880781
+-----------------
+f at the beginning of new iteration,       810.2612473568
+Predicted improvement:        0.000042818
+lambda =          1; f =          810.2611819
+lambda =     1.9332; f =          810.2611553
+Norm of dx  0.0010155
+----
+Improvement on iteration 76 =        0.000092067
+-----------------
+f at the beginning of new iteration,       810.2611552896
+Predicted improvement:        0.000061846
+lambda =          1; f =          810.2610354
+lambda =     1.9332; f =          810.2609298
+lambda =     3.7372; f =          810.2607429
+lambda =     7.2247; f =          810.2604464
+lambda =     13.967; f =          810.2601145
+Norm of dx 0.00066681
+----
+Improvement on iteration 77 =        0.001040765
+-----------------
+f at the beginning of new iteration,       810.2601145242
+Predicted improvement:        0.001088042
+lambda =          1; f =          810.2580424
+lambda =     1.9332; f =          810.2562595
+lambda =     3.7372; f =          810.2532236
+lambda =     7.2247; f =          810.2488775
+lambda =     13.967; f =          810.2460902
+Norm of dx  0.0038712
+----
+Improvement on iteration 78 =        0.014024318
+-----------------
+f at the beginning of new iteration,       810.2460902058
+Predicted improvement:        0.008269894
+lambda =          1; f =          810.2326980
+lambda =     1.9332; f =          810.2460903
+lambda =     1.3017; f =          810.2298319
+lambda =     1.6503; f =          810.2460902
+lambda =     1.4313; f =          810.2460902
+lambda =     1.3141; f =          810.2297255
+lambda =     1.3832; f =          810.2460902
+lambda =     1.3413; f =          810.2294955
+lambda =     1.3663; f =          810.2292883
+lambda =     1.3918; f =          810.2460902
+lambda =     1.3764; f =          810.2460902
+Norm of dx    0.03439
+Cliff.  Perturbing search direction.
+Predicted improvement:        0.168875561
+lambda =          1; f =          829.4780361
+lambda =    0.33333; f =          811.6742402
+lambda =    0.11111; f =          810.3668899
+lambda =   0.037037; f =          810.2507833
+lambda =   0.012346; f =          810.2438218
+Norm of dx   0.078375
+Value of bad gradient 2: 0
+
+----
+Improvement on iteration 79 =        0.016801890
+back and forth on step length never finished
+-----------------
+f at the beginning of new iteration,       810.2292883162
+Predicted improvement:        0.008269894
+lambda =          1; f =          810.2292886
+lambda =    0.33333; f =          810.2292883
+lambda =    0.11111; f =          810.2292883
+lambda =   0.037037; f =          810.2292883
+lambda =   0.012346; f =          810.2292883
+lambda =  0.0041152; f =          810.2292545
+Norm of dx    0.03439
+----
+Improvement on iteration 80 =        0.000033778
+-----------------
+f at the beginning of new iteration,       810.2292545378
+Predicted improvement:        0.002265222
+lambda =          1; f =          810.2292546
+lambda =    0.33333; f =          810.2292545
+lambda =    0.11111; f =          810.2292545
+lambda =   0.037037; f =          810.2292545
+lambda =   0.012346; f =          810.2292545
+lambda =  0.0041152; f =          810.2292362
+lambda =  0.0079555; f =          810.2292545
+lambda =  0.0053568; f =          810.2292307
+lambda =  0.0067914; f =          810.2292243
+lambda =  0.0086103; f =          810.2292545
+lambda =  0.0074677; f =          810.2292545
+lambda =  0.0068562; f =          810.2292241
+lambda =  0.0072168; f =          810.2292545
+lambda =  0.0069982; f =          810.2292234
+lambda =  0.0071286; f =          810.2292545
+lambda =  0.0070501; f =          810.2292232
+Norm of dx    0.01729
+Cliff.  Perturbing search direction.
+Predicted improvement:        0.119030888
+lambda =          1; f =          869.7020942
+lambda =    0.33333; f =          812.9855778
+lambda =    0.11111; f =          810.4717900
+lambda =   0.037037; f =          810.2490008
+lambda =   0.012346; f =          810.2294453
+lambda =  0.0041152; f =          810.2286215
+Norm of dx   0.090985
+Value of bad gradient 2: 0
+
+----
+Improvement on iteration 81 =        0.000633019
+-----------------
+f at the beginning of new iteration,       810.2286215185
+Predicted improvement:        0.002515490
+lambda =          1; f =          810.2286216
+lambda =    0.33333; f =          810.2286215
+lambda =    0.11111; f =          810.2286215
+lambda =   0.037037; f =          810.2286215
+lambda =   0.012346; f =          810.2286215
+lambda =  0.0041152; f =          810.2286012
+lambda =  0.0079555; f =          810.2286215
+lambda =  0.0053568; f =          810.2285951
+lambda =  0.0067914; f =          810.2286215
+lambda =  0.0058901; f =          810.2285924
+lambda =  0.0064154; f =          810.2286215
+lambda =  0.0060949; f =          810.2285914
+lambda =  0.0062853; f =          810.2285905
+lambda =  0.0064816; f =          810.2286215
+lambda =  0.0063631; f =          810.2285901
+lambda =  0.0064339; f =          810.2286215
+Norm of dx   0.019984
+Cliff.  Perturbing search direction.
+Predicted improvement:        0.019926960
+lambda =          1; f =          810.2286216
+lambda =    0.33333; f =          810.2286215
+lambda =    0.11111; f =          810.2286215
+lambda =   0.037037; f =          810.2286215
+lambda =   0.012346; f =          810.2286215
+lambda =  0.0041152; f =          810.2284590
+lambda =  0.0079555; f =          810.2286215
+lambda =  0.0053568; f =          810.2284105
+lambda =  0.0067914; f =          810.2286215
+lambda =  0.0058901; f =          810.2283898
+lambda =  0.0064154; f =          810.2283694
+lambda =  0.0069876; f =          810.2286215
+lambda =  0.0066385; f =          810.2283607
+lambda =  0.0068458; f =          810.2286215
+lambda =  0.0067206; f =          810.2283575
+lambda =  0.0067955; f =          810.2286215
+Norm of dx   0.059482
+Cliff again.  Try traversing
+Predicted improvement:        0.231254344
+lambda =          1; f =          841.1840505
+lambda =    0.33333; f =          811.7917927
+lambda =    0.11111; f =          810.3420823
+lambda =   0.037037; f =          810.2288796
+lambda =   0.012346; f =          810.2247614
+Norm of dx    0.68008
+----
+Improvement on iteration 82 =        0.003860122
+-----------------
+f at the beginning of new iteration,       810.2247613963
+Predicted improvement:        0.006068340
+lambda =          1; f =          810.2247615
+lambda =    0.33333; f =          810.2247614
+lambda =    0.11111; f =          810.2247614
+lambda =   0.037037; f =          810.2247614
+lambda =   0.012346; f =          810.2247614
+lambda =  0.0041152; f =          810.2247119
+lambda =  0.0079555; f =          810.2247614
+lambda =  0.0053568; f =          810.2246970
+lambda =  0.0067914; f =          810.2247614
+lambda =  0.0058901; f =          810.2246906
+lambda =  0.0064154; f =          810.2246843
+lambda =  0.0069876; f =          810.2247614
+lambda =  0.0066385; f =          810.2247614
+lambda =  0.0064374; f =          810.2246840
+lambda =  0.0065573; f =          810.2246826
+lambda =  0.0066794; f =          810.2247614
+lambda =  0.0066059; f =          810.2247614
+Norm of dx   0.035155
+Cliff.  Perturbing search direction.
+Predicted improvement:        0.424819618
+lambda =          1; f =          810.2247616
+lambda =    0.33333; f =          810.2247614
+lambda =    0.11111; f =          810.2247614
+lambda =   0.037037; f =          810.2247614
+lambda =   0.012346; f =          810.2247614
+lambda =  0.0041152; f =          810.2231146
+Norm of dx    0.14613
+Value of bad gradient 2: 0
+
+----
+Improvement on iteration 83 =        0.001646807
+-----------------
+f at the beginning of new iteration,       810.2231145896
+Correct for low angle: 0.00394472
+Predicted improvement:       60.703034074
+lambda =          1; f =          832.3434238
+lambda =    0.33333; f =          810.5550905
+lambda =    0.11111; f =          810.3427290
+lambda =   0.037037; f =          810.2247314
+lambda =   0.012346; f =          914.1215750
+lambda =  0.0041152; f =          825.6075967
+lambda =  0.0013717; f =          812.4012384
+lambda = 0.00045725; f =          810.4957840
+lambda = 0.00015242; f =          810.2552988
+lambda = 5.0805e-05; f =          810.2269319
+lambda = 1.6935e-05; f =          810.2236036
+lambda =  5.645e-06; f =          810.2231899
+lambda = 1.8817e-06; f =          810.2231299
+lambda = 6.2723e-07; f =          810.2231186
+lambda = 2.0908e-07; f =          810.2231158
+lambda = 6.9692e-08; f =          810.2231150
+lambda = 2.3231e-08; f =          810.2231147
+lambda = 7.7435e-09; f =          810.2231146
+lambda = 2.5812e-09; f =          810.2231146
+
+lambda =
+
+  -6.2723e-07
+
+lambda = -6.2723e-07; f =          810.2231116
+Norm of dx     14.744
+----
+Improvement on iteration 84 =        0.000002947
+-----------------
+f at the beginning of new iteration,       810.2231116422
+Predicted improvement:        0.012131789
+lambda =          1; f =          810.2231116
+lambda =    0.33333; f =          810.2231116
+lambda =    0.11111; f =          810.2780927
+lambda =   0.037037; f =          810.2285075
+lambda =   0.012346; f =          810.2235086
+lambda =  0.0041152; f =          810.2230895
+lambda =  0.0013717; f =          810.2230871
+lambda =  0.0026518; f =          810.2230797
+Norm of dx   0.018882
+----
+Improvement on iteration 85 =        0.000031946
+-----------------
+f at the beginning of new iteration,       810.2230796967
+Predicted improvement:        0.027141808
+lambda =          1; f =          810.1892519
+Norm of dx    0.11976
+----
+Improvement on iteration 86 =        0.033827796
+-----------------
+f at the beginning of new iteration,       810.1892519004
+Correct for low angle: -2.07127e-05
+Predicted improvement:        4.300670452
+lambda =          1; f =          810.1944890
+lambda =    0.33333; f =          810.1885683
+lambda =    0.11111; f =          810.1887534
+lambda =   0.037037; f =          810.1890556
+lambda =   0.012346; f =          810.1891831
+lambda =  0.0041152; f =          810.1892286
+lambda =  0.0013717; f =          810.1892441
+lambda = 0.00045725; f =          810.1892493
+lambda = 0.00015242; f =          810.1892510
+lambda = 5.0805e-05; f =          810.1892516
+lambda = 1.6935e-05; f =          810.1892518
+lambda =  5.645e-06; f =          810.1892519
+lambda = 1.8817e-06; f =          810.1892519
+lambda = 6.2723e-07; f =          810.1892519
+lambda = 2.0908e-07; f =          810.1892519
+lambda = 6.9692e-08; f =          810.1892519
+lambda = 2.3231e-08; f =          810.1892519
+lambda = 7.7435e-09; f =          810.1892519
+lambda = 2.5812e-09; f =          810.1892519
+Norm of dx   0.050854
+----
+Improvement on iteration 87 =        0.000683644
+smallest step still improving too slow
+-----------------
+f at the beginning of new iteration,       810.1885682568
+Predicted improvement:        0.009710058
+lambda =          1; f =          810.1706007
+lambda =     1.9332; f =          810.1563875
+lambda =     3.7372; f =          810.1358720
+lambda =     7.2247; f =          810.1220665
+Norm of dx   0.048625
+----
+Improvement on iteration 88 =        0.066501731
+-----------------
+f at the beginning of new iteration,       810.1220665257
+Predicted improvement:        0.010041405
+lambda =          1; f =          810.1081503
+Norm of dx    0.02899
+----
+Improvement on iteration 89 =        0.013916206
+-----------------
+f at the beginning of new iteration,       810.1081503197
+Predicted improvement:        0.002860382
+lambda =          1; f =          810.1051673
+Norm of dx   0.017648
+----
+Improvement on iteration 90 =        0.002983068
+-----------------
+f at the beginning of new iteration,       810.1051672520
+Predicted improvement:        0.000200207
+lambda =          1; f =          810.1047974
+lambda =     1.9332; f =          810.1045237
+lambda =     3.7372; f =          810.1041909
+Norm of dx  0.0015444
+----
+Improvement on iteration 91 =        0.000976350
+-----------------
+f at the beginning of new iteration,       810.1041909017
+Predicted improvement:        0.000338025
+lambda =          1; f =          810.1036957
+lambda =     1.9332; f =          810.1036120
+Norm of dx  0.0090811
+----
+Improvement on iteration 92 =        0.000578861
+-----------------
+f at the beginning of new iteration,       810.1036120404
+Predicted improvement:        0.000113198
+lambda =          1; f =          810.1034580
+Norm of dx  0.0023416
+----
+Improvement on iteration 93 =        0.000154042
+-----------------
+f at the beginning of new iteration,       810.1034579987
+Predicted improvement:        0.000175018
+lambda =          1; f =          810.1032116
+lambda =     1.9332; f =          810.1031240
+Norm of dx  0.0027571
+----
+Improvement on iteration 94 =        0.000333980
+-----------------
+f at the beginning of new iteration,       810.1031240186
+Predicted improvement:        0.000198270
+lambda =          1; f =          810.1027505
+lambda =     1.9332; f =          810.1024350
+lambda =     3.7372; f =          810.1019155
+lambda =     7.2247; f =          810.1012493
+Norm of dx    0.00155
+----
+Improvement on iteration 95 =        0.001874716
+-----------------
+f at the beginning of new iteration,       810.1012493026
+Predicted improvement:        0.000878146
+lambda =          1; f =          810.1001150
+Norm of dx  0.0080025
+----
+Improvement on iteration 96 =        0.001134283
+-----------------
+f at the beginning of new iteration,       810.1001150198
+Predicted improvement:        0.000118261
+lambda =          1; f =          810.0999655
+Norm of dx  0.0027944
+----
+Improvement on iteration 97 =        0.000149565
+-----------------
+f at the beginning of new iteration,       810.0999654546
+Predicted improvement:        0.000004154
+lambda =          1; f =          810.0999558
+lambda =     1.9332; f =          810.0999483
+lambda =     3.7372; f =          810.0999379
+lambda =     7.2247; f =          810.0999332
+Norm of dx 0.00023706
+----
+Improvement on iteration 98 =        0.000032223
+-----------------
+f at the beginning of new iteration,       810.0999332312
+Predicted improvement:        0.000019832
+lambda =          1; f =          810.0999028
+lambda =     1.9332; f =          810.0998825
+Norm of dx 0.00055522
+----
+Improvement on iteration 99 =        0.000050724
+-----------------
+f at the beginning of new iteration,       810.0998825069
+Predicted improvement:        0.000091241
+lambda =          1; f =          810.0997376
+lambda =     1.9332; f =          810.0996559
+Norm of dx  0.0016436
+----
+Improvement on iteration 100 =        0.000226608
+-----------------
+f at the beginning of new iteration,       810.0996558991
+Predicted improvement:        0.000202961
+lambda =          1; f =          810.0993066
+lambda =     1.9332; f =          810.0990882
+lambda =     3.7372; f =          810.0989600
+Norm of dx   0.003461
+----
+Improvement on iteration 101 =        0.000695946
+-----------------
+f at the beginning of new iteration,       810.0989599534
+Predicted improvement:        0.000285434
+lambda =          1; f =          810.0984836
+lambda =     1.9332; f =          810.0982712
+Norm of dx  0.0033369
+----
+Improvement on iteration 102 =        0.000688777
+-----------------
+f at the beginning of new iteration,       810.0982711759
+Predicted improvement:        0.000023901
+lambda =          1; f =          810.0982309
+lambda =     1.9332; f =          810.0982288
+Norm of dx   0.002132
+----
+Improvement on iteration 103 =        0.000042408
+-----------------
+f at the beginning of new iteration,       810.0982287684
+Predicted improvement:        0.000015633
+lambda =          1; f =          810.0982169
+Norm of dx  0.0014307
+----
+Improvement on iteration 104 =        0.000011834
+-----------------
+f at the beginning of new iteration,       810.0982169345
+Predicted improvement:        0.000010821
+lambda =          1; f =          810.0982026
+Norm of dx 0.00067613
+----
+Improvement on iteration 105 =        0.000014382
+-----------------
+f at the beginning of new iteration,       810.0982025523
+Predicted improvement:        0.000055539
+lambda =          1; f =          810.0981286
+Norm of dx   0.001821
+----
+Improvement on iteration 106 =        0.000073995
+-----------------
+f at the beginning of new iteration,       810.0981285572
+Predicted improvement:        0.000110002
+lambda =          1; f =          810.0979655
+lambda =     1.9332; f =          810.0978886
+Norm of dx  0.0020319
+----
+Improvement on iteration 107 =        0.000239909
+-----------------
+f at the beginning of new iteration,       810.0978886486
+Predicted improvement:        0.000185447
+lambda =          1; f =          810.0975530
+lambda =     1.9332; f =          810.0972945
+lambda =     3.7372; f =          810.0969446
+Norm of dx  0.0024522
+----
+Improvement on iteration 108 =        0.000944051
+-----------------
+f at the beginning of new iteration,       810.0969445979
+Predicted improvement:        0.000763109
+lambda =          1; f =          810.0957706
+lambda =     1.9332; f =          810.0953644
+Norm of dx   0.014032
+----
+Improvement on iteration 109 =        0.001580196
+-----------------
+f at the beginning of new iteration,       810.0953644021
+Predicted improvement:        0.000233023
+lambda =          1; f =          810.0950185
+lambda =     1.9332; f =          810.0949770
+Norm of dx  0.0044171
+----
+Improvement on iteration 110 =        0.000387377
+-----------------
+f at the beginning of new iteration,       810.0949770251
+Predicted improvement:        0.000059531
+lambda =          1; f =          810.0949067
+Norm of dx   0.001974
+----
+Improvement on iteration 111 =        0.000070368
+-----------------
+f at the beginning of new iteration,       810.0949066566
+Predicted improvement:        0.000078067
+lambda =          1; f =          810.0947899
+lambda =     1.9332; f =          810.0947245
+Norm of dx  0.0016457
+----
+Improvement on iteration 112 =        0.000182189
+-----------------
+f at the beginning of new iteration,       810.0947244673
+Predicted improvement:        0.000207573
+lambda =          1; f =          810.0943730
+lambda =     1.9332; f =          810.0941216
+lambda =     3.7372; f =          810.0938414
+Norm of dx  0.0028753
+----
+Improvement on iteration 113 =        0.000883098
+-----------------
+f at the beginning of new iteration,       810.0938413692
+Predicted improvement:        0.000770420
+lambda =          1; f =          810.0924449
+lambda =     1.9332; f =          810.0913586
+lambda =     3.7372; f =          810.0898491
+Norm of dx   0.011149
+----
+Improvement on iteration 114 =        0.003992286
+-----------------
+f at the beginning of new iteration,       810.0898490830
+Predicted improvement:        0.002610627
+lambda =          1; f =          810.0864030
+Norm of dx   0.046461
+----
+Improvement on iteration 115 =        0.003446121
+-----------------
+f at the beginning of new iteration,       810.0864029622
+Predicted improvement:        0.000689997
+lambda =          1; f =          810.0855872
+Norm of dx   0.017679
+----
+Improvement on iteration 116 =        0.000815785
+-----------------
+f at the beginning of new iteration,       810.0855871769
+Predicted improvement:        0.000019096
+lambda =          1; f =          810.0855527
+lambda =     1.9332; f =          810.0855532
+Norm of dx  0.0017429
+----
+Improvement on iteration 117 =        0.000034461
+-----------------
+f at the beginning of new iteration,       810.0855527160
+Correct for low angle: 0.00183218
+Predicted improvement:        0.000000499
+lambda =          1; f =          810.0855511
+lambda =     1.9332; f =          810.0855501
+lambda =     3.7372; f =          810.0855492
+lambda =     7.2247; f =          810.0855520
+lambda =     4.8647; f =          810.0855495
+Norm of dx 0.00043181
+----
+Improvement on iteration 118 =        0.000003492
+-----------------
+f at the beginning of new iteration,       810.0855492239
+Predicted improvement:        0.000001038
+lambda =          1; f =          810.0855497
+lambda =    0.33333; f =          810.0855492
+lambda =    0.11111; f =          810.0855492
+lambda =   0.037037; f =          810.0855492
+lambda =   0.012346; f =          810.0855492
+lambda =  0.0041152; f =          810.0855492
+lambda =  0.0013717; f =          810.0855492
+lambda = 0.00045725; f =          810.0855492
+lambda = 0.00015242; f =          810.0855492
+lambda = 5.0805e-05; f =          810.0855492
+lambda = 1.6935e-05; f =          810.0855492
+lambda =  5.645e-06; f =          810.0855492
+Norm of dx 0.00065161
+----
+Improvement on iteration 119 =        0.000000013
+improvement < crit termination
+
+Final value of minus the log posterior (or likelihood):810.085549 
+
+RESULTS FROM POSTERIOR ESTIMATION
+parameters
+           prior mean     mode    s.d.  prior pstdev
+
+crhoa          0.5000   0.9569     NaN   beta 0.2000 
+crhob          0.5000   0.2486     NaN   beta 0.2000 
+crhog          0.5000   0.9801     NaN   beta 0.2000 
+crhoqs         0.5000   0.7295     NaN   beta 0.2000 
+crhoms         0.5000   0.2812     NaN   beta 0.2000 
+crhopinf       0.5000   0.8816     NaN   beta 0.2000 
+crhow          0.5000   0.8832     NaN   beta 0.2000 
+cmap           0.5000   0.9741     NaN   beta 0.2000 
+cmaw           0.5000   0.8517     NaN   beta 0.2000 
+csadjcost      4.0000   5.6254     NaN   norm 1.5000 
+csigma         1.5000   1.4382     NaN   norm 0.3750 
+chabb          0.7000   0.7356     NaN   beta 0.1000 
+cprobw         0.5000   0.9499     NaN   beta 0.1000 
+csigl          2.0000   2.4167     NaN   norm 0.7500 
+cprobp         0.5000   0.7565     NaN   beta 0.1000 
+cindw          0.5000   0.5225     NaN   beta 0.1500 
+cindp          0.5000   0.2594     NaN   beta 0.1500 
+czcap          0.5000   0.5654     NaN   beta 0.1500 
+cfc            1.2500   1.6621     NaN   norm 0.1250 
+crpi           1.5000   1.7504     NaN   norm 0.2500 
+crr            0.7500   0.8725     NaN   beta 0.1000 
+cry            0.1250   0.0686     NaN   norm 0.0500 
+crdy           0.1250   0.2190     NaN   norm 0.0500 
+constepinf     0.6250   0.7275     NaN   gamm 0.1000 
+constebeta     0.2500   0.1594     NaN   gamm 0.1000 
+constelab      0.0000  -0.3451     NaN   norm 2.0000 
+ctrend         0.4000   0.4333     NaN   norm 0.1000 
+cgy            0.5000   0.5378     NaN   norm 0.2500 
+calfa          0.3000   0.2052     NaN   norm 0.0500 
+
+standard deviation of shocks
+           prior mean     mode    s.d.  prior pstdev
+
+ea             0.1000   0.4468     NaN   invg 2.0000 
+eb             0.1000   0.2318     NaN   invg 2.0000 
+eg             0.1000   0.5215     NaN   invg 2.0000 
+eqs            0.1000   0.4507     NaN   invg 2.0000 
+em             0.1000   0.2445     NaN   invg 2.0000 
+epinf          0.1000   0.2258     NaN   invg 2.0000 
+ew             0.1000   0.2312     NaN   invg 2.0000 
+
+Total computing time : 0h00m13s
+Note: 33 warning(s) encountered in the preprocessor
+Note: warning(s) encountered in MATLAB/Octave code
+[check] IRF mode from FT_alt_point: file fval 810.0855, here -(LL+lnprior+logK) 810.0855
+[point] publ_mode                    LL  -801.082 lnp  -23.484 logK   -28.386 | post  -824.565 +K  -852.952 | thp 0.645 map 0.721 kap 0.0279 | FT pinf -0.0462 y -0.3141
+[point] FT_orig_point                LL  -813.018 lnp  -24.322 logK   -22.030 | post  -837.339 +K  -859.370 | thp 0.650 map 0.800 kap 0.0256 | FT pinf -0.0453 y -0.3456
+[point] FT_alt_point                 LL  -809.901 lnp  -31.082 logK     0.560 | post  -840.983 +K  -840.424 | thp 0.800 map 0.980 kap 0.0071 | FT pinf -0.0250 y -0.4358
+[point] mode_from_FT_orig_point      LL  -801.083 lnp  -23.483 logK   -28.385 | post  -824.565 +K  -852.950 | thp 0.645 map 0.721 kap 0.0279 | FT pinf -0.0462 y -0.3141
+[point] mode_from_FT_alt_point       LL  -801.158 lnp  -29.158 logK   -16.368 | post  -830.315 +K  -846.683 | thp 0.739 map 0.971 kap 0.0133 | FT pinf -0.0366 y -0.3728
+[point] irfmode_from_FT_orig_point   LL  -811.769 lnp  -36.572 logK    41.078 | post  -848.341 +K  -807.263 | thp 0.717 map 0.763 kap 0.0149 | FT pinf -0.0195 y -0.7180
+[point] irfmode_from_FT_alt_point    LL  -810.494 lnp  -40.246 logK    40.655 | post  -850.740 +K  -810.086 | thp 0.756 map 0.974 kap 0.0106 | FT pinf -0.0180 y -0.7242
+==TWOMODE DONE==

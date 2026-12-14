@@ -1,0 +1,81 @@
+Remove redundant variables in non-stochastic steady state problem:	1.126 seconds
+Set up non-stochastic steady state problem:				14.363 seconds
+Find non-stochastic steady state:					4.574 seconds
+Take symbolic derivatives up to first order:				11.82 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.647 seconds
+Set up non-stochastic steady state problem:				1.208 seconds
+Find non-stochastic steady state:					1.382 seconds
+Take symbolic derivatives up to first order:				0.731 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[sd-rwmh] mode=plugin M=50 tau=0.020 seed=2 start row 2500 lp=-1395.908 share=0.7977 logS=-107.7611
+[sd-rwmh] it 1000 (adapt) acc(last 1000) 0.242 scale 0.277 lp -1285.05 share 0.5192  235s
+[sd-rwmh] it 2000 (adapt) acc(last 1000) 0.228 scale 0.237 lp -1280.86 share 0.5120  455s
+[sd-rwmh] it 3000 (adapt) acc(last 1000) 0.263 scale 0.253 lp -1288.27 share 0.4952  581s
+[sd-rwmh] it 4000 (adapt) acc(last 1000) 0.249 scale 0.252 lp -1285.36 share 0.5035  809s
+[sd-rwmh] it 5000 (adapt) acc(last 1000) 0.266 scale 0.265 lp -1286.70 share 0.5148  1071s
+[sd-rwmh] it 6000 (keep) acc(last 1000) 0.250 scale 0.265 lp -1279.28 share 0.5072  1431s
+[sd-rwmh] it 7000 (keep) acc(last 1000) 0.237 scale 0.265 lp -1281.62 share 0.4603  1679s
+[sd-rwmh] it 8000 (keep) acc(last 1000) 0.246 scale 0.265 lp -1282.46 share 0.4949  1877s
+[sd-rwmh] it 9000 (keep) acc(last 1000) 0.203 scale 0.265 lp -1281.19 share 0.5077  2002s
+[sd-rwmh] it 10000 (keep) acc(last 1000) 0.205 scale 0.265 lp -1280.42 share 0.5057  2197s
+[sd-rwmh] it 11000 (keep) acc(last 1000) 0.243 scale 0.265 lp -1285.05 share 0.5023  2427s
+[sd-rwmh] it 12000 (keep) acc(last 1000) 0.265 scale 0.265 lp -1281.13 share 0.4690  2627s
+[sd-rwmh] it 13000 (keep) acc(last 1000) 0.225 scale 0.265 lp -1283.57 share 0.5031  2801s
+[sd-rwmh] it 14000 (keep) acc(last 1000) 0.180 scale 0.265 lp -1283.15 share 0.4894  2911s
+[sd-rwmh] it 15000 (keep) acc(last 1000) 0.250 scale 0.265 lp -1285.44 share 0.5195  2961s
+[sd-rwmh] it 16000 (keep) acc(last 1000) 0.183 scale 0.265 lp -1283.92 share 0.4847  3013s
+[sd-rwmh] it 17000 (keep) acc(last 1000) 0.223 scale 0.265 lp -1278.05 share 0.5002  3093s
+[sd-rwmh] it 18000 (keep) acc(last 1000) 0.260 scale 0.265 lp -1280.08 share 0.4821  3152s
+[sd-rwmh] it 19000 (keep) acc(last 1000) 0.219 scale 0.265 lp -1281.03 share 0.4762  3199s
+[sd-rwmh] it 20000 (keep) acc(last 1000) 0.228 scale 0.265 lp -1275.90 share 0.5030  3255s
+[sd-rwmh] it 21000 (keep) acc(last 1000) 0.244 scale 0.265 lp -1278.65 share 0.5278  3333s
+[sd-rwmh] it 22000 (keep) acc(last 1000) 0.256 scale 0.265 lp -1284.03 share 0.4781  3393s
+[sd-rwmh] it 23000 (keep) acc(last 1000) 0.241 scale 0.265 lp -1285.11 share 0.5209  3459s
+[sd-rwmh] it 24000 (keep) acc(last 1000) 0.249 scale 0.265 lp -1284.96 share 0.4856  3530s
+[sd-rwmh] it 25000 (keep) acc(last 1000) 0.193 scale 0.265 lp -1287.83 share 0.5033  3572s
+[sd-rwmh] it 26000 (keep) acc(last 1000) 0.213 scale 0.265 lp -1290.78 share 0.5435  3629s
+[sd-rwmh] it 27000 (keep) acc(last 1000) 0.238 scale 0.265 lp -1278.14 share 0.5195  3676s
+[sd-rwmh] it 28000 (keep) acc(last 1000) 0.239 scale 0.265 lp -1287.64 share 0.5393  3729s
+[sd-rwmh] it 29000 (keep) acc(last 1000) 0.190 scale 0.265 lp -1289.49 share 0.5185  3770s
+[sd-rwmh] it 30000 (keep) acc(last 1000) 0.212 scale 0.265 lp -1289.82 share 0.4782  3782s
+[sd-rwmh] it 31000 (keep) acc(last 1000) 0.227 scale 0.265 lp -1283.33 share 0.5118  3794s
+[sd-rwmh] it 32000 (keep) acc(last 1000) 0.232 scale 0.265 lp -1286.00 share 0.5445  3803s
+[sd-rwmh] it 33000 (keep) acc(last 1000) 0.203 scale 0.265 lp -1278.62 share 0.5113  3811s
+[sd-rwmh] it 34000 (keep) acc(last 1000) 0.210 scale 0.265 lp -1288.10 share 0.5008  3819s
+[sd-rwmh] it 35000 (keep) acc(last 1000) 0.245 scale 0.265 lp -1288.77 share 0.5181  3828s
+[sd-rwmh] it 36000 (keep) acc(last 1000) 0.272 scale 0.265 lp -1282.55 share 0.4607  3836s
+[sd-rwmh] it 37000 (keep) acc(last 1000) 0.229 scale 0.265 lp -1275.64 share 0.5257  3845s
+[sd-rwmh] it 38000 (keep) acc(last 1000) 0.244 scale 0.265 lp -1279.39 share 0.4969  3853s
+[sd-rwmh] it 39000 (keep) acc(last 1000) 0.246 scale 0.265 lp -1278.02 share 0.5168  3862s
+[sd-rwmh] it 40000 (keep) acc(last 1000) 0.218 scale 0.265 lp -1285.10 share 0.5248  3870s
+[sd-rwmh] it 41000 (keep) acc(last 1000) 0.191 scale 0.265 lp -1283.85 share 0.4864  3878s
+[sd-rwmh] it 42000 (keep) acc(last 1000) 0.216 scale 0.265 lp -1290.35 share 0.5169  3886s
+[sd-rwmh] it 43000 (keep) acc(last 1000) 0.257 scale 0.265 lp -1286.57 share 0.5164  3895s
+[sd-rwmh] it 44000 (keep) acc(last 1000) 0.241 scale 0.265 lp -1282.69 share 0.5159  3903s
+[sd-rwmh] it 45000 (keep) acc(last 1000) 0.228 scale 0.265 lp -1286.87 share 0.5162  3912s
+┌ Info: CondaPkg: Waiting for lock to be freed. You may delete this file if no other process is resolving.
+└   lock_file = "<NSP_ROOT>/use_cases/6_extended_elb/julia_hmc/ELBNSPHMC/.CondaPkg/lock"
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+[sd-rwmh] done: kept 4000, acceptance 0.229, 3912s ==SD RWMH DONE==

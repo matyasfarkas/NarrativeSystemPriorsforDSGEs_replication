@@ -1,0 +1,47 @@
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+[sr] publ      n=500 SR12 1.66 [1.09 2.74] SR20 1.68 kappa 0.0285 corr -0.81
+[sr] upd       n=500 SR12 3.14 [2.00 5.79] SR20 3.22 kappa 0.0114 corr -0.85
+[sr] irf       n=500 SR12 9.83 [7.39 14.09] SR20 10.78 kappa 0.0038 corr -0.28
+[sr] hf        n=500 SR12 3.43 [2.16 7.26] SR20 3.57 kappa 0.0102 corr -0.89
+[sr] shadow    n=500 SR12 3.44 [2.06 6.90] SR20 3.54 kappa 0.0104 corr -0.84
+[sr] elb25     n=500 SR12 6.73 [3.22 13.92] SR20 6.92 kappa 0.0046 corr -0.86
+[sr] ei25      n=500 SR12 1.68 [1.26 2.29] SR20 1.70 kappa 0.0240 corr -0.67
+[sr] volcker25 n=500 SR12 3.11 [1.94 5.72] SR20 3.20 kappa 0.0122 corr -0.88
+[sr] sd_exact  n=500 SR12 2.63 [2.04 3.38] SR20 2.73 kappa 0.0153 corr -0.48
+[sr] rstar     n=500 SR12 4.41 [2.89 9.06] SR20 4.98 kappa 0.0290 corr -0.69
+[sr] vix_is    n=500 SR12 4.53 [2.85 9.17] SR20 4.67 kappa 0.0065 corr -0.74
+[sr] vix mode SR12 5.15 kappa 0.0060
+[sr] prior n=9672 SR12 median 0.43 [0.18 1.05]; share negative 0.000; share >10 0.000
+[sr] VAR target (mean IRF) SR12 11.93; y trough -1.654 pinf trough -0.129 robs impact 0.250
+[sr] VAR target (mean IRF) SR16 14.19; y trough -1.654 pinf trough -0.129 robs impact 0.250
+[sr-cf] Published mean                                     SR12 1.59 SR20 1.59 kappa 0.0283 ytr -0.444 pitr -0.072
+[sr-cf] price setting (cprobp cindp cfc)                   SR12 2.28 SR20 2.29 kappa 0.0115 ytr -0.489 pitr -0.054
+[sr-cf] wage setting (cprobw cindw csigl)                  SR12 2.38 SR20 2.40 kappa 0.0283 ytr -0.478 pitr -0.051
+[sr-cf] real frictions (chabb csigma csadjcost czcap)      SR12 1.66 SR20 1.70 kappa 0.0283 ytr -0.537 pitr -0.081
+[sr-cf] Taylor rule (crpi crr cry crdy)                    SR12 1.44 SR20 1.46 kappa 0.0283 ytr -0.606 pitr -0.109
+[sr-cf] MP shock (crhoms em)                               SR12 1.58 SR20 1.59 kappa 0.0283 ytr -0.496 pitr -0.081
+[sr-cf] markup shocks (crhopinf cmap epinf crhow cmaw ew)  SR12 1.59 SR20 1.59 kappa 0.0283 ytr -0.444 pitr -0.072
+[sr-cf] only cprobp                                        SR12 2.77 SR20 2.83 kappa 0.0098 ytr -0.501 pitr -0.046
+[sr-cf] all (Updated mean)                                 SR12 3.01 SR20 3.10 kappa 0.0115 ytr -0.894 pitr -0.075
+==SR DONE==
+[irf] prior: 9672 valid draws
+[irf] publ     500 of 500 draws used
+[irf] upd      500 of 500 draws used
+[irf] irf      500 of 500 draws used
+[irf] hf       500 of 500 draws used
+[irf] vix      500 of 500 draws used
+[irf] rstar    500 of 500 draws used
+[irf] elb      500 of 500 draws used
+[irf] ei       500 of 500 draws used
+[irf] volcker  500 of 500 draws used
+[irf] sd       500 of 500 draws used
+[irf] wrote <NSP_ROOT>/use_cases/7_consolidated_applications/scripts/../output/sw/irf_comparison_sw_p{1,2}.{pdf,png} and irf_comparison_sw_summary.csv
+Volcker: 7939 prior, 1000 posterior draws
+  1979Q4 share: prior median 0.264 P(>.5) 0.0732 | posterior mean 0.669 [0.594 0.745]
+  cumulative share: prior median 0.067 P(>.5) 0.0004 | posterior mean 0.188 [0.158 0.219]
+FALLBACK (log once): Fallback to SW vertex for line stipple
+FALLBACK (log once): Fallback to SW vertex processing, m_disable_code: 2000
+FALLBACK (log once): Fallback to SW vertex processing in drawCore, m_disable_code: 2000
+S/D share: Updated mean 0.579 [0.427 0.767] n=2000 | plug-in 0.501 [0.469 0.534] n=16000 | exact 0.515 [0.451 0.585] n=16000
+==SECTION4 FIGURES DONE==

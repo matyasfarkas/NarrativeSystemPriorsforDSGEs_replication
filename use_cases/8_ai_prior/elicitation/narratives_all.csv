@@ -1,0 +1,61 @@
+provider,run,rank,episode,shocks,observable,start,end,form,value,lo68,hi68
+claude,1,1,"Volcker disinflation shock",monetary_policy,federal_funds_rate,1979Q4,1979Q4,sign,1.0,NaN,NaN
+claude,1,2,"Great Recession financial shock",investment_specific+risk_premium,output_growth,2008Q3,2009Q2,share,0.6,0.45,0.75
+claude,1,3,"First oil price shock",price_markup+productivity,inflation,1973Q3,1975Q1,share,0.5,0.35,0.65
+claude,2,1,"Volcker disinflation",monetary_policy,federal_funds_rate,1979Q4,1980Q2,sign,1.0,NaN,NaN
+claude,2,2,"Great Recession",investment_specific+risk_premium,output_growth,2008Q3,2009Q2,share,0.6,0.45,0.75
+claude,2,3,"1970s oil shocks inflation",price_markup+productivity+wage_markup,inflation,1973Q4,1975Q1,share,0.5,0.35,0.65
+claude,3,1,"Volcker disinflation shock",monetary_policy,federal_funds_rate,1979Q4,1979Q4,sign,1.0,NaN,NaN
+claude,3,2,"Great Recession financial crisis",investment_specific+risk_premium,output_growth,2008Q3,2009Q2,share,0.6,0.45,0.75
+claude,3,3,"First oil price shock",price_markup,inflation,1973Q4,1974Q4,share,0.45,0.3,0.6
+claude,4,1,"Volcker disinflation",monetary_policy,federal_funds_rate,1979Q4,1980Q2,sign,1.0,NaN,NaN
+claude,4,2,"Great Financial Crisis collapse",investment_specific+risk_premium,investment_growth,2008Q3,2009Q2,share,0.6,0.45,0.75
+claude,4,3,"1970s oil-shock inflation",price_markup+productivity,inflation,1973Q3,1975Q1,share,0.5,0.35,0.65
+claude,5,1,"Volcker disinflation",monetary_policy,federal_funds_rate,1979Q4,1980Q2,sign,1.0,NaN,NaN
+claude,5,2,"Great Recession financial crisis",investment_specific+risk_premium,output_growth,2008Q3,2009Q2,share,0.6,0.45,0.75
+claude,5,3,"1970s oil-shock inflation",price_markup+productivity+wage_markup,inflation,1973Q3,1975Q1,share,0.6,0.45,0.75
+claude,6,1,"Volcker disinflation shock",monetary_policy,federal_funds_rate,1979Q4,1980Q1,sign,1.0,NaN,NaN
+claude,6,2,"Great Recession financial crisis",risk_premium,output_growth,2008Q3,2009Q2,share,0.5,0.35,0.65
+claude,6,3,"First oil price shock",price_markup,inflation,1973Q4,1975Q1,share,0.4,0.25,0.55
+claude,7,1,"Volcker disinflation",monetary_policy,inflation,1980Q1,1983Q4,share,0.4,0.25,0.55
+claude,7,2,"Great Recession",investment_specific+risk_premium,output_growth,2008Q1,2009Q4,share,0.6,0.45,0.75
+claude,7,3,"First oil price shock",price_markup,inflation,1973Q1,1974Q4,share,0.5,0.35,0.65
+claude,8,1,"Great Recession financial crisis",investment_specific+risk_premium,output_growth,2008Q1,2009Q4,share,0.6,0.45,0.75
+claude,8,2,"Volcker disinflation",monetary_policy,output_growth,1979Q4,1982Q4,share,0.4,0.25,0.55
+claude,8,3,"First oil price shock",price_markup,inflation,1973Q3,1975Q2,share,0.5,0.35,0.65
+claude,9,1,"Volcker disinflation tightening",monetary_policy,federal_funds_rate,1979Q4,1981Q2,share,0.5,0.35,0.65
+claude,9,2,"Great Recession financial shock",investment_specific+risk_premium,output_growth,2008Q3,2009Q2,share,0.6,0.45,0.75
+claude,9,3,"First oil price shock",price_markup,inflation,1973Q4,1975Q1,share,0.5,0.35,0.65
+claude,10,1,"Volcker disinflation onset",monetary_policy,federal_funds_rate,1979Q4,1980Q1,sign,1.0,NaN,NaN
+claude,10,2,"Great Recession financial crisis",investment_specific+risk_premium,output_growth,2008Q3,2009Q2,share,0.6,0.45,0.75
+claude,10,3,"First oil price shock",price_markup,inflation,1973Q4,1975Q1,share,0.45,0.3,0.6
+openai,1,1,"Volcker disinflation",monetary_policy,inflation,1979Q4,1982Q4,share,0.5,0.4,0.6
+openai,1,2,"Great Recession investment collapse",investment_specific+risk_premium,investment_growth,2007Q4,2009Q2,share,0.7,0.6,0.8
+openai,1,3,"Great Inflation supply shocks",price_markup+wage_markup,inflation,1973Q1,1981Q3,share,0.5,0.4,0.6
+openai,2,1,"Great Recession",investment_specific+risk_premium,output_growth,2007Q4,2009Q2,share,0.65,0.5,0.8
+openai,2,2,"Volcker disinflation",monetary_policy,inflation,1979Q4,1983Q4,share,0.6,0.45,0.75
+openai,2,3,"First oil shock inflation",price_markup,inflation,1973Q4,1975Q1,share,0.6,0.45,0.75
+openai,3,1,"Volcker disinflation",monetary_policy,inflation,1979Q3,1983Q4,share,0.6,0.4,0.8
+openai,3,2,"Great Recession",investment_specific+risk_premium,output_growth,2007Q4,2009Q2,share,0.7,0.5,0.85
+openai,3,3,"Great Inflation",price_markup+productivity+wage_markup,inflation,1973Q4,1981Q2,share,0.6,0.4,0.75
+openai,4,1,"Great Recession",investment_specific+risk_premium,output_growth,2007Q4,2009Q2,share,0.6,0.45,0.75
+openai,4,2,"Volcker disinflation",monetary_policy,inflation,1979Q4,1984Q1,share,0.5,0.35,0.65
+openai,4,3,"Information-technology productivity boom",productivity,output_growth,1995Q1,2000Q4,share,0.5,0.35,0.65
+openai,5,1,"Great Recession",investment_specific+risk_premium,output_growth,2007Q4,2009Q2,share,0.7,0.55,0.85
+openai,5,2,"Volcker disinflation",monetary_policy,inflation,1979Q3,1982Q4,share,0.55,0.4,0.7
+openai,5,3,"Great Inflation",monetary_policy+price_markup+wage_markup,inflation,1973Q1,1980Q4,share,0.75,0.6,0.9
+openai,6,1,"Great Recession investment collapse",investment_specific+risk_premium,investment_growth,2007Q4,2009Q2,share,0.7,0.55,0.85
+openai,6,2,"Volcker disinflation",monetary_policy,inflation,1979Q3,1984Q4,share,0.5,0.35,0.65
+openai,6,3,"Great Inflation",price_markup+wage_markup,inflation,1973Q1,1980Q2,share,0.6,0.45,0.75
+openai,7,1,"Great Recession investment collapse",investment_specific+risk_premium,investment_growth,2007Q4,2009Q2,share,0.75,0.6,0.9
+openai,7,2,"Volcker disinflation",monetary_policy,inflation,1979Q3,1983Q4,share,0.6,0.45,0.75
+openai,7,3,"Information-technology productivity boom",productivity,output_growth,1995Q1,2000Q4,share,0.6,0.4,0.75
+openai,8,1,"Great Inflation",price_markup+wage_markup,inflation,1973Q1,1981Q3,share,0.5,0.35,0.65
+openai,8,2,"Great Recession",investment_specific+risk_premium,output_growth,2007Q4,2009Q2,share,0.6,0.45,0.75
+openai,8,3,"Volcker disinflation",monetary_policy,inflation,1979Q3,1983Q4,share,0.5,0.3,0.7
+openai,9,1,"Volcker disinflation",monetary_policy,inflation,1979Q3,1982Q4,share,0.5,0.35,0.65
+openai,9,2,"Great Recession investment collapse",investment_specific+risk_premium,investment_growth,2007Q4,2009Q2,share,0.67,0.5,0.8
+openai,9,3,"1990s productivity boom",productivity,output_growth,1995Q1,2000Q4,share,0.5,0.35,0.65
+openai,10,1,"Great Recession investment collapse",investment_specific+risk_premium,investment_growth,2007Q4,2009Q2,share,0.67,0.5,0.8
+openai,10,2,"Volcker disinflation",monetary_policy,inflation,1979Q3,1983Q4,share,0.5,0.35,0.65
+openai,10,3,"Information-technology productivity boom",productivity,output_growth,1995Q1,2000Q4,share,0.5,0.35,0.65

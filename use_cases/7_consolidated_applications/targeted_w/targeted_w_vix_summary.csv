@@ -1,0 +1,2 @@
+dlogW_mean,dlogW_sd,dlogW_min,dlogW_max,se_is_max,ess_is_min,ess_weights_prod,ess_weights_targeted,max_abs_mean_shift_sd,param_max_shift,logmdd_hf,log_mean_weight_prod,log_mean_weight_targeted,logmdd_vix_prod,logmdd_vix_targeted
+26.3190930449072,0.0270316070168383,26.2268942572717,26.4137132828864,0.0370229001775509,724.280038706272,45.2858135957671,46.1601900142722,0.0212222454185213,crhog,-1544.73339,8.80446523269272,-17.5163054535306,-1535.92892476731,-1562.24969545353

@@ -1,0 +1,35 @@
+Remove redundant variables in non-stochastic steady state problem:	1.041 seconds
+Set up non-stochastic steady state problem:				11.99 seconds
+Find non-stochastic steady state:					2.228 seconds
+Take symbolic derivatives up to first order:				5.486 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.479 seconds
+Set up non-stochastic steady state problem:				0.604 seconds
+Find non-stochastic steady state:					0.754 seconds
+Take symbolic derivatives up to first order:				0.164 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[wc] sd upd1 ref 0.4449 | mc err -0.0996 sd 0.1074 | crn err -0.3197 | seq err -13.418 sd 17.110 n 100 ESS 1.0 | simsm err -0.2290 (se 0.5596)
+[wc] aig upd1 ref 0.2931 | mc err 0.0152 sd 0.0252 | crn err -0.0263 | seq err 0.569 sd 0.146 n 100 ESS 1.0 | simsm err 0.0610 (se 0.1050)
+[33m[1m┌ [22m[39m[33m[1mWarning: [22m[39mParameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+[33m[1m└ [22m[39m[90m@ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483[39m
+[33m[1m┌ [22m[39m[33m[1mWarning: [22m[39mParameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+[33m[1m└ [22m[39m[90m@ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483[39m
+==W COMPARE DONE==

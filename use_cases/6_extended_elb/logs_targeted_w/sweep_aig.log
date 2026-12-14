@@ -1,0 +1,238 @@
+Remove redundant variables in non-stochastic steady state problem:	0.715 seconds
+Set up non-stochastic steady state problem:				7.225 seconds
+Find non-stochastic steady state:					1.883 seconds
+Take symbolic derivatives up to first order:				2.873 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.37 seconds
+Set up non-stochastic steady state problem:				0.497 seconds
+Find non-stochastic steady state:					0.644 seconds
+Take symbolic derivatives up to first order:				0.155 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[tw] aig: 40 prior draws accepted out of 40 tried
+[tw] aig: 20 overdispersed draws accepted out of 564 tried; 200 theta in all
+[tw] aig   1 own1       1 | red1000 0.4151 red4000 0.4181 ref_r 0.4090 (0.0031) ref_f 0.4123 (0.0042) z -0.64 | prod 0.3773 | exact 2.2e-16 | cond 6.8e+02 3.0e+02 | 0.380s 0.135s 0.169s
+[tw] aig   2 own1     168 | red1000 0.3232 red4000 0.3288 ref_r 0.3202 (0.0038) ref_f 0.3159 (0.0048) z +0.70 | prod 0.2928 | exact 1.2e-15 | cond 5.7e+02 3.6e+02 | 0.004s 0.061s 0.149s
+[tw] aig   3 own1     334 | red1000 0.3669 red4000 0.3711 ref_r 0.3637 (0.0035) ref_f 0.3660 (0.0045) z -0.39 | prod 0.3154 | exact 3.9e-16 | cond 6.6e+02 2.7e+02 | 0.004s 0.060s 0.152s
+[tw] aig   4 own1     501 | red1000 0.3249 red4000 0.3304 ref_r 0.3177 (0.0039) ref_f 0.3140 (0.0048) z +0.59 | prod 0.2774 | exact 6.7e-16 | cond 6.7e+02 2.7e+02 | 0.004s 0.061s 0.151s
+[tw] aig   5 own1     668 | red1000 0.3866 red4000 0.3904 ref_r 0.3888 (0.0033) ref_f 0.3811 (0.0044) z +1.40 | prod 0.3465 | exact 2.0e-15 | cond 7.5e+02 3.0e+02 | 0.006s 0.059s 0.151s
+[tw] aig   6 own1     834 | red1000 0.3781 red4000 0.3818 ref_r 0.3779 (0.0034) ref_f 0.3655 (0.0045) z +2.20 | prod 0.3413 | exact 1.3e-15 | cond 6.7e+02 2.7e+02 | 0.004s 0.060s 0.150s
+[tw] aig   7 own1    1001 | red1000 0.3656 red4000 0.3700 ref_r 0.3577 (0.0035) ref_f 0.3605 (0.0045) z -0.49 | prod 0.3248 | exact 4.4e-16 | cond 6.7e+02 3.0e+02 | 0.005s 0.059s 0.152s
+[tw] aig   8 own1    1167 | red1000 0.4190 red4000 0.4213 ref_r 0.4189 (0.0031) ref_f 0.4115 (0.0042) z +1.43 | prod 0.3756 | exact 3.3e-16 | cond 7.4e+02 2.3e+02 | 0.006s 0.059s 0.151s
+[tw] aig   9 own1    1334 | red1000 0.3050 red4000 0.3108 ref_r 0.2988 (0.0040) ref_f 0.2969 (0.0049) z +0.30 | prod 0.2553 | exact 7.8e-16 | cond 6.8e+02 2.9e+02 | 0.004s 0.060s 0.150s
+[tw] aig  10 own1    1501 | red1000 0.4291 red4000 0.4313 ref_r 0.4279 (0.0029) ref_f 0.4186 (0.0042) z +1.83 | prod 0.3910 | exact 1.0e-15 | cond 7.7e+02 2.5e+02 | 0.006s 0.060s 0.152s
+[tw] aig  11 own1    1667 | red1000 0.3452 red4000 0.3498 ref_r 0.3351 (0.0037) ref_f 0.3388 (0.0047) z -0.62 | prod 0.3067 | exact 1.6e-15 | cond 6.5e+02 3.1e+02 | 0.004s 0.061s 0.153s
+[tw] aig  12 own1    1834 | red1000 0.3300 red4000 0.3348 ref_r 0.3287 (0.0037) ref_f 0.3265 (0.0047) z +0.37 | prod 0.2865 | exact 1.0e-15 | cond 6.8e+02 3.5e+02 | 0.004s 0.060s 0.152s
+[tw] aig  13 own1    2000 | red1000 0.3914 red4000 0.3956 ref_r 0.3915 (0.0033) ref_f 0.3881 (0.0044) z +0.62 | prod 0.3540 | exact 3.3e-16 | cond 6.8e+02 2.9e+02 | 0.004s 0.061s 0.150s
+[tw] aig  14 own1    2167 | red1000 0.3470 red4000 0.3508 ref_r 0.3443 (0.0036) ref_f 0.3374 (0.0047) z +1.16 | prod 0.2948 | exact 3.3e-16 | cond 7.8e+02 2.8e+02 | 0.006s 0.059s 0.150s
+[tw] aig  15 own1    2334 | red1000 0.3908 red4000 0.3940 ref_r 0.3912 (0.0033) ref_f 0.3905 (0.0043) z +0.11 | prod 0.3494 | exact 1.0e-15 | cond 7.7e+02 3.0e+02 | 0.004s 0.060s 0.148s
+[tw] aig  16 own1    2500 | red1000 0.3945 red4000 0.3975 ref_r 0.3898 (0.0033) ref_f 0.3900 (0.0044) z -0.04 | prod 0.3498 | exact 5.6e-16 | cond 6.3e+02 2.6e+02 | 0.004s 0.060s 0.150s
+[tw] aig  17 own1    2667 | red1000 0.3344 red4000 0.3392 ref_r 0.3249 (0.0038) ref_f 0.3238 (0.0048) z +0.18 | prod 0.2849 | exact 7.8e-16 | cond 6.5e+02 2.7e+02 | 0.006s 0.059s 0.151s
+[tw] aig  18 own1    2834 | red1000 0.4226 red4000 0.4244 ref_r 0.4222 (0.0030) ref_f 0.4200 (0.0042) z +0.43 | prod 0.3751 | exact 5.6e-16 | cond 7.8e+02 2.5e+02 | 0.004s 0.060s 0.470s
+[tw] aig  19 own1    3000 | red1000 0.2559 red4000 0.2622 ref_r 0.2431 (0.0043) ref_f 0.2479 (0.0052) z -0.72 | prod 0.2152 | exact 6.7e-16 | cond 6.3e+02 4.1e+02 | 0.004s 0.060s 0.150s
+[tw] aig  20 own1    3167 | red1000 0.4366 red4000 0.4383 ref_r 0.4351 (0.0028) ref_f 0.4273 (0.0041) z +1.56 | prod 0.3946 | exact 4.4e-16 | cond 8.7e+02 2.9e+02 | 0.004s 0.061s 0.153s
+[tw] aig  21 own1    3334 | red1000 0.3956 red4000 0.3987 ref_r 0.3905 (0.0033) ref_f 0.3865 (0.0043) z +0.73 | prod 0.3473 | exact 6.7e-16 | cond 7.0e+02 3.0e+02 | 0.004s 0.061s 0.151s
+[tw] aig  22 own1    3500 | red1000 0.4262 red4000 0.4284 ref_r 0.4248 (0.0030) ref_f 0.4116 (0.0042) z +2.58 | prod 0.3798 | exact 1.0e-15 | cond 7.8e+02 2.7e+02 | 0.004s 0.064s 0.154s
+[tw] aig  23 own1    3667 | red1000 0.4363 red4000 0.4380 ref_r 0.4323 (0.0030) ref_f 0.4397 (0.0040) z -1.49 | prod 0.4049 | exact 2.2e-16 | cond 7.4e+02 2.2e+02 | 0.006s 0.068s 0.152s
+[tw] aig  24 own1    3833 | red1000 0.3657 red4000 0.3694 ref_r 0.3600 (0.0035) ref_f 0.3636 (0.0045) z -0.63 | prod 0.3057 | exact 7.8e-16 | cond 7.4e+02 2.9e+02 | 0.004s 0.062s 0.161s
+[tw] aig  25 own1    4000 | red1000 0.2848 red4000 0.2903 ref_r 0.2793 (0.0041) ref_f 0.2853 (0.0050) z -0.92 | prod 0.2433 | exact 1.3e-15 | cond 6.3e+02 3.3e+02 | 0.006s 0.060s 0.153s
+[tw] aig  26 own2       1 | red1000 0.3536 red4000 0.3580 ref_r 0.3506 (0.0036) ref_f 0.3450 (0.0046) z +0.95 | prod 0.3037 | exact 2.1e-15 | cond 5.9e+02 2.5e+02 | 0.004s 0.061s 0.164s
+[tw] aig  27 own2     168 | red1000 0.4278 red4000 0.4302 ref_r 0.4227 (0.0030) ref_f 0.4256 (0.0041) z -0.56 | prod 0.3879 | exact 3.9e-16 | cond 7.3e+02 2.6e+02 | 0.004s 0.065s 0.157s
+[tw] aig  28 own2     334 | red1000 0.4056 red4000 0.4082 ref_r 0.3995 (0.0031) ref_f 0.4070 (0.0042) z -1.42 | prod 0.3610 | exact 1.1e-15 | cond 7.6e+02 3.2e+02 | 0.004s 0.060s 0.150s
+[tw] aig  29 own2     501 | red1000 0.3394 red4000 0.3442 ref_r 0.3305 (0.0038) ref_f 0.3287 (0.0047) z +0.30 | prod 0.2897 | exact 1.6e-15 | cond 6.5e+02 2.8e+02 | 0.006s 0.060s 0.151s
+[tw] aig  30 own2     668 | red1000 0.2843 red4000 0.2903 ref_r 0.2716 (0.0042) ref_f 0.2773 (0.0050) z -0.87 | prod 0.2411 | exact 6.1e-16 | cond 5.4e+02 2.7e+02 | 0.004s 0.073s 0.152s
+[tw] aig  31 own2     834 | red1000 0.3842 red4000 0.3874 ref_r 0.3768 (0.0034) ref_f 0.3724 (0.0045) z +0.78 | prod 0.3364 | exact 7.8e-16 | cond 7.6e+02 2.9e+02 | 0.004s 0.061s 0.154s
+[tw] aig  32 own2    1001 | red1000 0.3916 red4000 0.3953 ref_r 0.3876 (0.0033) ref_f 0.3864 (0.0044) z +0.22 | prod 0.3538 | exact 8.9e-16 | cond 6.7e+02 3.0e+02 | 0.004s 0.064s 0.158s
+[tw] aig  33 own2    1167 | red1000 0.4248 red4000 0.4273 ref_r 0.4199 (0.0030) ref_f 0.4190 (0.0041) z +0.17 | prod 0.3881 | exact 5.6e-16 | cond 7.1e+02 2.7e+02 | 0.005s 0.064s 0.151s
+[tw] aig  34 own2    1334 | red1000 0.3760 red4000 0.3798 ref_r 0.3636 (0.0035) ref_f 0.3661 (0.0045) z -0.44 | prod 0.3273 | exact 1.3e-15 | cond 6.9e+02 2.8e+02 | 0.004s 0.065s 0.159s
+[tw] aig  35 own2    1501 | red1000 0.4169 red4000 0.4190 ref_r 0.4100 (0.0031) ref_f 0.4179 (0.0042) z -1.53 | prod 0.3646 | exact 1.1e-15 | cond 8.0e+02 2.6e+02 | 0.004s 0.063s 0.154s
+[tw] aig  36 own2    1667 | red1000 0.4115 red4000 0.4137 ref_r 0.4106 (0.0031) ref_f 0.3989 (0.0043) z +2.20 | prod 0.3665 | exact 2.2e-16 | cond 7.3e+02 2.4e+02 | 0.004s 0.066s 0.153s
+[tw] aig  37 own2    1834 | red1000 0.4075 red4000 0.4107 ref_r 0.4044 (0.0032) ref_f 0.3961 (0.0043) z +1.55 | prod 0.3673 | exact 6.1e-16 | cond 6.6e+02 2.8e+02 | 0.006s 0.061s 0.152s
+[tw] aig  38 own2    2000 | red1000 0.3850 red4000 0.3888 ref_r 0.3794 (0.0034) ref_f 0.3828 (0.0044) z -0.61 | prod 0.3322 | exact 1.2e-15 | cond 6.9e+02 2.7e+02 | 0.006s 0.062s 0.158s
+[tw] aig  39 own2    2167 | red1000 0.3681 red4000 0.3726 ref_r 0.3584 (0.0036) ref_f 0.3603 (0.0045) z -0.33 | prod 0.3328 | exact 8.9e-16 | cond 6.3e+02 2.7e+02 | 0.005s 0.083s 0.154s
+[tw] aig  40 own2    2334 | red1000 0.3551 red4000 0.3593 ref_r 0.3467 (0.0036) ref_f 0.3533 (0.0046) z -1.13 | prod 0.3136 | exact 1.1e-15 | cond 7.5e+02 2.9e+02 | 0.004s 0.067s 0.157s
+[tw] aig  41 own2    2500 | red1000 0.3265 red4000 0.3315 ref_r 0.3210 (0.0038) ref_f 0.3204 (0.0048) z +0.10 | prod 0.2762 | exact 1.4e-15 | cond 6.8e+02 2.9e+02 | 0.006s 0.061s 0.157s
+[tw] aig  42 own2    2667 | red1000 0.4256 red4000 0.4281 ref_r 0.4184 (0.0030) ref_f 0.4154 (0.0042) z +0.58 | prod 0.3921 | exact 3.9e-16 | cond 7.8e+02 2.7e+02 | 0.005s 0.063s 0.159s
+[tw] aig  43 own2    2834 | red1000 0.3090 red4000 0.3149 ref_r 0.2987 (0.0040) ref_f 0.3047 (0.0049) z -0.95 | prod 0.2682 | exact 5.0e-16 | cond 6.5e+02 3.5e+02 | 0.004s 0.066s 0.159s
+[tw] aig  44 own2    3000 | red1000 0.3626 red4000 0.3664 ref_r 0.3551 (0.0036) ref_f 0.3505 (0.0046) z +0.80 | prod 0.3127 | exact 4.4e-16 | cond 7.4e+02 2.8e+02 | 0.006s 0.062s 0.164s
+[tw] aig  45 own2    3167 | red1000 0.3858 red4000 0.3893 ref_r 0.3797 (0.0033) ref_f 0.3765 (0.0044) z +0.58 | prod 0.3354 | exact 1.2e-15 | cond 7.9e+02 3.3e+02 | 0.004s 0.062s 0.162s
+[tw] aig  46 own2    3334 | red1000 0.3700 red4000 0.3738 ref_r 0.3651 (0.0035) ref_f 0.3661 (0.0045) z -0.17 | prod 0.3156 | exact 2.0e-15 | cond 7.8e+02 3.0e+02 | 0.005s 0.060s 0.154s
+[tw] aig  47 own2    3500 | red1000 0.3747 red4000 0.3785 ref_r 0.3669 (0.0035) ref_f 0.3689 (0.0045) z -0.36 | prod 0.3293 | exact 5.0e-16 | cond 6.7e+02 2.8e+02 | 0.004s 0.065s 0.151s
+[tw] aig  48 own2    3667 | red1000 0.3656 red4000 0.3696 ref_r 0.3634 (0.0035) ref_f 0.3580 (0.0046) z +0.93 | prod 0.3260 | exact 8.9e-16 | cond 8.2e+02 3.8e+02 | 0.006s 0.061s 0.156s
+[tw] aig  49 own2    3833 | red1000 0.3553 red4000 0.3599 ref_r 0.3511 (0.0036) ref_f 0.3544 (0.0046) z -0.57 | prod 0.3171 | exact 2.3e-15 | cond 6.0e+02 2.7e+02 | 0.004s 0.065s 0.150s
+[tw] aig  50 own2    4000 | red1000 0.4206 red4000 0.4226 ref_r 0.4168 (0.0030) ref_f 0.4179 (0.0042) z -0.22 | prod 0.3751 | exact 2.2e-16 | cond 8.9e+02 2.6e+02 | 0.004s 0.066s 0.154s
+[tw] aig  51 own3       1 | red1000 0.4105 red4000 0.4130 ref_r 0.4022 (0.0031) ref_f 0.4093 (0.0042) z -1.35 | prod 0.3718 | exact 7.8e-16 | cond 8.1e+02 2.8e+02 | 0.006s 0.061s 0.154s
+[tw] aig  52 own3     168 | red1000 0.4435 red4000 0.4454 ref_r 0.4455 (0.0028) ref_f 0.4451 (0.0040) z +0.10 | prod 0.4103 | exact 6.1e-16 | cond 6.8e+02 2.8e+02 | 0.006s 0.061s 0.151s
+[tw] aig  53 own3     334 | red1000 0.2953 red4000 0.3011 ref_r 0.2845 (0.0041) ref_f 0.2948 (0.0050) z -1.59 | prod 0.2585 | exact 1.8e-15 | cond 6.8e+02 2.9e+02 | 0.004s 0.059s 0.546s
+[tw] aig  54 own3     501 | red1000 0.3712 red4000 0.3752 ref_r 0.3618 (0.0035) ref_f 0.3642 (0.0045) z -0.43 | prod 0.3256 | exact 6.7e-16 | cond 7.2e+02 2.7e+02 | 0.004s 0.068s 0.157s
+[tw] aig  55 own3     668 | red1000 0.3441 red4000 0.3490 ref_r 0.3377 (0.0037) ref_f 0.3386 (0.0047) z -0.15 | prod 0.3056 | exact 1.1e-15 | cond 7.2e+02 3.1e+02 | 0.005s 0.064s 0.153s
+[tw] aig  56 own3     834 | red1000 0.4242 red4000 0.4262 ref_r 0.4156 (0.0031) ref_f 0.4175 (0.0042) z -0.37 | prod 0.3801 | exact 1.2e-15 | cond 7.2e+02 2.4e+02 | 0.004s 0.063s 0.154s
+[tw] aig  57 own3    1001 | red1000 0.3729 red4000 0.3766 ref_r 0.3655 (0.0035) ref_f 0.3714 (0.0045) z -1.05 | prod 0.3262 | exact 4.4e-16 | cond 7.6e+02 2.2e+02 | 0.004s 0.062s 0.155s
+[tw] aig  58 own3    1167 | red1000 0.2993 red4000 0.3053 ref_r 0.2963 (0.0041) ref_f 0.2995 (0.0049) z -0.49 | prod 0.2537 | exact 3.3e-16 | cond 6.5e+02 2.3e+02 | 0.004s 0.064s 0.154s
+[tw] aig  59 own3    1334 | red1000 0.2532 red4000 0.2595 ref_r 0.2472 (0.0043) ref_f 0.2424 (0.0053) z +0.71 | prod 0.2084 | exact 2.7e-15 | cond 6.4e+02 3.1e+02 | 0.004s 0.061s 0.152s
+[tw] aig  60 own3    1501 | red1000 0.3087 red4000 0.3147 ref_r 0.2958 (0.0040) ref_f 0.3054 (0.0049) z -1.51 | prod 0.2568 | exact 1.1e-15 | cond 6.6e+02 2.9e+02 | 0.005s 0.062s 0.160s
+[tw] aig  61 own3    1667 | red1000 0.3322 red4000 0.3371 ref_r 0.3278 (0.0038) ref_f 0.3279 (0.0048) z -0.00 | prod 0.2942 | exact 4.4e-16 | cond 6.6e+02 2.9e+02 | 0.005s 0.060s 0.154s
+[tw] aig  62 own3    1834 | red1000 0.4342 red4000 0.4359 ref_r 0.4333 (0.0029) ref_f 0.4394 (0.0040) z -1.22 | prod 0.3865 | exact 6.1e-16 | cond 8.1e+02 2.6e+02 | 0.004s 0.062s 0.151s
+[tw] aig  63 own3    2000 | red1000 0.4101 red4000 0.4123 ref_r 0.4063 (0.0031) ref_f 0.4053 (0.0042) z +0.19 | prod 0.3750 | exact 1.0e-15 | cond 8.2e+02 3.2e+02 | 0.004s 0.064s 0.150s
+[tw] aig  64 own3    2167 | red1000 0.3791 red4000 0.3829 ref_r 0.3710 (0.0034) ref_f 0.3754 (0.0044) z -0.78 | prod 0.3352 | exact 1.1e-15 | cond 7.3e+02 3.0e+02 | 0.005s 0.061s 0.153s
+[tw] aig  65 own3    2334 | red1000 0.4035 red4000 0.4070 ref_r 0.3975 (0.0032) ref_f 0.4105 (0.0042) z -2.44 | prod 0.3672 | exact 3.9e-16 | cond 6.6e+02 2.9e+02 | 0.005s 0.060s 0.151s
+[tw] aig  66 own3    2500 | red1000 0.3980 red4000 0.4008 ref_r 0.3965 (0.0033) ref_f 0.3963 (0.0043) z +0.04 | prod 0.3486 | exact 1.6e-15 | cond 7.3e+02 2.4e+02 | 0.006s 0.061s 0.152s
+[tw] aig  67 own3    2667 | red1000 0.3791 red4000 0.3829 ref_r 0.3721 (0.0034) ref_f 0.3739 (0.0045) z -0.33 | prod 0.3336 | exact 6.0e-15 | cond 7.0e+02 2.8e+02 | 0.004s 0.060s 0.152s
+[tw] aig  68 own3    2834 | red1000 0.4028 red4000 0.4056 ref_r 0.4031 (0.0032) ref_f 0.4086 (0.0042) z -1.03 | prod 0.3581 | exact 1.1e-15 | cond 7.0e+02 3.2e+02 | 0.006s 0.060s 0.156s
+[tw] aig  69 own3    3000 | red1000 0.4407 red4000 0.4418 ref_r 0.4402 (0.0029) ref_f 0.4359 (0.0041) z +0.85 | prod 0.4042 | exact 5.6e-16 | cond 8.3e+02 2.3e+02 | 0.006s 0.059s 0.151s
+[tw] aig  70 own3    3167 | red1000 0.3999 red4000 0.4025 ref_r 0.3962 (0.0032) ref_f 0.4003 (0.0043) z -0.76 | prod 0.3566 | exact 5.0e-16 | cond 8.3e+02 3.2e+02 | 0.004s 0.060s 0.152s
+[tw] aig  71 own3    3334 | red1000 0.3580 red4000 0.3619 ref_r 0.3501 (0.0036) ref_f 0.3562 (0.0046) z -1.05 | prod 0.3126 | exact 2.2e-16 | cond 7.0e+02 3.1e+02 | 0.004s 0.061s 0.151s
+[tw] aig  72 own3    3500 | red1000 0.4058 red4000 0.4093 ref_r 0.4052 (0.0032) ref_f 0.4006 (0.0043) z +0.87 | prod 0.3671 | exact 5.0e-16 | cond 6.7e+02 3.0e+02 | 0.004s 0.060s 0.151s
+[tw] aig  73 own3    3667 | red1000 0.4121 red4000 0.4153 ref_r 0.4065 (0.0032) ref_f 0.4153 (0.0042) z -1.67 | prod 0.3713 | exact 8.3e-16 | cond 6.4e+02 2.6e+02 | 0.004s 0.059s 0.153s
+[tw] aig  74 own3    3833 | red1000 0.4034 red4000 0.4063 ref_r 0.3954 (0.0032) ref_f 0.4049 (0.0043) z -1.78 | prod 0.3464 | exact 7.8e-16 | cond 7.1e+02 2.7e+02 | 0.006s 0.063s 0.153s
+[tw] aig  75 own3    4000 | red1000 0.3776 red4000 0.3815 ref_r 0.3734 (0.0034) ref_f 0.3660 (0.0045) z +1.30 | prod 0.3372 | exact 6.1e-16 | cond 7.0e+02 3.1e+02 | 0.004s 0.060s 0.152s
+[tw] aig  76 own4       1 | red1000 0.3213 red4000 0.3264 ref_r 0.3169 (0.0038) ref_f 0.3223 (0.0048) z -0.89 | prod 0.2859 | exact 1.3e-15 | cond 6.9e+02 3.7e+02 | 0.004s 0.060s 0.152s
+[tw] aig  77 own4     168 | red1000 0.4074 red4000 0.4093 ref_r 0.4001 (0.0032) ref_f 0.4025 (0.0043) z -0.46 | prod 0.3579 | exact 5.6e-16 | cond 8.3e+02 2.4e+02 | 0.006s 0.059s 0.153s
+[tw] aig  78 own4     334 | red1000 0.3432 red4000 0.3478 ref_r 0.3408 (0.0037) ref_f 0.3371 (0.0047) z +0.62 | prod 0.2946 | exact 5.6e-16 | cond 7.4e+02 2.6e+02 | 0.006s 0.059s 0.150s
+[tw] aig  79 own4     501 | red1000 0.4163 red4000 0.4193 ref_r 0.4094 (0.0031) ref_f 0.4167 (0.0042) z -1.39 | prod 0.3739 | exact 3.3e-16 | cond 6.5e+02 2.8e+02 | 0.004s 0.060s 0.151s
+[tw] aig  80 own4     668 | red1000 0.3843 red4000 0.3876 ref_r 0.3837 (0.0033) ref_f 0.3794 (0.0044) z +0.77 | prod 0.3347 | exact 6.7e-16 | cond 7.5e+02 2.9e+02 | 0.004s 0.061s 0.151s
+[tw] aig  81 own4     834 | red1000 0.3996 red4000 0.4028 ref_r 0.4001 (0.0032) ref_f 0.4012 (0.0043) z -0.22 | prod 0.3592 | exact 1.8e-15 | cond 6.4e+02 3.1e+02 | 0.004s 0.059s 0.150s
+[tw] aig  82 own4    1001 | red1000 0.4253 red4000 0.4271 ref_r 0.4214 (0.0030) ref_f 0.4240 (0.0041) z -0.51 | prod 0.3784 | exact 8.9e-16 | cond 7.8e+02 2.5e+02 | 0.006s 0.060s 0.153s
+[tw] aig  83 own4    1167 | red1000 0.2834 red4000 0.2885 ref_r 0.2698 (0.0042) ref_f 0.2796 (0.0051) z -1.49 | prod 0.2391 | exact 1.0e-15 | cond 7.2e+02 3.1e+02 | 0.006s 0.067s 0.151s
+[tw] aig  84 own4    1334 | red1000 0.3425 red4000 0.3471 ref_r 0.3341 (0.0037) ref_f 0.3351 (0.0047) z -0.16 | prod 0.3022 | exact 1.3e-15 | cond 6.2e+02 3.3e+02 | 0.004s 0.062s 0.154s
+[tw] aig  85 own4    1501 | red1000 0.3441 red4000 0.3491 ref_r 0.3347 (0.0037) ref_f 0.3491 (0.0046) z -2.43 | prod 0.2969 | exact 7.8e-16 | cond 6.8e+02 3.1e+02 | 0.004s 0.060s 0.150s
+[tw] aig  86 own4    1667 | red1000 0.3925 red4000 0.3956 ref_r 0.3857 (0.0033) ref_f 0.3921 (0.0043) z -1.18 | prod 0.3417 | exact 4.4e-16 | cond 7.9e+02 2.7e+02 | 0.006s 0.060s 0.149s
+[tw] aig  87 own4    1834 | red1000 0.4008 red4000 0.4037 ref_r 0.4024 (0.0032) ref_f 0.3915 (0.0043) z +2.03 | prod 0.3399 | exact 7.2e-16 | cond 7.8e+02 2.7e+02 | 0.005s 0.059s 0.151s
+[tw] aig  88 own4    2000 | red1000 0.3153 red4000 0.3206 ref_r 0.3065 (0.0039) ref_f 0.3095 (0.0048) z -0.49 | prod 0.2631 | exact 6.1e-16 | cond 7.0e+02 3.1e+02 | 0.004s 0.060s 0.521s
+[tw] aig  89 own4    2167 | red1000 0.4175 red4000 0.4197 ref_r 0.4120 (0.0031) ref_f 0.4117 (0.0042) z +0.05 | prod 0.3711 | exact 8.9e-16 | cond 7.2e+02 2.4e+02 | 0.006s 0.063s 0.152s
+[tw] aig  90 own4    2334 | red1000 0.3791 red4000 0.3826 ref_r 0.3724 (0.0034) ref_f 0.3759 (0.0045) z -0.63 | prod 0.3256 | exact 5.0e-16 | cond 7.6e+02 2.9e+02 | 0.006s 0.060s 0.153s
+[tw] aig  91 own4    2500 | red1000 0.4026 red4000 0.4054 ref_r 0.4019 (0.0032) ref_f 0.3910 (0.0043) z +2.03 | prod 0.3521 | exact 7.2e-16 | cond 7.8e+02 2.7e+02 | 0.006s 0.061s 0.153s
+[tw] aig  92 own4    2667 | red1000 0.4050 red4000 0.4075 ref_r 0.3997 (0.0032) ref_f 0.4066 (0.0042) z -1.32 | prod 0.3477 | exact 2.5e-16 | cond 7.6e+02 2.9e+02 | 0.004s 0.061s 0.151s
+[tw] aig  93 own4    2834 | red1000 0.3879 red4000 0.3908 ref_r 0.3822 (0.0033) ref_f 0.3843 (0.0044) z -0.38 | prod 0.3423 | exact 5.6e-16 | cond 7.9e+02 3.0e+02 | 0.004s 0.061s 0.156s
+[tw] aig  94 own4    3000 | red1000 0.2771 red4000 0.2838 ref_r 0.2665 (0.0042) ref_f 0.2758 (0.0050) z -1.42 | prod 0.2403 | exact 8.3e-16 | cond 6.0e+02 3.3e+02 | 0.004s 0.061s 0.153s
+[tw] aig  95 own4    3167 | red1000 0.4146 red4000 0.4168 ref_r 0.4100 (0.0032) ref_f 0.4105 (0.0042) z -0.10 | prod 0.3659 | exact 8.9e-16 | cond 7.2e+02 2.4e+02 | 0.006s 0.061s 0.151s
+[tw] aig  96 own4    3334 | red1000 0.3412 red4000 0.3460 ref_r 0.3364 (0.0037) ref_f 0.3320 (0.0047) z +0.73 | prod 0.2964 | exact 6.1e-16 | cond 6.7e+02 3.5e+02 | 0.006s 0.061s 0.155s
+[tw] aig  97 own4    3500 | red1000 0.3435 red4000 0.3486 ref_r 0.3385 (0.0037) ref_f 0.3366 (0.0047) z +0.31 | prod 0.3102 | exact 8.9e-16 | cond 6.3e+02 2.7e+02 | 0.004s 0.061s 0.152s
+[tw] aig  98 own4    3667 | red1000 0.4041 red4000 0.4071 ref_r 0.4018 (0.0031) ref_f 0.4064 (0.0042) z -0.87 | prod 0.3599 | exact 1.9e-15 | cond 7.2e+02 3.5e+02 | 0.004s 0.060s 0.152s
+[tw] aig  99 own4    3833 | red1000 0.3931 red4000 0.3962 ref_r 0.3884 (0.0033) ref_f 0.3970 (0.0043) z -1.58 | prod 0.3487 | exact 7.2e-16 | cond 7.0e+02 2.8e+02 | 0.006s 0.060s 0.152s
+[tw] aig 100 own4    4000 | red1000 0.4179 red4000 0.4197 ref_r 0.4161 (0.0030) ref_f 0.4199 (0.0042) z -0.75 | prod 0.3715 | exact 1.4e-15 | cond 8.1e+02 3.2e+02 | 0.006s 0.060s 0.152s
+[tw] aig 101 upd        1 | red1000 0.3052 red4000 0.3108 ref_r 0.3042 (0.0040) ref_f 0.2965 (0.0050) z +1.21 | prod NaN | exact 4.4e-16 | cond 6.7e+02 2.9e+02 | 0.004s 0.059s 0.151s
+[tw] aig 102 upd      257 | red1000 0.4040 red4000 0.4069 ref_r 0.4004 (0.0032) ref_f 0.4059 (0.0042) z -1.03 | prod NaN | exact 5.6e-16 | cond 6.8e+02 3.1e+02 | 0.004s 0.059s 0.155s
+[tw] aig 103 upd      514 | red1000 0.3523 red4000 0.3566 ref_r 0.3437 (0.0036) ref_f 0.3414 (0.0047) z +0.39 | prod NaN | exact 1.1e-15 | cond 7.4e+02 3.0e+02 | 0.004s 0.062s 0.152s
+[tw] aig 104 upd      770 | red1000 0.3756 red4000 0.3795 ref_r 0.3667 (0.0035) ref_f 0.3684 (0.0045) z -0.30 | prod NaN | exact 7.8e-16 | cond 6.8e+02 3.0e+02 | 0.004s 0.060s 0.155s
+[tw] aig 105 upd     1027 | red1000 0.2607 red4000 0.2676 ref_r 0.2489 (0.0043) ref_f 0.2554 (0.0052) z -0.96 | prod NaN | exact 4.4e-16 | cond 5.9e+02 3.0e+02 | 0.006s 0.060s 0.155s
+[tw] aig 106 upd     1283 | red1000 0.3546 red4000 0.3590 ref_r 0.3515 (0.0036) ref_f 0.3507 (0.0046) z +0.13 | prod NaN | exact 4.4e-16 | cond 6.6e+02 3.3e+02 | 0.004s 0.061s 0.154s
+[tw] aig 107 upd     1539 | red1000 0.3705 red4000 0.3750 ref_r 0.3647 (0.0035) ref_f 0.3715 (0.0045) z -1.19 | prod NaN | exact 3.3e-16 | cond 6.9e+02 3.0e+02 | 0.004s 0.060s 0.153s
+[tw] aig 108 upd     1796 | red1000 0.3629 red4000 0.3672 ref_r 0.3621 (0.0035) ref_f 0.3579 (0.0046) z +0.73 | prod NaN | exact 1.5e-15 | cond 5.7e+02 3.1e+02 | 0.006s 0.061s 0.149s
+[tw] aig 109 upd     2052 | red1000 0.3817 red4000 0.3850 ref_r 0.3794 (0.0034) ref_f 0.3789 (0.0044) z +0.09 | prod NaN | exact 3.9e-16 | cond 7.5e+02 2.6e+02 | 0.006s 0.061s 0.149s
+[tw] aig 110 upd     2308 | red1000 0.3953 red4000 0.3982 ref_r 0.3901 (0.0033) ref_f 0.3911 (0.0043) z -0.19 | prod NaN | exact 5.6e-16 | cond 7.7e+02 2.5e+02 | 0.004s 0.060s 0.150s
+[tw] aig 111 upd     2565 | red1000 0.4024 red4000 0.4060 ref_r 0.3992 (0.0032) ref_f 0.3952 (0.0043) z +0.76 | prod NaN | exact 6.7e-16 | cond 6.5e+02 3.0e+02 | 0.004s 0.067s 0.151s
+[tw] aig 112 upd     2821 | red1000 0.3820 red4000 0.3849 ref_r 0.3725 (0.0034) ref_f 0.3685 (0.0045) z +0.71 | prod NaN | exact 3.9e-16 | cond 7.5e+02 3.4e+02 | 0.006s 0.061s 0.152s
+[tw] aig 113 upd     3078 | red1000 0.3729 red4000 0.3773 ref_r 0.3687 (0.0035) ref_f 0.3672 (0.0045) z +0.26 | prod NaN | exact 6.7e-16 | cond 6.7e+02 2.7e+02 | 0.004s 0.061s 0.150s
+[tw] aig 114 upd     3334 | red1000 0.2490 red4000 0.2558 ref_r 0.2437 (0.0043) ref_f 0.2435 (0.0053) z +0.03 | prod NaN | exact 1.2e-15 | cond 7.6e+02 3.6e+02 | 0.004s 0.082s 0.152s
+[tw] aig 115 upd     3590 | red1000 0.3960 red4000 0.3995 ref_r 0.3877 (0.0033) ref_f 0.3955 (0.0043) z -1.45 | prod NaN | exact 2.0e-15 | cond 6.5e+02 2.9e+02 | 0.004s 0.066s 0.150s
+[tw] aig 116 upd     3847 | red1000 0.3184 red4000 0.3233 ref_r 0.3072 (0.0040) ref_f 0.3068 (0.0049) z +0.06 | prod NaN | exact 3.3e-16 | cond 6.4e+02 2.4e+02 | 0.006s 0.059s 0.151s
+[tw] aig 117 upd     4103 | red1000 0.3605 red4000 0.3640 ref_r 0.3542 (0.0035) ref_f 0.3575 (0.0046) z -0.58 | prod NaN | exact 7.8e-16 | cond 7.9e+02 3.4e+02 | 0.006s 0.060s 0.153s
+[tw] aig 118 upd     4360 | red1000 0.3422 red4000 0.3463 ref_r 0.3364 (0.0037) ref_f 0.3320 (0.0047) z +0.75 | prod NaN | exact 4.4e-16 | cond 7.6e+02 3.7e+02 | 0.006s 0.061s 0.152s
+[tw] aig 119 upd     4616 | red1000 0.3842 red4000 0.3877 ref_r 0.3751 (0.0034) ref_f 0.3762 (0.0044) z -0.20 | prod NaN | exact 2.8e-16 | cond 7.0e+02 2.8e+02 | 0.004s 0.063s 0.156s
+[tw] aig 120 upd     4872 | red1000 0.4141 red4000 0.4162 ref_r 0.4147 (0.0031) ref_f 0.4076 (0.0042) z +1.36 | prod NaN | exact 6.7e-16 | cond 8.1e+02 2.6e+02 | 0.004s 0.066s 0.165s
+[tw] aig 121 upd     5129 | red1000 0.3713 red4000 0.3752 ref_r 0.3728 (0.0034) ref_f 0.3620 (0.0046) z +1.90 | prod NaN | exact 1.2e-15 | cond 7.4e+02 2.7e+02 | 0.007s 0.069s 0.152s
+[tw] aig 122 upd     5385 | red1000 0.4256 red4000 0.4284 ref_r 0.4245 (0.0030) ref_f 0.4297 (0.0041) z -1.03 | prod NaN | exact 4.4e-16 | cond 7.1e+02 2.7e+02 | 0.005s 0.101s 0.160s
+[tw] aig 123 upd     5641 | red1000 0.3874 red4000 0.3905 ref_r 0.3795 (0.0033) ref_f 0.3860 (0.0044) z -1.18 | prod NaN | exact 1.4e-15 | cond 7.4e+02 3.3e+02 | 0.004s 0.065s 0.588s
+[tw] aig 124 upd     5898 | red1000 0.2379 red4000 0.2446 ref_r 0.2258 (0.0045) ref_f 0.2267 (0.0054) z -0.12 | prod NaN | exact 2.8e-16 | cond 6.4e+02 2.7e+02 | 0.004s 0.073s 0.163s
+[tw] aig 125 upd     6154 | red1000 0.3751 red4000 0.3788 ref_r 0.3719 (0.0034) ref_f 0.3715 (0.0045) z +0.07 | prod NaN | exact 7.8e-16 | cond 7.7e+02 3.0e+02 | 0.005s 0.071s 0.154s
+[tw] aig 126 upd     6411 | red1000 0.3778 red4000 0.3820 ref_r 0.3700 (0.0035) ref_f 0.3716 (0.0045) z -0.28 | prod NaN | exact 1.0e-15 | cond 6.3e+02 2.9e+02 | 0.004s 0.065s 0.157s
+[tw] aig 127 upd     6667 | red1000 0.4207 red4000 0.4228 ref_r 0.4179 (0.0031) ref_f 0.4192 (0.0042) z -0.26 | prod NaN | exact 5.6e-16 | cond 7.3e+02 2.4e+02 | 0.004s 0.064s 0.152s
+[tw] aig 128 upd     6923 | red1000 0.3492 red4000 0.3535 ref_r 0.3478 (0.0036) ref_f 0.3410 (0.0047) z +1.15 | prod NaN | exact 2.8e-16 | cond 6.7e+02 2.5e+02 | 0.006s 0.060s 0.151s
+[tw] aig 129 upd     7180 | red1000 0.3915 red4000 0.3948 ref_r 0.3834 (0.0034) ref_f 0.3894 (0.0044) z -1.09 | prod NaN | exact 8.9e-16 | cond 7.3e+02 2.5e+02 | 0.005s 0.062s 0.150s
+[tw] aig 130 upd     7436 | red1000 0.3147 red4000 0.3200 ref_r 0.3007 (0.0040) ref_f 0.3042 (0.0049) z -0.55 | prod NaN | exact 1.6e-15 | cond 5.7e+02 2.3e+02 | 0.004s 0.061s 0.152s
+[tw] aig 131 upd     7693 | red1000 0.3754 red4000 0.3790 ref_r 0.3675 (0.0034) ref_f 0.3585 (0.0045) z +1.58 | prod NaN | exact 2.2e-16 | cond 7.4e+02 3.1e+02 | 0.005s 0.059s 0.153s
+[tw] aig 132 upd     7949 | red1000 0.4272 red4000 0.4295 ref_r 0.4193 (0.0030) ref_f 0.4255 (0.0041) z -1.22 | prod NaN | exact 5.6e-16 | cond 7.2e+02 2.5e+02 | 0.004s 0.064s 0.155s
+[tw] aig 133 upd     8205 | red1000 0.3897 red4000 0.3937 ref_r 0.3806 (0.0034) ref_f 0.3824 (0.0044) z -0.33 | prod NaN | exact 5.6e-16 | cond 6.5e+02 2.9e+02 | 0.005s 0.072s 0.177s
+[tw] aig 134 upd     8462 | red1000 0.4027 red4000 0.4063 ref_r 0.3956 (0.0032) ref_f 0.3916 (0.0043) z +0.74 | prod NaN | exact 8.3e-16 | cond 7.1e+02 2.9e+02 | 0.004s 0.065s 0.171s
+[tw] aig 135 upd     8718 | red1000 0.3976 red4000 0.4005 ref_r 0.3980 (0.0032) ref_f 0.3932 (0.0043) z +0.90 | prod NaN | exact 5.6e-16 | cond 7.0e+02 2.8e+02 | 0.005s 0.082s 0.162s
+[tw] aig 136 upd     8974 | red1000 0.3571 red4000 0.3612 ref_r 0.3521 (0.0036) ref_f 0.3466 (0.0046) z +0.93 | prod NaN | exact 4.4e-16 | cond 6.8e+02 3.1e+02 | 0.011s 0.113s 0.165s
+[tw] aig 137 upd     9231 | red1000 0.3577 red4000 0.3615 ref_r 0.3519 (0.0036) ref_f 0.3559 (0.0046) z -0.68 | prod NaN | exact 6.7e-16 | cond 7.7e+02 3.0e+02 | 0.007s 0.068s 0.151s
+[tw] aig 138 upd     9487 | red1000 0.2896 red4000 0.2953 ref_r 0.2754 (0.0041) ref_f 0.2814 (0.0050) z -0.93 | prod NaN | exact 8.9e-16 | cond 6.9e+02 3.3e+02 | 0.004s 0.061s 0.153s
+[tw] aig 139 upd     9744 | red1000 0.4174 red4000 0.4196 ref_r 0.4200 (0.0030) ref_f 0.4175 (0.0042) z +0.49 | prod NaN | exact 5.0e-16 | cond 8.2e+02 3.1e+02 | 0.006s 0.060s 0.153s
+[tw] aig 140 upd    10000 | red1000 0.2889 red4000 0.2946 ref_r 0.2771 (0.0041) ref_f 0.2821 (0.0050) z -0.77 | prod NaN | exact 8.9e-16 | cond 7.2e+02 3.2e+02 | 0.004s 0.060s 0.151s
+[tw] aig 141 prior      1 | red1000 -0.5847 red4000 -0.5689 ref_r -0.5939 (0.0086) ref_f -0.6175 (0.0098) z +1.81 | prod NaN | exact 2.8e-17 | cond 2.1e+02 1.5e+02 | 0.004s 0.061s 0.154s
+[tw] aig 142 prior      2 | red1000 0.1945 red4000 0.1945 ref_r 0.2159 (0.0039) ref_f 0.2175 (0.0044) z -0.27 | prod NaN | exact 1.1e-16 | cond 4.1e+02 1.1e+02 | 0.008s 0.100s 0.151s
+[tw] aig 143 prior      3 | red1000 0.4873 red4000 0.4839 ref_r 0.4925 (0.0021) ref_f 0.4911 (0.0035) z +0.32 | prod NaN | exact 5.6e-16 | cond 1.2e+03 1.1e+03 | 0.004s 0.061s 0.153s
+[tw] aig 144 prior      4 | red1000 0.4200 red4000 0.4250 ref_r 0.4190 (0.0032) ref_f 0.4154 (0.0042) z +0.69 | prod NaN | exact 2.2e-16 | cond 3.7e+02 3.0e+02 | 0.004s 0.060s 0.151s
+[tw] aig 145 prior      5 | red1000 0.1525 red4000 0.1629 ref_r 0.1501 (0.0050) ref_f 0.1433 (0.0058) z +0.89 | prod NaN | exact 2.8e-16 | cond 1.5e+02 6.4e+02 | 0.004s 0.061s 0.149s
+[tw] aig 146 prior      6 | red1000 -0.7888 red4000 -0.7749 ref_r -0.8149 (0.0097) ref_f -0.8217 (0.0109) z +0.46 | prod NaN | exact 1.1e-16 | cond 1.4e+02 4.7e+02 | 0.006s 0.060s 0.150s
+[tw] aig 147 prior      7 | red1000 0.3145 red4000 0.3139 ref_r 0.3293 (0.0034) ref_f 0.3275 (0.0041) z +0.34 | prod NaN | exact 1.1e-16 | cond 5.4e+02 1.6e+02 | 0.004s 0.061s 0.151s
+[tw] aig 148 prior      8 | red1000 -1.2291 red4000 -1.2082 ref_r -1.2802 (0.0115) ref_f -1.2618 (0.0132) z -1.05 | prod NaN | exact 1.4e-16 | cond 1.1e+02 1.6e+02 | 0.004s 0.061s 0.153s
+[tw] aig 149 prior      9 | red1000 0.4195 red4000 0.4205 ref_r 0.4314 (0.0028) ref_f 0.4213 (0.0037) z +2.20 | prod NaN | exact 1.1e-16 | cond 2.4e+02 7.6e+02 | 0.006s 0.060s 0.151s
+[tw] aig 150 prior     10 | red1000 0.0357 red4000 0.0341 ref_r 0.0048 (0.0059) ref_f 0.0121 (0.0064) z -0.83 | prod NaN | exact 1.1e-16 | cond 3.9e+02 3.1e+01 | 0.006s 0.060s 0.150s
+[tw] aig 151 prior     11 | red1000 -0.0991 red4000 -0.0868 ref_r -0.1225 (0.0065) ref_f -0.1113 (0.0071) z -1.16 | prod NaN | exact 2.8e-16 | cond 1.1e+02 5.7e+02 | 0.004s 0.060s 0.150s
+[tw] aig 152 prior     12 | red1000 0.5410 red4000 0.5427 ref_r 0.5364 (0.0023) ref_f 0.5383 (0.0034) z -0.47 | prod NaN | exact 2.2e-16 | cond 1.7e+02 8.0e+01 | 0.004s 0.061s 0.152s
+[tw] aig 153 prior     13 | red1000 0.2761 red4000 0.2746 ref_r 0.2849 (0.0035) ref_f 0.2910 (0.0043) z -1.10 | prod NaN | exact 1.1e-16 | cond 9.5e+02 8.6e+02 | 0.004s 0.061s 0.150s
+[tw] aig 154 prior     14 | red1000 -0.3073 red4000 -0.3129 ref_r -0.2986 (0.0056) ref_f -0.2881 (0.0061) z -1.26 | prod NaN | exact 3.3e-16 | cond 8.4e+02 9.5e+02 | 0.004s 0.060s 0.151s
+[tw] aig 155 prior     15 | red1000 0.2843 red4000 0.2831 ref_r 0.3049 (0.0035) ref_f 0.2985 (0.0042) z +1.18 | prod NaN | exact 3.3e-16 | cond 5.3e+02 3.1e+02 | 0.004s 0.061s 0.150s
+[tw] aig 156 prior     16 | red1000 -0.8070 red4000 -0.7950 ref_r -0.8328 (0.0098) ref_f -0.8694 (0.0113) z +2.45 | prod NaN | exact 5.6e-17 | cond 1.9e+02 3.2e+02 | 0.004s 0.061s 0.150s
+[tw] aig 157 prior     17 | red1000 0.5523 red4000 0.5512 ref_r 0.5553 (0.0019) ref_f 0.5538 (0.0032) z +0.41 | prod NaN | exact 2.2e-16 | cond 4.0e+02 7.3e+01 | 0.006s 0.058s 0.152s
+[tw] aig 158 prior     18 | red1000 0.4891 red4000 0.4915 ref_r 0.4831 (0.0027) ref_f 0.4816 (0.0037) z +0.34 | prod NaN | exact 1.1e-16 | cond 3.5e+02 1.7e+02 | 0.006s 0.062s 0.571s
+[tw] aig 159 prior     19 | red1000 0.3944 red4000 0.3967 ref_r 0.3815 (0.0036) ref_f 0.3852 (0.0044) z -0.66 | prod NaN | exact 3.3e-16 | cond 3.7e+02 1.3e+02 | 0.004s 0.065s 0.159s
+[tw] aig 160 prior     20 | red1000 0.4280 red4000 0.4372 ref_r 0.4258 (0.0032) ref_f 0.4303 (0.0041) z -0.86 | prod NaN | exact 2.2e-16 | cond 1.3e+02 2.9e+02 | 0.006s 0.060s 0.156s
+[tw] aig 161 prior     21 | red1000 0.4398 red4000 0.4379 ref_r 0.4341 (0.0032) ref_f 0.4329 (0.0041) z +0.23 | prod NaN | exact 1.1e-16 | cond 5.3e+02 9.7e+01 | 0.006s 0.067s 0.153s
+[tw] aig 162 prior     22 | red1000 -0.2605 red4000 -0.2502 ref_r -0.2909 (0.0073) ref_f -0.2878 (0.0082) z -0.28 | prod NaN | exact 1.1e-16 | cond 4.0e+02 1.1e+03 | 0.004s 0.061s 0.156s
+[tw] aig 163 prior     23 | red1000 0.4175 red4000 0.4223 ref_r 0.4109 (0.0033) ref_f 0.4114 (0.0042) z -0.11 | prod NaN | exact 1.1e-16 | cond 3.2e+02 2.0e+02 | 0.006s 0.060s 0.152s
+[tw] aig 164 prior     24 | red1000 -0.6884 red4000 -0.6745 ref_r -0.7223 (0.0094) ref_f -0.7273 (0.0105) z +0.35 | prod NaN | exact 3.3e-16 | cond 1.6e+02 8.0e+02 | 0.004s 0.059s 0.159s
+[tw] aig 165 prior     25 | red1000 -0.2007 red4000 -0.1963 ref_r -0.2257 (0.0070) ref_f -0.2104 (0.0078) z -1.46 | prod NaN | exact 8.3e-16 | cond 9.2e+01 2.7e+03 | 0.004s 0.063s 0.150s
+[tw] aig 166 prior     26 | red1000 -0.4315 red4000 -0.4424 ref_r -0.4155 (0.0056) ref_f -0.4162 (0.0060) z +0.08 | prod NaN | exact 1.1e-16 | cond 2.9e+02 5.6e+01 | 0.004s 0.063s 0.152s
+[tw] aig 167 prior     27 | red1000 0.2078 red4000 0.2171 ref_r 0.2028 (0.0047) ref_f 0.1986 (0.0055) z +0.58 | prod NaN | exact 1.1e-16 | cond 1.6e+02 2.1e+02 | 0.006s 0.060s 0.152s
+[tw] aig 168 prior     28 | red1000 0.4451 red4000 0.4424 ref_r 0.4308 (0.0032) ref_f 0.4409 (0.0041) z -1.95 | prod NaN | exact 1.1e-16 | cond 6.8e+02 1.0e+02 | 0.004s 0.061s 0.152s
+[tw] aig 169 prior     29 | red1000 0.4869 red4000 0.4866 ref_r 0.4939 (0.0022) ref_f 0.4980 (0.0033) z -1.04 | prod NaN | exact 2.2e-16 | cond 4.6e+02 2.1e+02 | 0.004s 0.061s 0.153s
+[tw] aig 170 prior     30 | red1000 0.4164 red4000 0.4214 ref_r 0.4164 (0.0031) ref_f 0.4147 (0.0042) z +0.33 | prod NaN | exact 1.1e-16 | cond 3.7e+02 7.3e+02 | 0.004s 0.061s 0.152s
+[tw] aig 171 prior     31 | red1000 0.4242 red4000 0.4237 ref_r 0.4204 (0.0029) ref_f 0.4225 (0.0041) z -0.42 | prod NaN | exact 3.3e-16 | cond 7.9e+02 1.7e+03 | 0.004s 0.061s 0.154s
+[tw] aig 172 prior     32 | red1000 0.5380 red4000 0.5396 ref_r 0.5382 (0.0022) ref_f 0.5331 (0.0034) z +1.28 | prod NaN | exact 2.2e-16 | cond 3.0e+02 1.3e+02 | 0.006s 0.064s 0.156s
+[tw] aig 173 prior     33 | red1000 0.1035 red4000 0.1142 ref_r 0.0906 (0.0053) ref_f 0.0972 (0.0060) z -0.81 | prod NaN | exact 1.7e-16 | cond 2.2e+02 4.8e+02 | 0.006s 0.060s 0.165s
+[tw] aig 174 prior     34 | red1000 0.4950 red4000 0.4932 ref_r 0.4945 (0.0020) ref_f 0.5006 (0.0035) z -1.50 | prod NaN | exact 1.1e-16 | cond 7.0e+02 1.1e+03 | 0.004s 0.066s 0.167s
+[tw] aig 175 prior     35 | red1000 0.4584 red4000 0.4618 ref_r 0.4559 (0.0028) ref_f 0.4500 (0.0040) z +1.22 | prod NaN | exact 4.4e-16 | cond 5.0e+02 1.9e+02 | 0.004s 0.064s 0.159s
+[tw] aig 176 prior     36 | red1000 0.5039 red4000 0.5059 ref_r 0.5054 (0.0022) ref_f 0.4987 (0.0036) z +1.58 | prod NaN | exact 3.3e-16 | cond 4.8e+02 3.1e+02 | 0.006s 0.064s 0.157s
+[tw] aig 177 prior     37 | red1000 0.2135 red4000 0.2201 ref_r 0.1983 (0.0046) ref_f 0.2166 (0.0054) z -2.57 | prod NaN | exact 1.7e-16 | cond 5.3e+02 6.6e+02 | 0.004s 0.068s 0.156s
+[tw] aig 178 prior     38 | red1000 -0.4647 red4000 -0.4534 ref_r -0.4771 (0.0082) ref_f -0.4845 (0.0094) z +0.59 | prod NaN | exact 2.2e-16 | cond 4.6e+02 7.9e+02 | 0.004s 0.073s 0.164s
+[tw] aig 179 prior     39 | red1000 -2.0831 red4000 -2.0844 ref_r -2.0831 (0.0004) ref_f -2.0832 (0.0004) z +0.22 | prod NaN | exact 0.0e+00 | cond 5.5e+02 1.0e+02 | 0.004s 0.065s 0.172s
+[tw] aig 180 prior     40 | red1000 -0.1401 red4000 -0.1284 ref_r -0.1627 (0.0067) ref_f -0.1569 (0.0074) z -0.58 | prod NaN | exact 3.3e-16 | cond 3.8e+02 4.0e+02 | 0.004s 0.068s 0.160s
+[tw] aig 181 far       28 | red1000 0.3438 red4000 0.3491 ref_r 0.3345 (0.0037) ref_f 0.3411 (0.0047) z -1.11 | prod NaN | exact 8.9e-16 | cond 7.0e+02 2.8e+02 | 0.006s 0.067s 0.166s
+[tw] aig 182 far       43 | red1000 0.4390 red4000 0.4408 ref_r 0.4409 (0.0029) ref_f 0.4326 (0.0041) z +1.64 | prod NaN | exact 5.6e-16 | cond 7.0e+02 1.9e+02 | 0.006s 0.065s 0.163s
+[tw] aig 183 far      158 | red1000 0.3175 red4000 0.3225 ref_r 0.3087 (0.0038) ref_f 0.3176 (0.0048) z -1.45 | prod NaN | exact 5.0e-16 | cond 7.4e+02 4.5e+02 | 0.004s 0.064s 0.158s
+[tw] aig 184 far      252 | red1000 0.2876 red4000 0.2923 ref_r 0.2873 (0.0041) ref_f 0.2799 (0.0051) z +1.13 | prod NaN | exact 1.2e-15 | cond 8.8e+02 2.0e+02 | 0.004s 0.061s 0.151s
+[tw] aig 185 far      265 | red1000 0.4533 red4000 0.4542 ref_r 0.4468 (0.0028) ref_f 0.4509 (0.0040) z -0.85 | prod NaN | exact 5.6e-16 | cond 8.3e+02 2.0e+02 | 0.004s 0.061s 0.151s
+[tw] aig 186 far      276 | red1000 0.3631 red4000 0.3670 ref_r 0.3639 (0.0035) ref_f 0.3573 (0.0046) z +1.15 | prod NaN | exact 5.6e-16 | cond 6.9e+02 2.2e+02 | 0.006s 0.060s 0.152s
+[tw] aig 187 far      359 | red1000 0.3041 red4000 0.3096 ref_r 0.2921 (0.0040) ref_f 0.3029 (0.0049) z -1.70 | prod NaN | exact 2.8e-16 | cond 6.1e+02 3.5e+02 | 0.004s 0.061s 0.151s
+[tw] aig 188 far      371 | red1000 0.4232 red4000 0.4253 ref_r 0.4149 (0.0031) ref_f 0.4177 (0.0042) z -0.54 | prod NaN | exact 1.1e-15 | cond 7.7e+02 2.7e+02 | 0.006s 0.060s 0.151s
+[tw] aig 189 far      373 | red1000 0.2545 red4000 0.2615 ref_r 0.2487 (0.0043) ref_f 0.2507 (0.0052) z -0.29 | prod NaN | exact 1.3e-15 | cond 6.0e+02 3.7e+02 | 0.004s 0.060s 0.151s
+[tw] aig 190 far      414 | red1000 0.4372 red4000 0.4390 ref_r 0.4378 (0.0029) ref_f 0.4348 (0.0040) z +0.59 | prod NaN | exact 2.2e-16 | cond 7.4e+02 2.8e+02 | 0.004s 0.062s 0.154s
+[tw] aig 191 far      424 | red1000 0.4083 red4000 0.4108 ref_r 0.4063 (0.0031) ref_f 0.4113 (0.0042) z -0.97 | prod NaN | exact 6.7e-16 | cond 9.0e+02 3.7e+02 | 0.004s 0.061s 0.152s
+[tw] aig 192 far      449 | red1000 0.4621 red4000 0.4642 ref_r 0.4623 (0.0027) ref_f 0.4595 (0.0039) z +0.59 | prod NaN | exact 2.8e-16 | cond 6.5e+02 2.1e+02 | 0.006s 0.060s 0.150s
+[tw] aig 193 far      458 | red1000 0.4702 red4000 0.4713 ref_r 0.4684 (0.0026) ref_f 0.4723 (0.0038) z -0.85 | prod NaN | exact 8.3e-16 | cond 6.4e+02 2.3e+02 | 0.006s 0.060s 0.457s
+[tw] aig 194 far      478 | red1000 0.2258 red4000 0.2334 ref_r 0.2200 (0.0045) ref_f 0.2272 (0.0053) z -1.03 | prod NaN | exact 6.7e-16 | cond 6.5e+02 3.2e+02 | 0.004s 0.061s 0.152s
+[tw] aig 195 far      486 | red1000 0.4386 red4000 0.4412 ref_r 0.4352 (0.0029) ref_f 0.4362 (0.0040) z -0.21 | prod NaN | exact 2.2e-16 | cond 6.4e+02 3.1e+02 | 0.006s 0.059s 0.148s
+[tw] aig 196 far      508 | red1000 0.3085 red4000 0.3135 ref_r 0.2996 (0.0040) ref_f 0.2977 (0.0049) z +0.31 | prod NaN | exact 1.0e-15 | cond 7.6e+02 2.1e+02 | 0.004s 0.060s 0.151s
+[tw] aig 197 far      529 | red1000 0.3898 red4000 0.3933 ref_r 0.3822 (0.0032) ref_f 0.3894 (0.0043) z -1.33 | prod NaN | exact 1.4e-15 | cond 8.3e+02 4.0e+02 | 0.004s 0.060s 0.150s
+[tw] aig 198 far      549 | red1000 0.4390 red4000 0.4408 ref_r 0.4371 (0.0030) ref_f 0.4371 (0.0041) z +0.00 | prod NaN | exact 4.4e-16 | cond 7.0e+02 1.9e+02 | 0.004s 0.060s 0.150s
+[tw] aig 199 far      559 | red1000 0.3170 red4000 0.3231 ref_r 0.3126 (0.0039) ref_f 0.3139 (0.0048) z -0.21 | prod NaN | exact 4.4e-16 | cond 5.2e+02 3.6e+02 | 0.004s 0.060s 0.148s
+[tw] aig 200 far      564 | red1000 0.4776 red4000 0.4770 ref_r 0.4725 (0.0025) ref_f 0.4786 (0.0037) z -1.38 | prod NaN | exact 3.3e-16 | cond 8.8e+02 2.3e+02 | 0.004s 0.061s 0.151s
+┌ Info: CondaPkg: Waiting for lock to be freed. You may delete this file if no other process is resolving.
+└   lock_file = "<NSP_ROOT>/use_cases/6_extended_elb/julia_hmc/ELBNSPHMC/.CondaPkg/lock"
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+==TW SWEEP DONE==
+==EXIT 0==

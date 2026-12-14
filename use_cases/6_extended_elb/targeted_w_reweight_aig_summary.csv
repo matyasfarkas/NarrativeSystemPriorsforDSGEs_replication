@@ -1,0 +1,3 @@
+narrative,estimator,mean_d,sd_d,sd_d_within_chain,ess_frac,max_abs_shift_sd,param_max_shift,share_mean,share_mean_rw,share_p05_rw,share_p95_rw,share_p05,share_p95
+aig,red1000,-0.0350,0.0064,0.0064,1.0000,0.0022,cry,0.7594,0.7594,0.7230,0.8033,0.7230,0.8033
+aig,red4000,-0.0522,0.0065,0.0065,1.0000,0.0022,cry,0.7594,0.7594,0.7230,0.8033,0.7230,0.8033

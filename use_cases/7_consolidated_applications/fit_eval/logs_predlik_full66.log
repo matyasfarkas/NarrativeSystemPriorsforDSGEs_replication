@@ -1,0 +1,290 @@
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+[fullpost] elb: 16000 draws from 4 chains, mean cprobp 0.8493
+[fullpost] ei: 16000 draws from 4 chains, mean cprobp 0.7019
+[fullpost] sd: 16000 draws from 4 chains, mean cprobp 0.7444
+Starting Dynare (version 6.3).
+Calling Dynare with arguments: -DNOBS=236 noclearall nolog
+Starting preprocessing of the model file ...
+WARNING: in the 'steady_state_model' block, variable 'ewma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'epinfma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcapf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'cf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'invef' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'yf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'labf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'wf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rrf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'mc' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcap' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'k' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'c' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'inve' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'y' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'lab' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'w' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'r' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'a' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'b' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'g' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'qs' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'ms' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'spinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'sw' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kpf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kp' is not assigned a value
+Found 40 equation(s).
+Evaluating expressions...
+Computing static model derivatives (order 1).
+Normalizing the static model...
+Finding the optimal block decomposition of the static model...
+11 block(s) found:
+  9 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 13 feedback variable(s).
+Computing dynamic model derivatives (order 2).
+Normalizing the dynamic model...
+Finding the optimal block decomposition of the dynamic model...
+4 block(s) found:
+  2 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 12 feedback variable(s).
+Preprocessing completed.
+Preprocessing time: 0h00m00s.
+
+[Warning: Some of the parameters have no value (ccs, cinvs, crdpi) when using
+initial_estimation_checks. If these parameters are not initialized in a
+steadystate file or a steady_state_model-block, Dynare may not be able to solve
+the model. Note that simul, perfect_foresight_setup, and
+perfect_foresight_solver do not automatically call the steady state file.] 
+Initial value of the log posterior (or likelihood): -3991.2042
+Total computing time : 0h00m01s
+Note: 33 warning(s) encountered in the preprocessor
+Note: warning(s) encountered in MATLAB/Octave code
+[predlik] publ: 10000 parameter vector(s)
+[predlik] publ draw 500/10000 (36s)
+[predlik] publ draw 1000/10000 (58s)
+[predlik] publ draw 1500/10000 (81s)
+[predlik] publ draw 2000/10000 (109s)
+[predlik] publ draw 2500/10000 (130s)
+[predlik] publ draw 3000/10000 (161s)
+[predlik] publ draw 3500/10000 (188s)
+[predlik] publ draw 4000/10000 (212s)
+[predlik] publ draw 4500/10000 (233s)
+[predlik] publ draw 5000/10000 (254s)
+[predlik] publ draw 5500/10000 (275s)
+[predlik] publ draw 6000/10000 (296s)
+[predlik] publ draw 6500/10000 (317s)
+[predlik] publ draw 7000/10000 (343s)
+[predlik] publ draw 7500/10000 (363s)
+[predlik] publ draw 8000/10000 (386s)
+[predlik] publ draw 8500/10000 (407s)
+[predlik] publ draw 9000/10000 (427s)
+[predlik] publ draw 9500/10000 (449s)
+[predlik] publ draw 10000/10000 (470s)
+[predlik] publ: 10000 usable, 0 failed (470s)
+[predlik] upd: 10000 parameter vector(s)
+[predlik] upd draw 500/10000 (21s)
+[predlik] upd draw 1000/10000 (41s)
+[predlik] upd draw 1500/10000 (64s)
+[predlik] upd draw 2000/10000 (87s)
+[predlik] upd draw 2500/10000 (109s)
+[predlik] upd draw 3000/10000 (133s)
+[predlik] upd draw 3500/10000 (155s)
+[predlik] upd draw 4000/10000 (184s)
+[predlik] upd draw 4500/10000 (211s)
+[predlik] upd draw 5000/10000 (234s)
+[predlik] upd draw 5500/10000 (255s)
+[predlik] upd draw 6000/10000 (277s)
+[predlik] upd draw 6500/10000 (298s)
+[predlik] upd draw 7000/10000 (333s)
+[predlik] upd draw 7500/10000 (366s)
+[predlik] upd draw 8000/10000 (391s)
+[predlik] upd draw 8500/10000 (413s)
+[predlik] upd draw 9000/10000 (434s)
+[predlik] upd draw 9500/10000 (455s)
+[predlik] upd draw 10000/10000 (475s)
+[predlik] upd: 10000 usable, 0 failed (475s)
+[predlik] irf: 10000 parameter vector(s)
+[predlik] irf draw 500/10000 (23s)
+[predlik] irf draw 1000/10000 (46s)
+[predlik] irf draw 1500/10000 (66s)
+[predlik] irf draw 2000/10000 (96s)
+[predlik] irf draw 2500/10000 (120s)
+[predlik] irf draw 3000/10000 (146s)
+[predlik] irf draw 3500/10000 (168s)
+[predlik] irf draw 4000/10000 (191s)
+[predlik] irf draw 4500/10000 (214s)
+[predlik] irf draw 5000/10000 (236s)
+[predlik] irf draw 5500/10000 (257s)
+[predlik] irf draw 6000/10000 (279s)
+[predlik] irf draw 6500/10000 (301s)
+[predlik] irf draw 7000/10000 (323s)
+[predlik] irf draw 7500/10000 (344s)
+[predlik] irf draw 8000/10000 (367s)
+[predlik] irf draw 8500/10000 (390s)
+[predlik] irf draw 9000/10000 (413s)
+[predlik] irf draw 9500/10000 (434s)
+[predlik] irf draw 10000/10000 (456s)
+[predlik] irf: 10000 usable, 0 failed (456s)
+[predlik] hf: 10000 parameter vector(s)
+[predlik] hf draw 500/10000 (40s)
+[predlik] hf draw 1000/10000 (62s)
+[predlik] hf draw 1500/10000 (83s)
+[predlik] hf draw 2000/10000 (105s)
+[predlik] hf draw 2500/10000 (126s)
+[predlik] hf draw 3000/10000 (146s)
+[predlik] hf draw 3500/10000 (167s)
+[predlik] hf draw 4000/10000 (187s)
+[predlik] hf draw 4500/10000 (208s)
+[predlik] hf draw 5000/10000 (228s)
+[predlik] hf draw 5500/10000 (249s)
+[predlik] hf draw 6000/10000 (270s)
+[predlik] hf draw 6500/10000 (290s)
+[predlik] hf draw 7000/10000 (311s)
+[predlik] hf draw 7500/10000 (331s)
+[predlik] hf draw 8000/10000 (351s)
+[predlik] hf draw 8500/10000 (373s)
+[predlik] hf draw 9000/10000 (394s)
+[predlik] hf draw 9500/10000 (416s)
+[predlik] hf draw 10000/10000 (438s)
+[predlik] hf: 10000 usable, 0 failed (438s)
+[predlik] vix: 3000 parameter vector(s)
+[predlik] vix draw 500/3000 (22s)
+[predlik] vix draw 1000/3000 (42s)
+[predlik] vix draw 1500/3000 (63s)
+[predlik] vix draw 2000/3000 (84s)
+[predlik] vix draw 2500/3000 (104s)
+[predlik] vix draw 3000/3000 (125s)
+[predlik] vix: 3000 usable, 0 failed (125s)
+[predlik] rstar: 10000 parameter vector(s)
+[predlik] rstar draw 500/10000 (21s)
+[predlik] rstar draw 1000/10000 (43s)
+[predlik] rstar draw 1500/10000 (64s)
+[predlik] rstar draw 2000/10000 (85s)
+[predlik] rstar draw 2500/10000 (106s)
+[predlik] rstar draw 3000/10000 (126s)
+[predlik] rstar draw 3500/10000 (147s)
+[predlik] rstar draw 4000/10000 (168s)
+[predlik] rstar draw 4500/10000 (188s)
+[predlik] rstar draw 5000/10000 (209s)
+[predlik] rstar draw 5500/10000 (229s)
+[predlik] rstar draw 6000/10000 (250s)
+[predlik] rstar draw 6500/10000 (271s)
+[predlik] rstar draw 7000/10000 (292s)
+[predlik] rstar draw 7500/10000 (313s)
+[predlik] rstar draw 8000/10000 (332s)
+[predlik] rstar draw 8500/10000 (354s)
+[predlik] rstar draw 9000/10000 (375s)
+[predlik] rstar draw 9500/10000 (395s)
+[predlik] rstar draw 10000/10000 (416s)
+[predlik] rstar: 10000 usable, 0 failed (416s)
+[predlik] elb: 16000 parameter vector(s)
+[predlik] elb draw 500/16000 (21s)
+[predlik] elb draw 1000/16000 (42s)
+[predlik] elb draw 1500/16000 (62s)
+[predlik] elb draw 2000/16000 (83s)
+[predlik] elb draw 2500/16000 (104s)
+[predlik] elb draw 3000/16000 (124s)
+[predlik] elb draw 3500/16000 (146s)
+[predlik] elb draw 4000/16000 (167s)
+[predlik] elb draw 4500/16000 (187s)
+[predlik] elb draw 5000/16000 (209s)
+[predlik] elb draw 5500/16000 (231s)
+[predlik] elb draw 6000/16000 (252s)
+[predlik] elb draw 6500/16000 (273s)
+[predlik] elb draw 7000/16000 (294s)
+[predlik] elb draw 7500/16000 (315s)
+[predlik] elb draw 8000/16000 (335s)
+[predlik] elb draw 8500/16000 (355s)
+[predlik] elb draw 9000/16000 (377s)
+[predlik] elb draw 9500/16000 (398s)
+[predlik] elb draw 10000/16000 (418s)
+[predlik] elb draw 10500/16000 (439s)
+[predlik] elb draw 11000/16000 (459s)
+[predlik] elb draw 11500/16000 (480s)
+[predlik] elb draw 12000/16000 (501s)
+[predlik] elb draw 12500/16000 (521s)
+[predlik] elb draw 13000/16000 (542s)
+[predlik] elb draw 13500/16000 (563s)
+[predlik] elb draw 14000/16000 (584s)
+[predlik] elb draw 14500/16000 (604s)
+[predlik] elb draw 15000/16000 (625s)
+[predlik] elb draw 15500/16000 (646s)
+[predlik] elb draw 16000/16000 (666s)
+[predlik] elb: 16000 usable, 0 failed (667s)
+[predlik] ei: 16000 parameter vector(s)
+[predlik] ei draw 500/16000 (20s)
+[predlik] ei draw 1000/16000 (42s)
+[predlik] ei draw 1500/16000 (66s)
+[predlik] ei draw 2000/16000 (88s)
+[predlik] ei draw 2500/16000 (117s)
+[predlik] ei draw 3000/16000 (139s)
+[predlik] ei draw 3500/16000 (161s)
+[predlik] ei draw 4000/16000 (183s)
+[predlik] ei draw 4500/16000 (207s)
+[predlik] ei draw 5000/16000 (227s)
+[predlik] ei draw 5500/16000 (249s)
+[predlik] ei draw 6000/16000 (271s)
+[predlik] ei draw 6500/16000 (291s)
+[predlik] ei draw 7000/16000 (313s)
+[predlik] ei draw 7500/16000 (335s)
+[predlik] ei draw 8000/16000 (359s)
+[predlik] ei draw 8500/16000 (380s)
+[predlik] ei draw 9000/16000 (402s)
+[predlik] ei draw 9500/16000 (424s)
+[predlik] ei draw 10000/16000 (445s)
+[predlik] ei draw 10500/16000 (465s)
+[predlik] ei draw 11000/16000 (488s)
+[predlik] ei draw 11500/16000 (511s)
+[predlik] ei draw 12000/16000 (535s)
+[predlik] ei draw 12500/16000 (566s)
+[predlik] ei draw 13000/16000 (586s)
+[predlik] ei draw 13500/16000 (608s)
+[predlik] ei draw 14000/16000 (632s)
+[predlik] ei draw 14500/16000 (670s)
+[predlik] ei draw 15000/16000 (698s)
+[predlik] ei draw 15500/16000 (720s)
+[predlik] ei draw 16000/16000 (741s)
+[predlik] ei: 16000 usable, 0 failed (742s)
+[predlik] sd: 16000 parameter vector(s)
+[predlik] sd draw 500/16000 (23s)
+[predlik] sd draw 1000/16000 (49s)
+[predlik] sd draw 1500/16000 (72s)
+[predlik] sd draw 2000/16000 (104s)
+[predlik] sd draw 2500/16000 (125s)
+[predlik] sd draw 3000/16000 (146s)
+[predlik] sd draw 3500/16000 (168s)
+[predlik] sd draw 4000/16000 (188s)
+[predlik] sd draw 4500/16000 (209s)
+[predlik] sd draw 5000/16000 (230s)
+[predlik] sd draw 5500/16000 (250s)
+[predlik] sd draw 6000/16000 (271s)
+[predlik] sd draw 6500/16000 (296s)
+[predlik] sd draw 7000/16000 (334s)
+[predlik] sd draw 7500/16000 (363s)
+[predlik] sd draw 8000/16000 (391s)
+[predlik] sd draw 8500/16000 (420s)
+[predlik] sd draw 9000/16000 (448s)
+[predlik] sd draw 9500/16000 (472s)
+[predlik] sd draw 10000/16000 (502s)
+[predlik] sd draw 10500/16000 (541s)
+[predlik] sd draw 11000/16000 (569s)
+[predlik] sd draw 11500/16000 (601s)
+[predlik] sd draw 12000/16000 (627s)
+[predlik] sd draw 12500/16000 (651s)
+[predlik] sd draw 13000/16000 (674s)
+[predlik] sd draw 13500/16000 (700s)
+[predlik] sd draw 14000/16000 (721s)
+[predlik] sd draw 14500/16000 (742s)
+[predlik] sd draw 15000/16000 (762s)
+[predlik] sd draw 15500/16000 (783s)
+[predlik] sd draw 16000/16000 (804s)
+[predlik] sd: 16000 usable, 0 failed (804s)
+==PREDLIK DONE== sw236full66

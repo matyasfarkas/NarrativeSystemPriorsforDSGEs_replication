@@ -1,0 +1,13 @@
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+[publ] 4 chains, 500000 kept draws; mean cprobp: MCMC files 0.6438, table draw file 0.6435
+[MDD publ] log MDD at p=0.5: -905.09 | range over p=0.1..0.9: -905.22 to -905.00
+[irf] 4 chains, 3000000 kept draws; mean cprobp: MCMC files 0.8521, table draw file 0.8535
+[MDD irf] log MDD at p=0.5: -1327.92 | range over p=0.1..0.9: -1328.15 to -1327.92
+{Error using load
+Unable to find file or directory '<HOME>/Documents/GitHub/system
+prior/NSP/use_cases/2_hf_mp_instruments/estimation/Smets_Wouters_2007_45_me_ext66t_f66/Output/Smets_Wouters_2007_45_me_ext66t_f66_results.mat'.
+
+Error in mdd_dynare (line 55)
+    r = load(fullfile(R{i,2}, 'Output', [R{i,4} '_results.mat']), 'bayestopt_');
+} 
