@@ -1,7 +1,7 @@
 # Replication package: Narrative System Priors for DSGEs
 
-Matyas Farkas and Zoltan Jakab. Package built on 2026-11-22 by `NSP/build_replication_package.sh` from the authors'
-working tree, for the draft of 2026-11-10 (`redraft_2026-11-10`). The file lists in that script are the package
+Matyas Farkas and Zoltan Jakab. Package built on 2026-12-21 by `NSP/build_replication_package.sh` from the authors'
+working tree, for the draft in `redraft_2026-11-10` as of 2026-12-21. The file lists in that script are the package
 manifest. Do not edit this folder by hand: edit `NSP/`, re-run the build, then commit here.
 
 ## What the package reproduces
@@ -11,8 +11,10 @@ manifest. Do not edit this folder by hand: edit `NSP/`, re-run the build, then c
   AI-G) and all rows: parameter means, Phillips-curve slope, log marginal data density, log predictive density at
   h = 1, 4, 8, post-pandemic supply share, sacrifice ratio, and the R-hats in the table note.
 - **Figures** in Section 4 and the appendices: `fig:prior_irfs`, `fig:prior_smoothed_em`, `fig:elb_smoothed_em`,
-  `fig:sd_share`, `fig:payoff`, `fig:nsp_irf_std`, `fig:nsp_irf_sys`, `fig:prior_irfs_unscaled`, and the third-party
-  `fig:GiannonePrimiceri`.
+  `fig:sd_share`, `fig:surface`, `fig:payoff`, `fig:nsp_irf_std`, `fig:nsp_irf_sys`, `fig:prior_irfs_unscaled`, and the
+  third-party `fig:GiannonePrimiceri`.
+- **Section 4.4** (`sec:identification`, added 2026-12-21): `tab:two_modes`, `fig:surface` and the numbers in the text
+  (the two modes of the Updated posterior on 1966-2025, the narrative kernels at both modes, the E+I fit loss).
 - **Appendices**: A (no numbers), B (`tab:sr_ablation`, `tab:gali_robustness`, the unscaled prior responses),
   C (`tab:w_accuracy`, the in-chain W checks, the collapse of the sequential sampler), D (the AI elicitation:
   prompts, raw answers, tally rule, `tab:ai_answers`, `tab:ai_validation`).
@@ -86,6 +88,7 @@ data/                       SW07 original data, VIX (FRED), shadow-rate workbook
 use_cases/
   1_irf_matching/           IRF column (step2...), Canova et al. target (step1..., output/hf_irfs.mat),
                             SW07 Baseline (published SW07 estimation output), prior-predictive figures, twomode/
+                            (footnote 9 on 1966-2004; tab:two_modes on 1966-2025)
   2_hf_mp_instruments/      HF and VIX columns (estimation/)
   3_narrative_restrictions/ common data copy read by the Julia scripts (post_pandemic/.../sd66/),
                             prior smoothed-shock figure (volcker_disinflation/)
@@ -117,7 +120,7 @@ Run the stages in order. "Shipped result" is the file in this package that holds
 | `E/rstar_external.mat` | `E/extract_rstar_external.m` (needs a local clone of the external repository `rstarBrookings2017`, vintage 250825, in `RSTAR_REPO`) | external |
 | `data/hf_mp_shocks/quarterly_vix.mat` | `data/hf_mp_shocks/extract_vix_data.m` | `VIXCLS.csv`, `VIXCLS_complete.csv` |
 
-The common sample is 1966Q1-2025Q4 with 2020Q1-Q3 missing (`usmodel_data_extended_covidmissing.mat`; four
+The common sample is 1966Q1-2025Q4 with 2020Q1-Q3 missing (`usmodel_data_extended_covidmissing.mat`; five
 byte-identical copies, because each mod and driver reads the data file in its own folder). Published uses the
 original SW07 data (`usmodel_data.mat`, 1966Q1-2004Q4).
 
@@ -173,7 +176,10 @@ Do not run two `predlik_*`/`fit_eval` jobs at once in `fit_eval/` (shared Dynare
 | Table 2, sacrifice ratio; App. B `tab:sr_ablation` | `sacrifice_ratio_v3(500)`, `sacrifice_ratio_ai(500)` in `scripts/` | `output/sw/sacrifice_ratio_v3_summary.csv` (`sr12_med`), `sacrifice_ratio_ai_summary.csv`, `sacrifice_ratio_common_counterfactual.csv` | same (`sacrifice_ratio_counterfactual.csv` is the identical older copy cited in App. B) |
 | Table 2 note, R-hats | `run_julia_postprocessing.sh rhat_elb rhat_pt` (ELB, E+I, S/D, AI-G; console); Dynare columns: `S66/rhat_*.csv` | `E/logs_replication/rhat_*.log` | `S66/rhat_*.csv`, `E/logs_ai/post_full.log` |
 | Sec. 4.1: 97 percent solve, 37 percent, SR below 1.7 in under 1 percent of draws | `scripts/check_prior_sr.m` (run from `scripts/`; console) | console | `sw07_prior_irf_analysis_results.mat` |
-| Sec. 4.2 two-mode footnote | `1_irf_matching/twomode/run_twomode.m`, then `run_julia_postprocessing.sh twomode` | `twomode/twomode_points.csv`, `twomode_irfs.csv`; `E/logs_volcker_episode/twomode_postfit.log` | same |
+| Sec. 4.2 two-mode footnote (1966-2004: 0.08, 5.7, 12.0) | `1_irf_matching/twomode/run_twomode.m` | `twomode/twomode_points.csv`, `twomode_irfs.csv` | same (`twomode_postfit.jl` and its log are provenance of a number dropped on 2026-12-21) |
+| Sec. 4.4, `tab:two_modes`: the two modes on 1966-2025 (theta_p, slope, sacrifice ratio; gaps 12.4, 8.3, 4.2 in log likelihood, prior, posterior) | `1_irf_matching/twomode/run_twomode66.m` (Dynare, `tm_base66.mod`, csminwel from five starts), then `table_two_modes.m` | `twomode/twomode66_points.csv`, `m66_from_*.mat`, `table_two_modes.tex` (rows pasted into `sec4_applications.tex`) | same |
+| Sec. 4.4: kernels at the two modes (second minus first: IRF +17.8, ELB +58.5, S/D -38.1) | after `run_twomode66.m`: `run_julia_postprocessing.sh ident` (`ident_twomode.jl`) | `E/ident_twomode.csv` | same; `E/logs_sd_mc/ident_twomode.log` |
+| Sec. 4.4: E+I log likelihood 16.8 below Updated, averaged over the draws | `scripts/ll_sr_scatter(500)` (Dynare; `fit_eval.mod` evaluator) | `C/output/sw/ll_sr_draws.csv` (mean of `ll` by column) | same; `C/logs/ll_sr_scatter.log` |
 | Sec. 4: ELB expansionary in 1 of 28 quarters vs 16 | `run_julia_postprocessing.sh empaths` | `E/elb_em_summary_common.csv` | same |
 | Sec. 4: Updated supply share 57 percent (43-77) | `run_julia_postprocessing.sh shares` | `E/shares_updated_draws.csv` | same |
 | Sec. 4: AI-V shock 2.5 / 1.4 sd, positive in every draw; AI-G share 76 percent | `run_julia_postprocessing.sh ai` (`precheck_ai.jl`, console; `ai_postprocess.jl`) | console; `E/ai_postprocess.csv` | `E/ai_postprocess.csv` |
@@ -186,6 +192,7 @@ Do not run two `predlik_*`/`fit_eval` jobs at once in `fit_eval/` (shared Dynare
 | `fig:prior_smoothed_em` (`prior_smoothed_em_motivation.pdf`) | `3_narrative_restrictions/volcker_disinflation/plot_prior_smoothed_em_post2004.m` (the Dynare step `run_prior_smoothed_em.m` is optional, Known issues 8) | `sw07_prior_smoothed_em_extended_results.mat` (shipped) |
 | `fig:elb_smoothed_em` (`fig_elb_em_common.pdf`) | `run_julia_postprocessing.sh empaths`, then `scripts/build_elb_em_common.m` | `E/elb_em_paths_common.csv` (shipped) |
 | `fig:sd_share` (`fig_sd_share_s66.pdf`) | `run_julia_postprocessing.sh shares`, Stage 3 S/D chains, then `scripts/build_section4_figures.m` | `E/shares_updated_draws.csv`, `PKG/output_sd_plugin/`, `PKG/output_sd_pt/` |
+| `fig:surface` (`fig_surface_nsp.pdf`) | `run_julia_postprocessing.sh surface` (`surface_nsp.jl`, about 20 minutes), then `scripts/fig_surface_models.m`; `scripts/surface_onetoone_check.m` checks that the plane maps one to one into the slope-sacrifice ratio plane on the region drawn | `E/surface_nsp.csv`, `twomode/twomode66_points.csv`, the two sacrifice-ratio summaries (all shipped) |
 | `fig:payoff` (`fig_payoff.pdf`) | `scripts/fig_payoff.m` | the two sacrifice-ratio summaries (shipped) |
 | `fig:nsp_irf_std`, `fig:nsp_irf_sys` (`irf_comparison_v3_p1.pdf`, `_p2.pdf`) | `scripts/plot_irf_comparison_v3(500)` | all draw files, `hf_irfs.mat`, prior and SW07 Baseline results; summary `output/sw/irf_comparison_v3_summary.csv` |
 | `fig:prior_irfs_unscaled` (App. B) | `1_irf_matching/step2.../plot_prior_irfs_unscaled.m` | prior results (shipped) |
@@ -231,6 +238,10 @@ These need only the shipped files (and Dynare where noted):
   `plot_prior_smoothed_em_post2004.m`: four of the figures.
 - `scripts/check_prior_sr.m` (from `scripts/`): the Sec. 4.1 prior-predictive numbers.
 - The Gali results files can be opened in MATLAB to compare with `tab:gali_robustness`.
+- Sec. 4.4, all from the shipped mode files: `table_two_modes.m` and `scripts/fig_surface_models.m` (seconds, no
+  Dynare) give `tab:two_modes` and `fig:surface`; `scripts/surface_onetoone_check.m` prints the one-to-one check;
+  `run_julia_postprocessing.sh ident surface` recomputes `ident_twomode.csv` and `surface_nsp.csv`; `ident_irfk_parity.jl`
+  checks the Julia IRF kernel against the Dynare one (`run_twomode66.m` itself needs the draws, Known issues 32).
 
 ## Targeted normalizing weight: verification (2026-11-22)
 
@@ -329,8 +340,8 @@ reproduction.
    shipped. Regenerating them means running `Smets_Wouters_2007_45.mod` (2 x 50,000 MH draws).
 
 **Paper text or table possibly stale**
-7. Table 2 note R-hats: the S/D entry "1.03; share 1.0004" is the old normalize-once value; the per-draw-W chains give
-   1.018 (cmaw) and 1.0003 (`rhat_pt.jl`). r\*: the paper says 1.01, `rhat_rstar66.csv` gives 1.012 and the
+7. Table 2 note R-hats: the S/D entry now gives the per-draw-W values, 1.018 (cmaw) and 1.0003 for the share
+   (`rhat_pt.jl`). r\*: the paper says 1.01, `rhat_rstar66.csv` gives 1.012 and the
    2026-10-30 split-R-hat audit 1.028. ELB 1.08 / 1.02 came from a deleted script; `elb_full_summary.jl` is the
    in-package equivalent.
 8. `fig:prior_smoothed_em` is built from a results file of 2026-06-10 computed on the June-vintage extended data
@@ -398,10 +409,23 @@ reproduction.
     `vix66_is_ckpt_3000.mat`) would be about -1562.2 with the targeted W. The paper has not been changed.
 30. ELB, E+I: the divisor 2^-28 is exact for a kernel at the shocks; for the kernel at the smoothed shocks used in
     Table 2 the exact W is 0.28 (ELB) and 0.19 (E+I) log points smaller. The posteriors move by at most 0.06 sd; the
-    log MDDs would rise by 0.28 and 0.19.
+    log MDDs would rise by 0.28 and 0.19. Since 2026-12-14 the Table 2 note and Section 3 say so; the cells are
+    unchanged.
 31. r\*: Table 2 does not normalize the r\* kernel. Its exact W varies across the r\* posterior (log W sd 1.13), so
     normalizing would move the posterior (the r\* innovation sd by -1.6 posterior sd); this is a modelling choice left
     to the authors.
+
+**Identification subsection (Sec. 4.4, added 2026-12-21)**
+32. `run_twomode66.m` first averages `S66/draws_irf66_10k.csv` and `S66/draws_ei66_full.csv` (not shipped) into
+    `irf66_mean_start.mat` and `ei66_mean_start.mat` (shipped). Without the draws, skip that loop (the block headed
+    "starts from posterior means") and the rest of the script re-finds the modes from the shipped start files.
+33. `scripts/ll_sr_scatter.m` needs the six draw files in `S66/` (`draws_{upd66,hf66,irf66}_10k.csv`,
+    `draws_{elb66,ei66,sd66}_full.csv`) and, for its check against the log likelihood stored by the Julia chains,
+    `PKG/output_elb_full_ext/` and `PKG/output_ei_full/`. It also writes `ll_sr_scatter.{pdf,png}`, which the paper does
+    not use. `ident_sr_parity.jl` needs `draws_upd66_10k.csv` and `draws_ei66_full.csv`.
+34. `fig_surface_models.m`, like `fig_payoff.m`, types the Table 2 slopes into a vector; the sacrifice ratios are read
+    from the shipped summaries. The dots are placed by these two statistics; the posteriors themselves are not on the
+    plane drawn.
 
 ## Changes from the September 2026 package
 
@@ -422,3 +446,11 @@ two chain drivers give the same draws as the copies from before the reduced-W mo
 (`E/logs_targeted_w/driver_regression.log`). Corrected in
 that pass: the sweep invocation in the driver table, the no-jitter column of `targeted_w_sweep_summary.jl` (always
 NaN before), and several timings, ranges and roundings in `targeted_w_verification.md`.
+
+Added on 2026-12-21: the identification subsection (Sec. 4.4): the two modes on 1966-2025 (`run_twomode66.m`,
+`tm_base66.mod`, the mode and start files, `table_two_modes.m`), the narrative kernels at the modes
+(`ident_twomode.jl`), the posterior surface and its figure (`surface_nsp.jl`, `fig_surface_models.m`,
+`surface_onetoone_check.m`), the log likelihood over the draws (`ll_sr_scatter.m`), the Julia-Dynare parity checks
+(`ident_irfk_parity.jl`, `ident_sr_parity.jl`, `PKG/src/ident_tools.jl`), the launcher steps `ident`, `surface` and
+`ident_parity`, and Known issues 32-34. The 1966-2025 comparison of the original-data modes (`twomode_postfit.jl`) no
+longer backs a number in the paper and runs only when named.

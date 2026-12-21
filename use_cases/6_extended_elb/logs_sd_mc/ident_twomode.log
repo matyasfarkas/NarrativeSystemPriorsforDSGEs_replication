@@ -1,0 +1,43 @@
+Remove redundant variables in non-stochastic steady state problem:	0.698 seconds
+Set up non-stochastic steady state problem:				7.068 seconds
+Find non-stochastic steady state:					1.849 seconds
+Take symbolic derivatives up to first order:				2.78 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.346 seconds
+Set up non-stochastic steady state problem:				0.533 seconds
+Find non-stochastic steady state:					0.653 seconds
+Take symbolic derivatives up to first order:				0.13 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[ident] start_upd66_mode         ll66-25 -1238.379 (66-04 -831.106, 05-19|.. -269.251, 20-25|.. -138.021) | logR ELB -413.320 E+I -446.078 S/D   1.588 IRF  -11.685 | thp 0.756 kap 0.0137
+[ident] mode_from_upd66_mode     ll66-25 -1238.379 (66-04 -831.106, 05-19|.. -269.251, 20-25|.. -138.021) | logR ELB -413.327 E+I -446.084 S/D   1.638 IRF  -11.685 | thp 0.756 kap 0.0137
+[ident] start_publ_mode_orig     ll66-25 -1433.401 (66-04 -800.217, 05-19|.. -434.043, 20-25|.. -199.141) | logR ELB -299.191 E+I -336.230 S/D   2.137 IRF  -28.385 | thp 0.645 kap 0.0279
+[ident] mode_from_publ_mode_orig ll66-25 -1238.378 (66-04 -831.107, 05-19|.. -269.251, 20-25|.. -138.021) | logR ELB -413.298 E+I -446.056 S/D   1.606 IRF  -11.678 | thp 0.756 kap 0.0137
+[ident] start_second_mode_orig   ll66-25 -1433.705 (66-04 -799.357, 05-19|.. -430.040, 20-25|.. -204.308) | logR ELB -246.477 E+I -285.425 S/D  -1.537 IRF  -16.368 | thp 0.739 kap 0.0133
+[ident] mode_from_second_mode_orig ll66-25 -1225.962 (66-04 -821.702, 05-19|.. -264.335, 20-25|.. -139.925) | logR ELB -354.843 E+I -395.610 S/D -36.477 IRF    6.067 | thp 0.881 kap 0.0032
+[ident] start_irf66_mean         ll66-25 -1254.637 (66-04 -842.860, 05-19|.. -275.616, 20-25|.. -136.161) | logR ELB -506.880 E+I -551.166 S/D -123.097 IRF   42.243 | thp 0.853 kap 0.0039
+[ident] mode_from_irf66_mean     ll66-25 -1238.378 (66-04 -831.106, 05-19|.. -269.251, 20-25|.. -138.020) | logR ELB -413.281 E+I -446.041 S/D   1.520 IRF  -11.672 | thp 0.756 kap 0.0137
+[ident] start_ei66_mean          ll66-25 -1262.478 (66-04 -840.426, 05-19|.. -281.907, 20-25|.. -140.145) | logR ELB   17.584 E+I   -3.420 S/D   1.559 IRF  -83.324 | thp 0.702 kap 0.0239
+[ident] mode_from_ei66_mean      ll66-25 -1238.379 (66-04 -831.107, 05-19|.. -269.251, 20-25|.. -138.021) | logR ELB -413.287 E+I -446.045 S/D   1.591 IRF  -11.677 | thp 0.756 kap 0.0137
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+==IDENT TWOMODE DONE==

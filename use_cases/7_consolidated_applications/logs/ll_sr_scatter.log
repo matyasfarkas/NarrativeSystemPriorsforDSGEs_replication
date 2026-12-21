@@ -1,0 +1,78 @@
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+Starting Dynare (version 6.3).
+Calling Dynare with arguments: -DNOBS=240 noclearall nolog
+Starting preprocessing of the model file ...
+WARNING: in the 'steady_state_model' block, variable 'ewma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'epinfma' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcapf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pkf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'cf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'invef' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'yf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'labf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'wf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rrf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'mc' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'zcap' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'rk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'k' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pk' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'c' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'inve' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'y' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'lab' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'pinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'w' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'r' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'a' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'b' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'g' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'qs' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'ms' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'spinf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'sw' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kpf' is not assigned a value
+WARNING: in the 'steady_state_model' block, variable 'kp' is not assigned a value
+Found 40 equation(s).
+Evaluating expressions...
+Computing static model derivatives (order 1).
+Normalizing the static model...
+Finding the optimal block decomposition of the static model...
+11 block(s) found:
+  9 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 13 feedback variable(s).
+Computing dynamic model derivatives (order 2).
+Normalizing the dynamic model...
+Finding the optimal block decomposition of the dynamic model...
+4 block(s) found:
+  2 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 13 equation(s)
+                                 and 12 feedback variable(s).
+Preprocessing completed.
+Preprocessing time: 0h00m00s.
+
+[Warning: Some of the parameters have no value (ccs, cinvs, crdpi) when using
+initial_estimation_checks. If these parameters are not initialized in a
+steadystate file or a steady_state_model-block, Dynare may not be able to solve
+the model. Note that simul, perfect_foresight_setup, and
+perfect_foresight_solver do not automatically call the steady state file.] 
+Initial value of the log posterior (or likelihood): -4035.8277
+Total computing time : 0h00m01s
+Note: 33 warning(s) encountered in the preprocessor
+Note: warning(s) encountered in MATLAB/Octave code
+[llsr] Updated n=500 ll mean -1254.40 [min -1276.51 max -1241.04] SR12 median 3.13 failed ll 0 sr 0 (3s)
+[llsr] HF      n=500 ll mean -1254.88 [min -1271.67 max -1241.16] SR12 median 3.50 failed ll 0 sr 0 (2s)
+[llsr] IRF     n=500 ll mean -1258.23 [min -1274.82 max -1243.14] SR12 median 10.14 failed ll 0 sr 0 (2s)
+[llsr] ELB     n=500 ll mean -1262.40 [min -1285.05 max -1250.25] SR12 median 6.66 failed ll 0 sr 0 (2s)
+[llsr] ELB     check vs stored Julia ll at 5 draws: max |diff| 1.36e-09
+[llsr] E+I     n=500 ll mean -1271.19 [min -1295.41 max -1255.22] SR12 median 1.67 failed ll 0 sr 0 (2s)
+[llsr] E+I     check vs stored Julia ll at 5 draws: max |diff| 2.09e-10
+[llsr] S/D     n=500 ll mean -1254.01 [min -1272.80 max -1236.24] SR12 median 2.67 failed ll 0 sr 0 (2s)
+FALLBACK (log once): Fallback to SW vertex for line stipple
+FALLBACK (log once): Fallback to SW vertex processing, m_disable_code: 2000
+FALLBACK (log once): Fallback to SW vertex processing in drawCore, m_disable_code: 2000
+==LLSR DONE==

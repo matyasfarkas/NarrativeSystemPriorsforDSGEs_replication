@@ -48,8 +48,20 @@ want ai && "$JULIA_BIN" $JP ../8_ai_prior/estimation/precheck_gfc.jl > logs_repl
 # AI-G log MDD increment log E_Upd[S/W] (0.223 in Nov.); bf_gfc_save.jl runs bf_gfc.jl and stores it for
 # assemble_table2_mdd.m in 8_ai_prior/estimation/bf_gfc_logESW.csv
 want ai && "$JULIA_BIN" $JP ../8_ai_prior/estimation/bf_gfc_save.jl > logs_replication/bf_gfc.log 2>&1
-# Two-mode footnote, "0.4 on data through 2025" (logs_volcker_episode/twomode_postfit.log; needs 1_irf_matching/twomode)
-want twomode && "$JULIA_BIN" $JP twomode_postfit.jl > logs_replication/twomode_postfit.log 2>&1
+# Sec. 4 identification (sec:identification, 2026-12-14): log likelihood by subsample and the log kernels of the ELB,
+# E+I and S/D priors at the starts and modes of 1_irf_matching/twomode/run_twomode66.m (ident_twomode.csv; second minus
+# first mode: IRF +17.8, ELB +58.5, S/D -38.1). Needs only the shipped mode files. About 3 minutes.
+want ident && "$JULIA_BIN" $JP ident_twomode.jl > logs_replication/ident_twomode.log 2>&1
+# fig:surface input: Updated log likelihood and prior, narrative kernels, kappa and SR12 on the 41 x 41 plane through the two
+# modes and the E+I posterior mean (surface_nsp.csv). Needs only the shipped mode files. About 20 minutes.
+want surface && "$JULIA_BIN" $JP surface_nsp.jl > logs_replication/surface_nsp.log 2>&1
+# Checks of the Julia evaluators used by the two steps above: IRF kernel against the Dynare logK of twomode66_points.csv
+# (shipped files only); SR12 and its ForwardDiff gradient against the Dynare SR12 of ll_sr_draws.csv (needs the draws).
+want ident_parity && "$JULIA_BIN" $JP ident_irfk_parity.jl > logs_replication/ident_irfk_parity.log 2>&1
+want ident_parity && "$JULIA_BIN" $JP ident_sr_parity.jl > logs_replication/ident_sr_parity.log 2>&1
+# Provenance only since 2026-12-21: the original-data modes evaluated on 1966-2025 (the "0.4" once in footnote 9, now
+# dropped; superseded by run_twomode66.m). Runs only when named: sh run_julia_postprocessing.sh twomode
+[ -n "$STEPS" ] && want twomode && "$JULIA_BIN" $JP twomode_postfit.jl > logs_replication/twomode_postfit.log 2>&1
 
 # Not run by default (provenance only):
 #   compute_elb2019_mpirf.jl  wrote elb2019_mpirf.mat (the E+I target, July 2026) from an older Updated vector; it would

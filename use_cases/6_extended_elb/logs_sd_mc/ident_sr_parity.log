@@ -1,0 +1,50 @@
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+Remove redundant variables in non-stochastic steady state problem:	0.658 seconds
+Set up non-stochastic steady state problem:				6.784 seconds
+Find non-stochastic steady state:					1.574 seconds
+Take symbolic derivatives up to first order:				2.624 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.331 seconds
+Set up non-stochastic steady state problem:				0.506 seconds
+Find non-stochastic steady state:					0.603 seconds
+Take symbolic derivatives up to first order:				0.125 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[srpar] Updated row     1 Julia 2.634602 Dynare 2.634600
+[srpar] Updated row    21 Julia 4.401605 Dynare 4.401600
+[srpar] Updated row    41 Julia 4.340045 Dynare 4.340040
+[srpar] Updated row    61 Julia 2.995554 Dynare 2.995550
+[srpar] Updated row    81 Julia 8.386484 Dynare 8.386480
+[srpar] Updated row   101 Julia 4.385766 Dynare 4.385770
+[srpar] Updated row   121 Julia 6.538745 Dynare 6.538740
+[srpar] Updated row   141 Julia 2.941553 Dynare 2.941550
+[srpar] Updated row   161 Julia 4.180013 Dynare 4.180010
+[srpar] Updated row   181 Julia 1.989052 Dynare 1.989050
+[srpar] E+I     row     1 Julia 1.245251 Dynare 1.245250
+[srpar] E+I     row    33 Julia 2.337507 Dynare 2.337510
+[srpar] E+I     row    65 Julia 1.807842 Dynare 1.807840
+[srpar] E+I     row    97 Julia 1.271326 Dynare 1.271330
+[srpar] E+I     row   129 Julia 2.268605 Dynare 2.268600
+[srpar] max |Julia - Dynare| 4.99e-06
+[srpar] gradient: max |AD - FD| 1.20e-07 (max |AD| 1.18e+01)
+==SR PARITY DONE==

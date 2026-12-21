@@ -1,0 +1,44 @@
+Remove redundant variables in non-stochastic steady state problem:	0.677 seconds
+Set up non-stochastic steady state problem:				6.841 seconds
+Find non-stochastic steady state:					1.644 seconds
+Take symbolic derivatives up to first order:				2.706 seconds
+Model:        Smets_Wouters_2007_linear
+Variables
+ Total:       40
+  Auxiliary:  0
+ States:      20
+  Auxiliary:  0
+ Jumpers:     12
+  Auxiliary:  0
+Shocks:       7
+Parameters:   48
+Remove redundant variables in non-stochastic steady state problem:	0.347 seconds
+Set up non-stochastic steady state problem:				0.365 seconds
+Find non-stochastic steady state:					0.622 seconds
+Take symbolic derivatives up to first order:				0.131 seconds
+Model:        Smets_Wouters_2007_linear_fg
+Variables
+ Total:       57
+  Auxiliary:  5
+ States:      26
+  Auxiliary:  0
+ Jumpers:     18
+  Auxiliary:  5
+Shocks:       13
+Parameters:   54
+[surf] A: ll -1238.379 julia lp -30.304 irf -11.685 elb -432.735 ei -465.493 sd 1.376 SR12 2.92 kappa 0.0137 thp 0.756
+[surf] B: ll -1225.962 julia lp -38.453 irf 6.067 elb -374.252 ei -415.018 sd -36.880 SR12 6.62 kappa 0.0032 thp 0.881
+[surf] C: ll -1262.478 julia lp -32.468 irf -83.324 elb -1.824 ei -22.828 sd 1.621 SR12 1.63 kappa 0.0239 thp 0.702
+[surf] row 5/41, 0 infeasible, 32s
+[surf] row 10/41, 0 infeasible, 64s
+[surf] row 15/41, 0 infeasible, 96s
+[surf] row 20/41, 0 infeasible, 129s
+[surf] row 25/41, 0 infeasible, 161s
+[surf] row 30/41, 0 infeasible, 193s
+[surf] row 35/41, 0 infeasible, 226s
+[surf] row 40/41, 80 infeasible, 245s
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+┌ Warning: Parameters not part of the model are ignored: [:clk, :clandap, :cw, :cpie]
+└ @ ELBNSPHMC ~/.julia/packages/MacroModelling/7WzMZ/src/macros.jl:1483
+==SURFACE DONE==
